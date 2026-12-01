@@ -19,9 +19,10 @@ jobs:
           java-version: 17
       - name: Install deps
         run: npm install
-      - name: Add Android + sync
+      - name: Add Android (fresh)
         run: |
-          if [ ! -d android ]; then npx cap add android; fi
+          rm -rf android
+          npx cap add android
           npx cap sync
       - name: Build debug APK
         run: |
