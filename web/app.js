@@ -56,10 +56,11 @@ function curQ(){return session.qs[session.idx];}
 function renderQuestion(){
   const q=curQ(); const isEssay=q.kind==='essay';
   $('metaPill').textContent=`${subjLabel(session.subject)} • Kelas ${session.grade}`;
-  $('metaCount').textContent=`Soal ${session.idx+1} dari ${session.qs.length} • ${isEssay?'Uraian':'Pilihan Ganda'} • ${session.difficulty}`;
+  $('metaCount').textContent=`Soal ${session.idx+1} dari ${session.qs.length} • ${isEssay?'Uraian':'Pilihan Ganda'}${q.figure?' • Bergambar':''} • ${session.difficulty}`;
   $('bar').style.width=((session.idx+(session.locked?1:0))/session.qs.length*100)+'%';
   $('qtext').textContent=q.question;
   const body=$('body'); body.innerHTML='';
+  if(q.figure){const _fig=document.createElement('div'); _fig.className='qfig'; _fig.innerHTML=q.figure; body.appendChild(_fig);}
   if(isEssay){
     const ta=document.createElement('textarea'); ta.className='essay'; ta.value=session.essayDraft; ta.disabled=session.locked; ta.placeholder='Tulis jawaban lengkap di sini...';
     ta.oninput=()=>{session.essayDraft=ta.value; $('confirmBtn').disabled=ta.value.trim().length<5;};
@@ -128,6 +129,7 @@ function finish(){
     const ok=essay? chosen===1 : chosen===q.correctIndex;
     li.style.borderColor=ok?'#0f7a3d':'#b3261e';
     let h=`<b>${i+1}. [${essay?'Uraian':'PG'}] ${q.question}</b><br>`;
+    if(q.figure) h+=`<div class="qfig qfig-sm">${q.figure}</div>`;
     if(essay){h+=`Jawaban kamu: ${session.essayAnswers[i]||'Tidak menjawab'}<br><b>Kunci: ${q.sampleAnswer||q.explanation||'-'}</b><br>Penilaian: ${q.gradingGuide||''}`;}
     else{h+=`Jawaban kamu: ${chosen>=0?LET[chosen]+'. '+(q.options[chosen]||''): 'Tidak menjawab'}<br><b>Kunci: ${LET[q.correctIndex]}. ${q.options[q.correctIndex]}</b><br>${q.explanation||''}`;}
     li.innerHTML=h; ol.appendChild(li);
