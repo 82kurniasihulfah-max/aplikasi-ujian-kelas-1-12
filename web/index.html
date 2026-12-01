@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>Ujian Kelas 1–12</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<main class="wrap">
+<header>
+<div class="eyebrow">Pilih kelas, pelajaran & level</div>
+<h1>Ujian Kelas 1–12</h1>
+<p class="sub">25 soal per ujian (20 pilihan ganda + 5 uraian). Jawaban bisa diganti sebelum klik <strong>Yakin</strong>, setelah dikunci tidak bisa diubah.</p>
+</header>
+
+<section id="setup" class="card">
+<h2>1. Pilih kelas</h2>
+<div id="gradeGrid" class="gradeGrid"></div>
+<h2>2. Pilih pelajaran</h2>
+<div id="subjectList" class="subjectList"></div>
+<h2>3. Pilih level</h2>
+<div id="lvlRow" class="lvlRow"></div>
+<button id="startBtn" class="primary" disabled>Mulai Ujian • 25 Soal</button>
+<div id="err" class="err" hidden></div>
+<div class="hist">
+<div class="row"><strong>Riwayat nilai</strong><button id="clearHist" class="ghost small">Hapus</button></div>
+<ul id="histList"></ul>
+</div>
+</section>
+
+<section id="exam" class="card" hidden>
+<div class="top"><span id="metaPill" class="pill"></span><span id="metaCount" class="pill muted"></span></div>
+<div class="track"><div id="bar" class="bar"></div></div>
+<h2 id="qtext"></h2>
+<div id="body"></div>
+<div id="feedback" hidden></div>
+<p class="hint" id="hint">Kamu masih bisa ganti jawaban. Klik Yakin kalau sudah pasti.</p>
+<div class="actions">
+<button id="confirmBtn" class="primary">Yakin</button>
+<button id="nextBtn" class="primary" hidden>Soal Berikutnya</button>
+<button id="cancelBtn" class="ghost">Batal</button>
+</div>
+</section>
+
+<section id="result" class="card" hidden>
+<div class="resultScore" id="finalScore"></div>
+<div class="resultLabel">Nilai akhir</div>
+<div id="resultSub" class="sub"></div>
+<div id="badge" class="badge"></div>
+<h3>Pembahasan & kunci jawaban</h3>
+<ol id="review" class="review"></ol>
+<div class="col">
+<button id="againBtn" class="primary">Ujian Lagi • Soal Baru</button>
+<button id="backBtn" class="ghost">Pilih Kelas / Pelajaran Lain</button>
+</div>
+</section>
+</main>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

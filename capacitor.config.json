@@ -1,0 +1,8 @@
+{
+  "appId": "id.wabi.ujian",
+  "appName": "Ujian 1-12",
+  "webDir": "web",
+  "server": {
+    "androidScheme": "https"
+  }
+}

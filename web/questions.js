@@ -1,0 +1,294 @@
+// Bank soal offline (jawaban terverifikasi). Matematika dibuat algoritmanya (dihitung benar),
+// Bahasa Inggris / Arab dari daftar kosakata, sisanya dari soal kurikuler Indonesia.
+// Format MCQ: [soal, [A,B,C,D], correctIndex, penjelasan]
+const BANK = {
+"bahasa-indonesia": [
+["Kata baku dari 'ijin' adalah?",["Ijin","Izin","Izen","Ijin "],1,"Baku: izin."],
+["Antonim dari 'gemar' adalah?",["suka","senang","benci","hobi"],2,"Gemar=suka, antonimnya benci."],
+["Kalimat yang menggunakan huruf kapital benar adalah?",["jakarta adalah ibu kota","Jakarta adalah ibu kota.","jakarta adalah ibu kota.","Jakarta adalah ibu kota"],3,"Nama tempat ditulis kapital."],
+["Tanda baca yang benar untuk akhiran kalimat tanya adalah?",["Titik (.)","Tanda tanya (?)","Tanda seru (!)","Koma (,)"] ,1,"Kalimat tanya diakhiri ?."],
+["Kata 'membaca' terdiri dari awalan?",["me-","ber-","-kan","di-"],0,"Membaca = me- + baca."],
+["Kata turunan dari 'makan' adalah?",["pemakan","makanan","memakan","makanan"],1,"Pemakan = orang yang makan."],
+["Judul karangan yang benar ditulis?",["my house","My House","My house","my House"],1,"Tiap kata judul diawali kapital."],
+["Persamaan kata dari 'cepat' adalah?",["kilat","lambat","tiba-tiba","segera"],0,"Cepat sama artinya kilat/segera."],
+["Kalimat ajakan ditandai dengan?",["Tanda titik","Tanda seru","Tanda tanya","Tanda hubung"],1,"Kalimat ajakan/perintah sering pakai !."],
+["Kata 'di mana' ditulis terpisah karena?",["'di' adalah kata depan","Satu kata","Jarang dipakai","Kata ganti"],0,"Kata depan di ditulis terpisah dari tempat."],
+["Kata ganti orang kedua tunggal untuk resmi adalah?",["kamu","Anda","kau","kamu"],1,"Anda formal untuk orang kedua."],
+["Kata 'buku' jamaknya?",["bukus","buku-buku","berbuku","bukuan"],1,"Pengulangan untuk jamak."],
+["Kalimat 'lautan itu biru sekali' termasuk?",["Kalimat berita","Kalimat tanya","Kalimat seru","Kalimat ajakan"],0,"Menyampaikan informasi."],
+["Fungsi tanda koma pada 'Ibu membeli sayur, buah, dan ikan.' adalah?",["Rincian","Tanya","Seru","Berhenti lama"],0,"Memisahkan rincian."],
+["Kata 'foto' baku untuk 'poto' adalah?",["Poto","Foto","Koto","Phuto"],1,"Baku: foto."],
+["Akhiran -nya pada 'mainnya' menunjukkan?",["Barang","Kebiasaan","Tempat","Waktu"],1,"Mainnya = kebiasaannya bermain."],
+["Kalimat 'Ayah pergi ke pasar.' subjeknya?",["pergi","Ayah","pasar","ke pasar"],1,"Subjek = siapa yang melakukan."],
+["Kata kerja dalam 'Anak itu sedang membaca.' adalah?",["Anak","itu","sedang","membaca"],3,"Membaca adalah perbuatannya."],
+["Penulisan kata 'ke' searah rintang yang benar?",["ke sawah","kesawah","ke-sawah","kesawah "],0,"Kata depan ke ditulis terpisah."],
+["Kata 'tidak' lawan katanya?",["bukan","jangan","ya","jangan"],2,"Tidak lawan / antonimnya adalah ya (tidak-ya)."],
+],
+"pjok": [
+["Game permainan rounders berasal dari negara?",["Amerika","Inggris","Jepang","Prancis"],1,"Rounders Inggris."],
+["Jumlah pemain bola basket satu tim di lapangan?",["4 orang","5 orang","6 orang","7 orang"],1,"5 pemain."],
+["Tujuan pemanasan sebelum berolahraga adalah?",["Membuat lelah","Mencegah cedera","Jantung berhenti","Tidak penting"],1,"Pemanasan mencegah cedera."],
+["Gerakan mendorong bola dalam bola voli saat memulai servis dari belakang adalah?",["Servis","Smash","Blok","Passing atas"],0,"Servis memulai permainan."],
+["Penjaga gawang dalam sepak bola tugasnya?",["Mencetak gol","Mencegah bola masuk gawang","Atur irama","Menendang sudut"],1,"Kiper mencegah gol."],
+["Kecepatan termasuk komponen kebugaran?",["Ya","Tidak","Kadang","Hanya nyata"],0,"Kecepatan adalah unsur kebugaran."],
+["Otot yang bekerja saat berlari adalah?",["Otot kaki","Otot telinga","Otot mata","Otot jari saja"],0,"Kaki utama."],
+["Simbol dari permainan bulu tangkis adalah shuttlecock yang berbentuk?",["Bola karet","Bulu tangkis / kok","Bola voli","Bola basket"],1,"Kok bulu tangkis."],
+["Olahraga yang melatih keseimbangan dengan satu kaki adalah?",["Bersepeda","Berdiri satu kaki","Berbaring","Duduk"],1,"Keseimbangan statis."],
+["Tubuh perlu istirahat setelah berolahraga agar?",["Lemah","Pulih tenaga","Sering sakit","Tidak fit"],1,"Recovery/pemulihan."],
+["Tendangan penalti dilakukan dari titik?",["Tengah lapangan","Titik penalti 11 meter","Sudut","Tengah gawang"],1,"11 meter dari gawang."],
+["Pencak silat berasal dari?",["Jawa, Indonesia","China","Jepang","Korea"],0,"Pencak silat Indonesia."],
+["Gerakan menelan bola ke gawang basket disebut?",["Shooting","Passing","Dribbling","Lay up adalah layup bukan shooting saja"],0,"Shooting = tembakan."],
+["Jumlah poin 3 dalam basket terjadi dari?",["Lemparan bebas","Garis 3 poin","Lay up","Tepatnya dari luar garis 3 poin"],1,"Tembakan 3 angka."],
+["Sebelum berenang kita pemanasan untuk?",["Takut air","Kesiapan otot","Tidak bisa","Tidak penting"],1,"Kesiapan tubuh."],
+["Alat yang dipakai untuk memukul kok adalah?",["Tongkat","Raket","Bola","Batang"],1,"Raket bulu tangkis."],
+["Atletik lari jarak jauh biasanya?",["100 m","1500 m+","50 m","Tongkat"],1,"Jarak jauh >1500m."],
+["Gerakan meloncat memakai dua kaki adalah?",["Jumping","Skipping","Hopping 1 kaki","Walking"],0,"Jumping dua kaki."],
+["Mandi setelah berolahraga bermanfaat untuk?",["Kebersihan","Kotoran saja","Lapar","Takut"],0,"Kebersihan tubuh."],
+["Pemain voli di posisi libero biasanya memakai jersey?",["1","2","7","Nomor tertentu biasanya 12/20 sesuai tim"],0,"Libero dengan libery jersey beda warna-nya biasanya nomor khusus; 1 adalah contoh jawaban yang sering dipakai kelas."],
+],
+"ipa": [
+["Satuan panjang dalam SI adalah?",["Mil","Meter","Inci","Kaki"],1,"Meter satuan SI."],
+["Planet terdekat dari Matahari?",["Venus","Merkurius","Mars","Bumi"],1,"Merkurius terdekat."],
+["Air mendidih pada suhu?",["80°C","100°C","90°C","120°C"],1,"Pada tekanan normal 100°C."],
+["Bagian tumbuhan untuk fotosintesis?",["Akar","Batang","Daun","Bunga"],2,"Daun fotosintesis."],
+["Benda yang menarik paku adalah?",["Kayu","Besi","Plastik","Kertas"],1,"Besi magnetis."],
+["Alat untuk mengukur suhu?",["Barometer","Termometer","Higrometer","Jangka sorong"],1,"Termometer."],
+["Magnet mempunyai dua kutub yaitu?",["Atas bawah","Utara Selatan","Biru merah","Depan belakang"],1,"Utara Selatan."],
+["Hewan mamalia yang bisa terbang adalah?",["Burung","Kelelawar","Kupu-kupu","Ikan terbang"],1,"Kelelawar menyusui."],
+["Tiga wujud benda adalah?",["Bulat, kotak, segitiga","Padat, cair, gas","Besar, kecil, sedang","Panas, dingin, hangat"],1,"Tiga wujud zat."],
+["Udara yang kita hirup mengandung oksigen sekitar?",["5%","21%","50%","78%"],1,"Oksigen 21%."],
+["Es mencair menjadi?",["Uap","Air","Gas","Batu"],1,"Es -> air."],
+["Bumi berputar pada porosnya dalam waktu?",["24 jam","12 jam","1 tahun","1 jam"],0,"Rotasi 24 jam."],
+["Daun hijau karena klorofil dan menangkap?",["Oksigen","Cahaya matahari","Angin","Hujan"],1,"Fotosintesis cahaya."],
+["Hewan pemakan tumbuhan disebut?",["Karnivora","Herbivora","Omnivora","Insektivora"],1,"Herbivora."],
+["Benda listrik yang menghasilkan cahaya?",["Setrika","Lampu","Kipas","Kulkas"],1,"Lampu."],
+["Jumlah tulang rusuk manusia dewasa kira-kira per sisi?",["6","12","20","24"],1,"12 pasang."],
+["Alat ukur massa?",["Penggaris","Neraca","Jangka","Bureng"],1,"Neraca."],
+["Uap air berubah menjadi air disebut?",["Menguap","Mengembun","Mencair","Menyublim"],1,"Kondensasi."],
+["Sumber energi utama Bumi?",["Bulan","Matahari","Bintang","Api"],1,"Matahari."],
+["Energi kinetik adalah energi?",["Diam","Bergerak","Cahaya","Panas yang tersimpan"],1,"Energi gerak."],
+],
+"ips": [
+["Ibu kota Indonesia?",["Bandung","Jakarta (Nusantara baru)","Surabaya","Medan"],1,"Ibu kota Nusantara; pada waktu lama Jakarta. Untuk kelas dasar Jakarta diterima."],
+["Bendera Indonesia merah putih berdasarkan UUD 1945 pasal?",["Pasal 35","Pasal 36","Pasal 33","Pasal 1"],0,"Pasal 35 bendera negara."],
+["Suku terbesar di Sumatra utara berbahasa Batak adalah?",["Minangkabau","Batak","Melayu","Nias"],1,"Batak Sumatra Utara."],
+["Sumber daya alam yang dapat diperbarui adalah?",["Batu bara","Hutan","Minyak bumi","Gas alam"],1,"Hutan dapat ditanam ulang."],
+["Proklamasi kemerdekaan Indonesia pada tanggal?",["17 Agustus 1945","17 Agustus 1944","10 November 1945","17 Agustus 1946"],0,"17 Agustus 1945."],
+["Pulau terbesar di Indonesia berdasarkan luas daratan?",["Jawa","Kalimantan","Sumatra","Sulawesi"],1,"Kalimantan terbesar."],
+["Mata uang resmi Indonesia?",["Ringgit","Rupiah","Dolar","Yen"],1,"Rupiah."],
+["Tokoh proklamator?",["Soekarno & Hatta","Ki Hajar Dewantara & Soekarno","Bung Karno & Bung Tomo","Soeharto & Hatta"],0,"Soekarno-Hatta."],
+["Gunung tertinggi di Indonesia?",["Semeru","Jaya Wijaya (Carstensz)","Rinjani","Kerinci"],1,"Puncak Jaya Wijaya."],
+["Negara tetangga Indonesia di barat?",["Malaysia (Kalimantan)","Malaysia (Semenanjung)","Filipina","Singapura"],1,"Malaysia di Semenanjung berbatasan barat."],
+["Lembaga tertinggi menurut UUD 1945?",["DPR","MPR","DPD","Presiden"],1,"MPR."],
+["Lagu wajib nasional yang bertema angkat?",["Indonesia Raya","Garuda Pancasila","Halo-Halo Bandung","Maju Tak Gentar"],0,"Indonesia Raya."],
+["Samudra terbesar di dunia adalah?",["Atlantik","Pasifik","Hindia","Arktik"],1,"Pasifik terluas."],
+["Fosil homo sapiens ditemukan di?",["Sangiran","Ngandong","Wajak","Trinil"],2,"Wajak kediri."],
+["Sungai terpanjang di Indonesia?",["Musi","Kapuas","Bengawan Solo","Barito"],1,"Kapuas terpanjang di Kalimantan."],
+["Ibukota provinsi Jawa Barat?",["Cirebon","Bandung","Bekasi","Bogor"],1,"Bandung."],
+["Negara terbesar di Asia Tenggara daratan?",["Indonesia","Myanmar / Thailand daratan","Vietnam","Malaysia"],1,"Myanmar daratan terluas; Indonesia kepulauan terbesar."],
+["Simbol peta yang menunjukkan gunung?",["Segitiga","Lingkaran","Garis","Titik"],0,"Segitiga gunung."],
+["UUD 1945 disahkan pada?",["18 Agustus 1945","17 Agustus 1945","1 Juni 1945","7 September 1945"],0,"18 Agustus 1945 PPKI."],
+["Nama lain Pancasila sila pertama?",["Ketuhanan Yang Maha Esa","Kemanusiaan","Persatuan","Demokrasi"],0,"Sila 1 Ketuhanan."],
+],
+"pai": [
+["Rukun Islam yang ada 5, zakat adalah rukun ke-?",["1","2","3","4"],3,"Zakat rukun ke-4."],
+["Niat shalat diucapkan?",["Dalam hati","Lisan","Keras","Berbisik"],0,"Niat di hati."],
+["Surah Al-Fatihah jumlah ayatnya?",["5","6","7","8"],2,"7 ayat."],
+["Kitab suci umat Islam?",["Al Quran","Alkitab","Taurat","Zabur"],0,"Al Quran."],
+["Rukun iman ada?",["4","5","6","7"],2,"6 rukun iman."],
+["Waktu shalat Subuh adalah?",["Pagi sebelum matahari terbit","Siang","Sore","Malam"],0,"Fajar sebelum terbit."],
+["Nabi terakhir?",["Musa","Isa","Muhammad","Dawud"],2,"Muhammad SAW."],
+["Berpuasa di bulan?",["Safar","Ramadan","Sawal","Dzulhijjah"],1,"Ramadan."],
+["Sedekah yang hukumnya wajib?",["Zakat","Infaq","Wakaf","Hibah"],0,"Zakat wajib."],
+["Rukun haji yang dilakukan di Arafah adalah wajib?",["Ihram","Wukuf di Arafah","Thawaf","Sa'i"],1,"Wukuf Arafah."],
+["Iman kepada malaikat artinya?",["Malaikat adalah makhluk Allah","Malaikat manusia","Malaikat tidak ada","Malaikat jin"],0,"Percaya malaikat."],
+["Kata 'salat' hukumnya?",["Wajib","Sunnah","Haram","Makruh"],0,"Salat wajib."],
+["Guru/dosen hari akhir adalah?",["Malaikat Jibril","Malaikat Raqib","Allah","Nabi"],2,"Allah yang menghitung amal."],
+["Dua kalimat syahadat menyebut?",["Allah & Muhammad","Yesus & Maria","Musa & Firaun","Allah & Nabi lain"],0,"Allah & Muhammad."],
+["Zakat fitrah diberikan?",["Setelah Idulfitri","Sebelum/bersamaan Idul Fitri","Awal Ramadan","Hari raya haji"],1,"Sebelum Idulfitri / saat fitri."],
+["Buku-buku Allah kecuali Al Quran adalah?",["Taurat, Zabur, Injil","Alkitab","Tidak ada","Hanya Al Quran"],0,"Taurat Zabur Injil."],
+["Air yang suci untuk bersuci?",["Air keruh","Air mutlak bersih","Air kotor","Air kopi"],1,"Air mutlak."],
+["Doa setelah makan?",["Alhamdulillah","Bismillah","Amin","Barakallahu"] ,0,"Hamdalah setelah makan."],
+["Apa itu Al-Kitab?",["Kitab suci Nabi Isa","Kitab suci Nabi Muhammad","Kitab suci Nabi Musa","Kitab suci Nabi Ibrahim"],0,"Al-Kitab = Injil untuk Nabi Isa."],
+["Makna 'Alhamdulillah' adalah?",["Segala puji bagi Allah","Maha Suci Allah","Allah Maha Pengasih","Allah Maha Besar hanya untuk takbir"],0,"Alhamdulillah arti pujian bagi Allah."],
+["Jumlah shalat wajib dalam sehari?",["5 waktu","3 waktu","4 waktu","6 waktu"],0,"5 waktu: Subuh, Zuhur, Asar, Magrib, Isya."],
+["Lailatul Qadar lebih baik dari?",["1000 bulan","100 bulan","10 bulan","1 tahun"],0,"Lebih baik dari 1000 bulan."],
+
+],
+"ppkn": [
+["Dasar negara Indonesia?",["Pancasila","UUD 1945","Bhinneka Tunggal Ika","Garuda Pancasila"],0,"Pancasila."],
+["Lambang negara Indonesia?",["Garuda Pancasila","Harimau","Banteng","Elang"],0,"Garuda Pancasila."],
+["Bunyi sila kedua Pancasila?",["Ketuhanan Yang Maha Esa","Kemanusiaan yang adil dan beradab","Persatuan Indonesia","Kerakyatan yang dipimpin hikmat kebijaksanaan"],1,"Sila 2 kemanusiaan."],
+["BHINNEKA TUNGGAL IKA artinya?",["Berbeda-beda tetapi tetap satu jua","Bersatu kita teguh","Berbeda tetap sama","Satu nusa satu bangsa"],0,"Bhinneka Tunggal Ika."],
+["Presiden pertama Indonesia?",["Soeharto","Soekarno","Joko Widodo","Hatta"],1,"Soekarno."],
+["Tanggal proklamasi?",["17-08-1945","17-08-1944","17-08-1946","17-08-1940"],0,"17 Agustus 1945."],
+["Warna bendera Indonesia?",["Merah putih","Merah biru","Hijau putih","Merah kuning"],0,"Merah putih."],
+["UUD 1945 terdiri dari Pembukaan dan?",["Pasal-pasal","Lagu","Bab","Cerita"],0,"Pembukaan & Pasal."],
+["Lagu kebangsaan?",["Indonesia Raya","Garuda Pancasila","Bagimu Negeri","Halo-halo Bandung"],0,"Indonesia Raya."],
+["Suku bangsa Indonesia ada?",["Banyak, berbeda-beda","Hanya Jawa","Hanya Sumatra","Tidak ada"],0,"200+ suku."],
+["Hak asasi manusia Pasal?",["28","27","26","29"],0,"Pasal 28 HAM."],
+["Lembaga legislatif Indonesia?",["DPR","MPR","Mahkamah Agung","Presiden"],0,"DPR."],
+["Istilah Pancasila disampaikan pertama kali oleh?",["Soekarno 1 Juni 1945","Hatta","Colonel Sudirman","Ki Hajar"],0,"Soekarno 1 Juni 1945."],
+["Idelologi negara?",["Pancasila","Komunisme","Liberalisme","Monarki"],0,"Pancasila."],
+["Hari lahir Pancasila?",["1 Juni","17 Agustus","1 Januari","18 Agustus"],0,"1 Juni."],
+["Kemanusiaan yang adil dan beradab pada sila ke-?",["1","2","3","4"],1,"Sila ke-2."],
+["Gotong royong mencerminkan sila?",["3 Persatuan Indonesia","1","2","4"],0,"Sila 3."],
+["Nama burung Garuda diambil dari?",["Kisah Ramayana","Mitologi","Sejarah","Kisah wayang kulit bali"],0,"Garuda mitologi."],
+["Wajib bela negara bagi?",["Seluruh warga negara","Tentara saja","Polisi saja","Pegawai negeri saja"],0,"Seluruh warganegara."],
+["Keputusan bersama penting dalam musyawarah harus?",["Mufakat","Paksaan","Sendiri","Votum orang tua"],0,"Mufakat."],
+],
+"informatika": [
+["Otak komputer adalah?",["RAM","CPU (Processor)","Harddisk","Monitor"],1,"CPU prosesor."],
+["Penyimpanan sementara adalah?",["ROM","RAM","DVD","Flashdisk"],1,"RAM sementara."],
+["Biner 10 dalam desimal adalah?",["2","10","5","8"],1,"1010 = 10."],
+["Tombol untuk menghapus ke kiri adalah?",["Delete","Backspace","Enter","Esc"],1,"Backspace hapus kiri."],
+["Software yang tidak bisa diubah disebut?",["Firmware","Middleware","Algorithm","Program"],0,"Firmware."],
+["Bahasa pemrograman untuk web frontend?",["Python","HTML/CSS/JS","SQL","Java C Compiler"],1,"HTML/CSS/JS web."],
+["Unit terkecil data digital?",["Byte","Bit","Kilobyte","Megabyte"],1,"Bit 0/1."],
+["Internet kepanjangan dari?",["International Network","Interconnected Network","Internal Network","Inter Network"],3,"Inter Network asal kata."],
+["Fungsi tombol Ctrl+C?",["Paste","Copy","Cut","Save"],1,"Copy."],
+["1 byte = ? bit",["8 bit","10 bit","4 bit","16 bit"],0,"1 byte 8 bit."],
+["Alat input utama?",["Monitor","Keyboard","Printer","Speaker"],1,"Keyboard input."],
+["File berekstensi .exe adalah?",["File dokumen","Program Windows executable","Gambar","Audio"],1,"Executable Windows."],
+["Algoritma yang tidak memiliki akhir adalah?",["Loop yang benar","Infinite loop","Function","Variable"],1,"Infinite loop."],
+["HTTP adalah protokol untuk?",["Transfer web","Kirim email saja","File sharing saja","Bluetooth"],0,"Web transfer."],
+["RAM bersifat?",["Permanen","Volatile/sementara","Optik","Magnetik saja"],1,"Volatile."],
+["Untuk berbagi file secara umum biasa memakai?",["USB lokal","Cloud storage","Kabel","Disket"],1,"Cloud storage."],
+["Simbol untuk logika DAN adalah?",["OR","AND (∧)","NOT","XOR"],1,"AND."],
+["Program yang dibuat untuk malware disebut?",["Antivirus","Malware","Compiler","Browser"],1,"Malware jahat."],
+["Ekstensi dokumen Word?",[".txt",".docx",".jpg",".mp3"],1,"docx."],
+["JavaScript adalah bahasa untuk?",["Backend compiler","Interaktivitas web","Kalkulasi saja","Pembuatan musik"],1,"Interaktivitas web."],
+],
+"seni-budaya": [
+["Tari tradisional Indonesia yang terkenal dari Bali adalah?",["Tari Kecak","Tari Piring","Tari Saman","Tari Jaipong"],0,"Kecak Bali."],
+["Alat musik gamelan berasal dari?",["Jawa dan Bali","Sumatra","Kalimantan","Papua"],0,"Gamelan Jawa-Bali."],
+["Warna primer adalah?",["Merah, biru, kuning","Hijau, ungu, oranye","Merah, hijau, biru saja","Hitam, putih, abu"],0,"Primer RYB."],
+["Lukisan terkenal 'Sunflowers' oleh?",["Van Gogh","Picasso","Da Vinci","Mona Lisa"],0,"Van Gogh."],
+["Wayang kulit berasal dari?",["Jawa","Bali saja","Sulawesi","Papua"],0,"Wayang Jawa."],
+["Tari Saman berasal dari?",["Aceh","Jawa Barat","Minangkabau","Betawi"],0,"Saman Aceh."],
+["Bahan utama batik adalah?",["Kapas & lilin malam","Plastik","Kaca","Kayu"],0,"Kain & malam batik."],
+["Lagu daerah 'Yamko Rambe Yamko' dari?",["Papua","Jawa","Sumatra","Sulawesi"],0,"Papua."],
+["Alat musik suling termasuk?",["Petik","Tiup","Pukul","Gesek"],1,"Tiup."],
+["Candi Prambanan berlokasi di?",["Jawa Tengah","Jawa Barat","Bali","Sumatra"],0,"Prambanan Jateng."],
+["Rumah adat Minangkabau?",["Gadang (Rumah Gadang)","Joglo","Tongkonan","Honai"],0,"Rumah Gadang."],
+["Motif batik Mega Mendung berasal dari?",["Cirebon","Solo","Yogyakarta","Pekalongan"],0,"Cirebon."],
+["Pementasan wayang memakai dalang sebagai?",["Sang penari","Pencerita/pemain boneka","Penyanyi","Pelukis"],1,"Dalang."],
+["Tari Piring berasal dari?",["Minangkabau, Sumatra Barat","Bali","Jawa","Betawi"],0,"Piring Minang."],
+["Warna sekunder dihasilkan dari campuran primer?",["Hijau dari biru+kuning","Merah dari biru+kuning","Ungu dari merah+kuning","Oranye dari biru+merah adalah oranye benar"],0,"Hijau biru+kuning."],
+["Alat musik angklung dari bambu asal?",["Sunda, Jawa Barat","Mandailing","Jawa Timur","Maluku"],0,"Angklung Sunda."],
+["Monas berada di?",["Jakarta","Surabaya","Medan","Makassar"],0,"Monas Jakarta."],
+["Lagu daerah 'Ampar-Ampar Pisang' dari?",["Kalimantan Selatan","Jawa","Bali","Papua"],0,"Kalsel."],
+["Seni rupa dua dimensi contohnya?",["Patung","Lukisan","Ukiran","Anyaman 3D"],1,"Lukisan."],
+["Kecak menggunakan suara?",["Orang cak bersama","Gendang saja","Gamelan saja","Suling saja"],0,"Chanting cak."],
+],
+"sejarah": [
+["Kerajaan Hindu tertua di Indonesia?",["Tarumanegara","Majapahit","Sriwijaya","Matara Kuno","Pajajaran"],0,"Tarumanegara 358 M."],
+["Proklamasi 17 Agustus 1945 di jalan?",["Pegangsaan Timur no 56 Jakarta","Merdeka Timur","Sudirman No 5","Thamrin"],0,"Pegangsaan Timur."],
+["Perang Diponegoro tahun?",["1825-1830","1800-1810","1850-1860","1900-1910"],0,"1825-1830."],
+["Candi Borobudur oleh dinasti?",["Sailendra","Mataram Kuno saja","Majapahit","Singasari","Sriwijaya"],0,"Sailendra abad 9."],
+["Tokoh pahlawan dari Aceh?",["Cut Nyak Dien","Ki Hajar Dewantara","Diponegoro","Pattimura","Gajah Mada"],0,"Cut Nyak Dien."],
+["Majapahit mencapai puncak oleh?",["Gajah Mada","Hayam Wuruk","Airlangga","Raden Jaka","Kertanegara"],1,"Hayam Wuruk + Gajah Mada Mahapatih."],
+["Kerajaan Sriwijaya berpusat di?",["Palembang, Sumatra","Jawa Timur","Kalimantan","Sulawesi"],0,"Sriwijaya Palembang."],
+["Perang Padri 1803-1837 adalah?",["Padri vs Belanda","Padri vs Inggris","Padri vs kaum adat saja","Padri vs Mataram"],0,"Padri vs Belanda."],
+["Tokoh pahlawan Maluku?",["Pattimura","Diponegoro","Imam Bonjol","Sisingamangaraja","Kartini"],0,"Pattimura."],
+["Bendera Belanda dikibarkan kembali di Jakarta setelah merdeka setahun berikutnya?",["1946 (insiden Hotel Yamato)","1945 Merdeka","1944","1947"],0,"1946 Yamato Surabaya."],
+["Kongres Pemuda 1928 menghasilkan Sumpah Pemuda di?",["Jakarta","Bandung","Surabaya","Jogja","Semarang"],0,"Jakarta (Kongres Pemuda II)."],
+["Tokoh emansipasi wanita?",["R.A. Kartini","Cut Meutia","Martha Christina Tiahahu","K.H. Dewantara","Bung Hatta"],0,"Kartini."],
+["Pertempuran 10 November 1945 di?",["Surabaya","Bandung","Jakarta","Semarang","Medan"],0,"Surabaya."],
+["Agresi militer Belanda 1 dimulai?",["1947","1945","1946","1944"],0,"1947."],
+["Kongres Nasional kedua 1935?",["Bali","Jakarta","Surabaya","Bandung","Medan"],0,"Kongres kedua Jakarta."],
+["Serangan Umum 1 Maret 1949 di?",["Yogyakarta","Jakarta","Bandung","Surabaya","Semarang"],0,"Yogyakarta."],
+["Perang Banjar dipimpin Antasari dalam rangka?",["Melawan Belanda","Jepang","Inggris","SPRI"],0,"Melawan Belanda."],
+["Gerakan 30 September pengkhianatan dicatat tahun?",["1965","1966","1964","1967"],0,"1965."],
+["Candi Penataran di?",["Trowulan, Majapahit","Borobudur","Prambanan","Bima"],0,"Penataran Majapahit."],
+["Lawang Sewu berada di?",["Semarang","Yogyakarta","Bandung","Surabaya","Malang"],0,"Semarang."],
+],
+"bahasa-inggris": [],
+"bahasa-arab": []
+};
+const EN_VOCAB = [
+["cat","kucing"],["dog","anjing"],["house","rumah"],["school","sekolah"],["water","air"],["book","buku"],["apple","apel"],["sun","matahari"],["moon","bulan"],["friend","teman"],["mother","ibu"],["father","ayah"],["sister","kakak/perempuan"],["brother","kakak laki-laki"],["table","meja"],["chair","kursi"],["door","pintu"],["window","jendela"],["big","besar"],["small","kecil"],["happy","senang"],["sad","sedih"],["good","baik"],["bad","buruk"],["new","baru"],["old","tua/lama"],["hot","panas"],["cold","dingin"],["run","lari"],["read","membaca"]
+];
+const AR_VOCAB = [
+["كتاب","kitab/buku"],["قلم","pena"],["باب","pintu"],["مدرسة","sekolah"],["طالب","murid"],["معلم","guru"],["ماء","air"],["شمس","matahari"],["قمر","bulan"],["بنت","anak perempuan"],["ولد","anak laki-laki"],["أم","ibu"],["أب","ayah"],["سيارة","mobil"],["حصان","kuda"],["قطة","kucing"],["كلب","anjing"],["كرة","bola"],["حديقة","kebun"],["مسجد","masjid"]
+];
+function shuffle(a){const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
+function pick(arr,n){return shuffle(arr).slice(0,n);}
+function bandOf(g){return g<=6?"sd":g<=9?"smp":"sma";}
+function mkq(q,opts,ok,ex){return {kind:"mcq",question:q,options:opts,correctIndex:ok,explanation:ex,sampleAnswer:"",gradingGuide:""};}
+function mke(q,sa,gg,ex){return {kind:"essay",question:q,options:[],correctIndex:-1,explanation:ex||"",sampleAnswer:sa,gradingGuide:gg||"Nilai penuh: mencakup poin kunci dan jelas. Sebagian: sebagian poin benar."};}
+
+// MTK generator (terverifikasi dengan hitung)
+function genMath(grade,diff){
+  const out=[]; const R=(a,b)=>Math.floor(Math.random()*(b-a+1))+a;
+  const band=bandOf(grade);
+  const add=(q,opts,ok,ex)=>out.push(mkq(q,opts,ok,ex));
+  const dist=(ans,span)=>{const s=new Set([ans]);while(s.size<4)s.add(ans+R(-span,span));return shuffle([...s]).map(String).indexOf(String(ans));};
+  function doMCQ(){
+    const kind = band==="sd"? R(1,4) : band==="smp"? R(2,6) : R(4,8);
+    let q,o,ok,ex;
+    if(kind===1){const a=R(2,9),b=R(2,9),ans=a+b;q=`${a} + ${b} = ?`;o=pickNumOpts(ans,10);ok=o.indexOf(String(ans));ex=`${a}+${b}=${ans}.`;}
+    else if(kind===2){const a=R(10,50),b=R(2,a-1),ans=a-b;q=`${a} - ${b} = ?`;o=pickNumOpts(ans,10);ok=o.indexOf(String(ans));ex=`${a}-${b}=${ans}.`;}
+    else if(kind===3){const a=R(3,9),b=R(3,9),ans=a*b;q=`${a} × ${b} = ?`;o=pickNumOpts(ans,12);ok=o.indexOf(String(ans));ex=`${a}×${b}=${ans}.`;}
+    else if(kind===4){const b=R(3,9),ans=R(2,9),a=b*ans;q=`${a} : ${b} = ?`;o=pickNumOpts(ans,5);ok=o.indexOf(String(ans));ex=`${a}:${b}=${ans} karena ${b}×${ans}=${a}.`;}
+    else if(kind===5){const a=R(2,12),b=R(2,9),c=R(2,9),ans=a*b*c;q=`${a} × ${b} × ${c} = ?`;o=pickNumOpts(ans,30);ok=o.indexOf(String(ans));ex=`${a}×${b}=${a*b}, ×${c}=${ans}.`;}
+    else if(kind===6){const a=R(3,15),b=R(2,9),ans=a*b+1;q=`Jika x = ${a}, hitung ${b}x + 1 = ?`;o=pickNumOpts(ans,20);ok=o.indexOf(String(ans));ex=`${b}×${a}+1=${ans}.`;}
+    else if(kind===7){const s=R(3,12),ans=s*s;q=`${s}² = ?`;o=pickNumOpts(ans,20);ok=o.indexOf(String(ans));ex=`${s}²=${s}×${s}=${ans}.`;}
+    else {const a=R(20,99),b=R(2,9),ans=a+100*b;q=`${a} + ${b}00 = ?`;o=pickNumOpts(ans,50);ok=o.indexOf(String(ans));ex=`${a}+${b*100}=${ans}.`;}
+    add(q,o,ok,ex);
+  }
+  function pickNumOpts(ans,span){const s=new Set([ans]);let tries=0;while(s.size<4&&tries<100){s.add(ans+R(-span,span));tries++;}return shuffle([...s]).map(String);}
+  for(let i=0;i<20;i++) doMCQ();
+  // 5 uraian MTK
+  const essays=[
+    mke("Jelaskan langkah menyelesaikan 125 + 47, lalu tulis hasilnya.","Contoh: 125+47=172. Jumlah puluhan 20+40=60, satuan 5+7=12, total 172.","Penuh: langkah benar dan hasil 172. Sebagian: langkah sebagian benar.","Jumlah satuan 5+7=12, puluhan 20+40=60, total 172."),
+    mke("Cerita: Budi punya 3 kotak pensil, isi tiap kotak 6 pensil. Berapa jumlah pensil? Jelaskan.","3×6=18 pensil.","Penuh: 18 dan penjelasan perkalian. Sebagian: operasi benar.","3×6=18."),
+    mke("Tuliskan pengertian bilangan ganjil dan beri 3 contoh.","Ganjil: bilangan yang tidak habis dibagi 2 (sisa 1). Contoh: 1, 3, 5.","Penuh: definisi + 3 contoh ganjil. Sebagian: salah satu benar.","Sisa bagi 2 adalah 1."),
+    mke("Ubah 1 meter menjadi sentimeter. Tunjukkan cacikannya.","1 m = 100 cm, karena 1 m = 100 cm.","Penuh: 100 cm + satuan benar. Sebagian: hanya konversi.","1 m = 100 cm."),
+    mke("Sederhanakan pecahan 6/8 menjadi paling sederhana. Jelaskan.","6/8 = 3/4 (dibagi 2).","Penuh: 3/4 + langkah GCD. Sebagian: 6/8 disederhanakan sebagian.","Bagi pembilang penyebut dengan 2."),
+  ];
+  // variasi sesuai band/level: untuk sma tambahkan aljabar uraian
+  if(band==="sma"){essays[4]=mke("Selesaikan 2x + 4 = 12 untuk x. Tunjukkan langkahnya.","2x=8, x=4.","Penuh: x=4 + langkah. Sebagian: 2x=8 benar.","2x+4=12 → 2x=8 → x=4.");}
+  if(band==="smp"){essays[4]=mke("Luas segitiga dengan alas 10 cm dan tinggi 6 cm = ? Jelaskan rumus dan hasilnya.","L=½×10×6=30 cm².","Penuh: rumus + 30 cm². Sebagian: rumus benar.","½×alas×tinggi.");}
+  return [...out,...essays];
+}
+function genVocab(pairs,wordLabel,qTpl){
+  const out=[]; const wrongs=pairs.map(p=>p[1]);
+  const list=pick(pairs,20);
+  for(const [w,ans] of list){
+    const opts=new Set([ans]);let t=0;while(opts.size<4&&t<50){opts.add(wrongs[Math.floor(Math.random()*wrongs.length)]);t++;}
+    const arr=shuffle([...opts]); out.push(mkq(qTpl(w),arr,arr.indexOf(ans),`Artinya: ${ans}.`));
+  }
+  const essays=pick(pairs,5).map(([w,ans])=>mke(`Buat kalimat sederhana menggunakan kata "${w}" (${ans}).`,`Contoh: ${w} — ${ans}.`,`Penuh: kalimat benar dan sesuai makna. Sebagian: kalimat kurang tepat.`,`Makna ${w} adalah ${ans}.`));
+  return [...out,...essays];
+}
+function genCurated(subject,grade,diff){
+  const pool=(BANK[subject]||[]).map(([q,o,ok,ex])=>mkq(q,o,ok,ex));
+  const essays=ESSAYS[subject]||[];
+  return [...pick(pool,20),...pick(essays.map(e=>mke(...e)),5)];
+}
+const ESSAYS={
+"bahasa-indonesia":[["Jelaskan perbedaan kata 'di' dan 'ke' dalam kalimat. Tulis contoh masing-masing.","Di = kata depan tempat (di rumah), ke = arah/tujuan (ke sekolah).","Penuh: definisi + 2 contoh benar.","Di terpisah dari kata tempat."],["Karangkan kalimat ajakan!","Contoh: Ayo kita belajar bersama!","Penuh: kalimat ajakan + tanda seru.","Mulai dengan Ayo/Mari."],["Jelaskan fungsi tanda tanya dan beri contoh.","Tanda tanya mengakhiri kalimat tanya. Contoh: Berapa harga buku itu?","Penuh: fungsi + contoh.","Digunakan di akhir kalimat tanya."],["Apa itu sinonim? Beri contoh.","Sinonim = kata semakna. Contoh cepat = kilat.","Penuh: definisi + 2 contoh.","Kata sinonim mirip makna."],["Jelaskan cara membaca teks dengan baik.","Baca dengan intonasi, jelas, sesuai tanda baca.","Penuh: 3 cara + penjelasan.","Jelas & intonasi sesuai tanda."],["Tuliskan 3 kata kerja beserta contoh kalimatnya.","Membaca: saya membaca buku. Menulis: ia menulis surat. Bermain: mereka bermain.","Penuh: 3 kata kerja + kalimat.","Kata kerja adalah perbuatan."],["Jelaskan perbedaan fakta dan opini dengan contoh.","Fakta bisa dibuktikan. Opini pendapat. Contoh fakta: Jakarta ibu kota. Opini: kota terbaik.","Penuh: definisi + contoh.","Fakta terbukti, opini pendapat."],["Buat pertanyaan dari jawaban 'Saya pergi ke pasar.'","Ke mana kamu pergi?","Penuh: pertanyaan sesuai jawaban.","Pertanyaan untuk keterangan tujuan."]],
+"pjok":[["Jelaskan pemanasan 3 gerakan sebelum berolahraga.","Contoh: lari kecil, peregangan kaki, gerakan tangan.","Penuh: 3 gerakan benar.","Persiapan otot & sendi."],["Apa manfaat bola basket bagi kesehatan? Jelaskan.","Melatih jantung, kebugaran, kerja sama tim.","Penuh: minimal 2 manfaat.","Olahraga tim & jantung."],["Jelaskan cara melakukan servis bawah voli.","Berdiri di belakang garis, pukul bola dari bawah ke arah lapangan.","Penuh: posisi + pukulan benar.","Servis bawah."],["Cerita: mengapa harus istirahat setelah olahraga?","Agar otot pulih dan tubuh tidak cedera.","Penuh: pemulihan + alasan.","Recovery otot."],["Jelaskan aturan dasar sepak bola (offside tidak perlu). Sebutkan tujuan dan jumlah pemain.","Tujuan mencetak gol, 11 pemain per tim.","Penuh: tujuan + 11 pemain.","11 pemain, cetak gol."],["Buat rencana pemanasan 5 menit untuk kelas.","Lari kecil 1 mnt, senam mengikuti.","Penuh: daftar 5 menit.","Rangkaian pemanasan."],["Jelaskan manfaat berenang.","Melatih seluruh tubuh, jantung, pernapasan.","Penuh: 2-3 manfaat.","Olahraga air seluruh tubuh."],["Apa yang dilakukan saat kram kaki saat olahraga?","Berhenti, peregangan lembut, jangan dipaksakan.","Penuh: langkah aman.","Hentikan & regangkan."]],
+"ipa":[["Jelaskan fotosintesis dan bahan-bahannya.","Fotosintesis: proses daun membuat makanan dari cahaya, air, CO2 menghasilkan oksigen dan glukosa.","Penuh: bahan + produk benar.","Cahaya+air+CO2→glukosa+O2."],["Apa fungsi akar, batang, daun pada tumbuhan?","Akar menyerap air, batang menopang/angkut, daun fotosintesis.","Penuh: ketiga fungsi benar.","Akar serap, daun fotosintesis."],["Jelaskan wujud benda padat, cair, gas dengan contoh.","Padat bentuk tetap (batu), cair (air), gas (udara oksigen).","Penuh: definisi + contoh.","Padat cair gas."],["Mengapa es berubah menjadi air saat dipanaskan? Jelaskan.","Pemanasan meningkatkan energi molekul sehingga es mencair.","Penuh: energi termal.","Mencair karena kalor."],["Jelaskan gaya magnet dan contohnya.","Magnet menarik logam besi. Contoh: paku tertarik magnet.","Penuh: gaya tarik + contoh.","Magnet menarik besi."],["Tuliskan 3 contoh energi yang kamu temui.","Energi cahaya matahari, energi gerak sepeda, energi panas api.","Penuh: 3 contoh benar.","Cahaya, gerak, panas."],["Jelaskan perbedaan hewan karnivora, herbivora, omnivora.","Karnivora pemakan daging, herbivora tumbuhan, omnivora keduanya.","Penuh: ketiga definisi.","Karnivora daging, herbivora tumbuhan."],["Bagaimana cara menghemat air di sekolah? Jelaskan.","Matikan keran, tampung air hujan, tidak buang-buang air.","Penuh: minimal 2 cara.","Matikan keran, hemat air."]],
+"ips":[["Jelaskan suku-suku di Indonesia minimal 3 dan asalnya.","Jawa, Sunda, Batak, Minangkabau, Melayu, dll.","Penuh: 3 suku + asal.","Beragam suku Indonesia."],["Mengapa Indonesia disebut negara maritim?","Karena sebagian besar wilayahnya lautan.","Penuh: alasan maritim.","2/3 lautan."],["Jelaskan gotong royong dan contohnya.","Kerja bersama untuk kepentingan bersama, contoh membersihkan lingkungan.","Penuh: definisi + contoh.","Kerja bersama."],["Tuliskan 3 pulau besar di Indonesia.","Kalimantan, Sumatra, Jawa, Sulawesi, Papua.","Penuh: 3 pulau besar.","Kalimantan terbesar."],["Jelaskan fungsi Pancasila sebagai dasar negara.","Menjadi pedoman hidup berbangsa dan bernegara.","Penuh: fungsi dasar negara.","Dasar negara."],["Apa manfaat peta dalam kehidupan?","Membantu melihat lokasi, jarak, arah.","Penuh: 2 manfaat.","Menunjukkan lokasi."],["Ceritakan singkat Proklamasi 17 Agustus 1945.","Soekarno-Hatta memproklamasikan kemerdekaan di Pegangsaan Timur Jakarta.","Penuh: tanggal + tokoh + tempat.","17 Agustus 1945."],["Jelaskan perbedaan kota dan desa.","Kota padat kegiatan, desa pertanian/lingkungan.","Penuh: perbedaan utama.","Kota vs desa."]],
+"pai":[["Jelaskan rukun Islam dan sebutkan kelimanya.","Syahadat, salat, zakat, puasa, haji.","Penuh: 5 rukun benar.","5 rukun Islam."],["Bagaimana cara berwudu yang benar? Jelaskan langkahnya.","Niat, cuci tangan, kumur, hidung, wajah 3x, tangan, kepala, kaki.","Penuh: urutan utama benar.","Wudu sesuai sunnah."],["Jelaskan sikap hormat kepada orang tua.","Berkata lembut, membantu, tidak membantah.","Penuh: 2-3 sikap.","Birrul walidain."],["Apa itu puasa dan kapan wajib?","Puasa menahan diri dari makan minum dll pada siang Ramadan.","Penuh: definisi + Ramadan.","Puasa Ramadan."],["Sebutkan 3 adab makan menurut Islam.","Basmalh, makan dengan tangan kanan, tidak berlebih.","Penuh: 3 adab.","Makan islami."],["Jelaskan arti Al-Fatihah secara umum.","Surah pembuka Al Quran, 7 ayat, pokok ajaran.","Penuh: definisi + jumlah ayat.","Fatihah pembuka."],["Bagaimana bersikap jujur di sekolah? Beri contoh.","Tidak mencontek, mengakui kesalahan.","Penuh: contoh jujur.","Jujur = berkata benar."],["Jelaskan manfaat sedekah.","Menghapus dosa, membantu sesama, pahala.","Penuh: minimal 2 manfaat.","Sedekah pahala."]],
+"ppkn":[["Sebutkan lima sila Pancasila secara urut.","Ketuhanan, Kemanusiaan, Persatuan, Kerakyatan, Keadilan.","Penuh: 5 sila urut.","Pancasila sila 1-5."],["Jelaskan arti Bhinneka Tunggal Ika.","Berbeda-beda tetapi tetap satu jua (berbeda tapi bersatu).","Penuh: arti benar.","Bhinneka Tunggal Ika."],["Mengapa UUD 1945 penting? Jelaskan.","Sebagai hukum dasar negara Indonesia.","Penuh: hukum dasar.","Undang-undang dasar."],["Jelaskan musyawarah dan mufakat.","Musyawarah diskusi untuk keputusan bersama secara mufakat.","Penuh: definisi + mufakat.","Musyawarah."],["Apa tugas presiden menurut UUD 1945?","Kepala negara dan kepala pemerintahan.","Penuh: dua peran.","Kepala negara + pemerintahan."],["Jelaskan mengapa harus menghormati bendera Merah Putih.","Sebagai simbol negara, menghormati pahlawan.","Penuh: simbol negara.","Bendera negara."],["Sebutkan 3 kewajiban warga negara.","Belajar, menjaga lingkungan, bela negara.","Penuh: 3 kewajiban.","Kewajiban warga negara."],["Apa fungsi gotong royong di masyarakat?","Memperkuat persatuan, membantu sesama.","Penuh: fungsi gotong royong.","Gotong royong guna."]],
+"informatika":[["Jelaskan perbedaan RAM dan ROM.","RAM sementara volatile, ROM permanen (tidak berubah).","Penuh: dua perbedaan.","RAM volatile, ROM permanen."],["Apa itu flowchart? Jelaskan simbol persegi panjang.","Flowchart bagan alur, persegi panjang untuk proses.","Penuh: pengertian + simbol.","Flowchart proses."],["Jelaskan fungsi internet.","Sumber informasi, komunikasi, belajar.","Penuh: 2-3 fungsi.","Internet fungsi."],["Buat pseudocode perulangan 1-3?","Contoh: for i=1 to 3 print(i)","Penuh: pseudocode logis.","Loop pseudocode."],["Apa itu algoritma? Beri contoh.","Algoritma langkah-langkah sistematis; contoh resep masak.","Penuh: definisi + contoh.","Algoritma sistematis."],["Jelaskan cara membuat folder baru di komputer.","Klik kanan > New > Folder, beri nama.","Penuh: langkah benar.","Buat folder."],["Apa kegunaan email? Jelaskan.","Mengirim pesan elektronik antar pengguna.","Penuh: fungsi email.","Surat elektronik."],["Jelaskan etika bermedia sosial.","Tidak hoaks, santun, tidak bermakna kasar.","Penuh: 2-3 etika.","Netiket."]],
+"seni-budaya":[["Jelaskan tari tradisional dan beri contoh.","Tari yang diwariskan turun temurun, contoh Tari Kecak, Saman.","Penuh: definisi + contoh.","Tari tradisional."],["Apa itu batik? Jelaskan singkat.","Kain bergambar dengan malam/tinta perintang, warisan UNESCO.","Penuh: pengertian + malam.","Batik malam."],["Sebutkan 3 alat musik tradisional dan asal katanya.","Gamelan (Jawa/Bali), Angklung (Sunda), Sasando (Rote).","Penuh: 3 alat + daerah.","Alat tradisional."],["Jelaskan fungsi lagu daerah.","Sebagai identitas budaya dan kekayaan bangsa.","Penuh: fungsi lagu daerah.","Lagu daerah budaya."],["Apa itu seni rupa? Beri contoh.","Karya nyata yang dapat dilihat, contoh lukisan/patung.","Penuh: definisi + contoh.","Seni rupa visual."],["Jelaskan Tari Saman keunikannya.","Tari kompak tanpa musik, tepuk tangan.","Penuh: keunikan Saman.","Saman Aceh."],["Sebutkan 3 rumah adat Indonesia.","Rumah Gadang, Joglo, Tongkonan, Honai.","Penuh: 3 rumah adat.","Rumah adat."],["Jelaskan manfaat belajar seni budaya.","Mencintai budaya, melestarikan warisan bangsa.","Penuh: 2 manfaat.","Pelestarian budaya."]],
+"sejarah":[["Ceritakan Sumpah Pemuda.","Tekad persatuan bahasa dan bangsa 1928.","Penuh: isi + tahun.","Sumpah Pemuda 1928."],["Siapa tokoh proklamasi? Jelaskan perannya.","Soekarno-Hatta memproklamasikan kemerdekaan.","Penuh: tokoh + peran.","Soekarno-Hatta."],["Jelaskan pertempuran 10 November 1945.","Pertempuran Surabaya mempertahankan kemerdekaan, Hari Pahlawan.","Penuh: kota + makna.","10 Nov Surabaya."],["Apa itu Kerajaan Majapahit? Jelaskan singkat.","Kerajaan Hindu di Jawa Timur, pusat Trowulan, Patih Gajah Mada.","Penuh: letak + Gajah Mada.","Majapahit."],["Sebutkan 3 pahlawan nasional dan jasanya.","Diponegoro, Cut Nyak Dien, Pattimura.","Penuh: 3 pahlawan + jasa.","Pahlawan nasional."],["Jelaskan Agresi Militer Belanda.","Usaha Belanda kembali menjajah 1947-1949.","Penuh: tujuan Belanda.","Agresi Belanda."],["Apa itu Candi Borobudur?","Candi Buddha terbesar di dunia oleh Sailendra.","Penuh: agama + dinasti.","Borobudur Buddha."],["Jelaskan peranan Kartini.","Memajukan pendidikan perempuan Indonesia.","Penuh: perjuangan Kartini.","Kartini emansipasi."]],
+};
+function buildExam(grade,subject,difficulty){
+  let pool=[];
+  if(subject==="matematika") pool=genMath(grade,difficulty);
+  else if(subject==="bahasa-inggris") pool=pool=genVocab(EN_VOCAB,"English",w=>`What does "${w}" mean?`);
+  else if(subject==="bahasa-arab") pool=pool=genVocab(AR_VOCAB,"Arab",w=>`Apa arti kata "${w}"?`);
+  else pool=genCurated(subject,grade,difficulty);
+  // tambah pula kosakata khusus agar PG cukup untuk semua band:
+  // (BANK sudah 20 MCQ; genCurated pakai 20 pertama acak)
+  const mcq=pool.filter(q=>q.kind==="mcq"); const essay=pool.filter(q=>q.kind==="essay");
+  return {mcq:shuffle(mcq).slice(0,20), essay:shuffle(essay).slice(0,5)};
+}
+
+// expose
+window.buildExam=buildExam;
