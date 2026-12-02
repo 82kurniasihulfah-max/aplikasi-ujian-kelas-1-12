@@ -80,7 +80,7 @@
   _add("pai", _p("Subuh|2 rakaat;Dzuhur|4 rakaat;Asr|4 rakaat;Magrib|3 rakaat;Isya|4 rakaat;Rukun Islam|5 perkara;Rukun Iman|6 perkara;Jumlah surah pendek Al-Ikhlas|4 ayat;Jumlah surah Al-Falaq|5 ayat;Jumlah surah An-Nas|6 ayat;Jumlah surah Al-Kausar|3 ayat;Jumlah surah Al-Asr|3 ayat;Jumlah surah Al-Fil|5 ayat;Jumlah surah Al-Lahab|5 ayat;Jumlah surah An-Nasr|3 ayat;Jumlah surah Al-Kafirun|6 ayat"), function(a,b){ return 'Fakta ibadah: '+a+' — jumlahnya?'; }, function(a,b){ return a+' : '+b+'.'; });
 
   // PPKn
-  _add("ppkn", _p("Pasal 1|NKRI; Pasal 27|Kewajiban warga negara;Pasal 28|Hak asasi manusia;Pasal 29|Ketuhanan; Pasal 31|Pendidikan; Pasal 33|Perekonomian;Pasal 34|Fakir miskin dipelihara negara;Pasal 37|Bendera dan lambang negara"), function(a,b){ return 'Isi '+a+' mengenai?'; }, function(a,b){ return a+' : '+b+'.'; });
+  _add("ppkn", _p("Pasal 1|NKRI;Pasal 27|Kewajiban warga negara;Pasal 28|Hak asasi manusia;Pasal 29|Ketuhanan;Pasal 31|Pendidikan;Pasal 33|Perekonomian;Pasal 34|Fakir miskin dipelihara negara;Pasal 37|Perubahan UUD"), function(a,b){ return 'Isi '+a+' mengenai?'; }, function(a,b){ return a+' : '+b+'.'; });
   _add("ppkn", _p("MPR|Majelis Permusyawaratan Rakyat;DPR|Dewan Perwakilan Rakyat;MA|Mahkamah Agung;MK|Mahkamah Konstitusi;KY|Komisi Yudisial;BPK|Badan Pemeriksa Keuangan;BI|Bank Indonesia"), function(a,b){ return '"'+a+'" kepanjangan dari?'; }, function(a,b){ return a+' adalah '+b+'.'; });
   _add("ppkn", _p("17 helai bulu sayap Garuda|17 Agustus;8 helai bulu ekor|8;19 helai bulu pangkal ekor|19;45 helai pada leher|45"), function(a,b){ return 'Simbol Garuda: '+a+' bermakna?'; }, function(a,b){ return 'Bulu Garuda melambangkan tahun 17-8-1945.'; });
 
@@ -151,7 +151,7 @@
         else if(kind===12){ a=R(4,20); b=R(2,12); ans=Math.round(0.5*a*b); q="Luas segitiga alas "+a+" tinggi "+b+" = ?"; o=_numOpts(ans,10,R,_shuf); ok=o.indexOf(String(ans)); ex="½×"+a+"×"+b+"="+ans+"."; }
         else if(kind===13){ a=R(2,12); ans=a*a*a; q="Volume kubus sisi "+a+" = ?"; o=_numOpts(ans,50,R,_shuf); ok=o.indexOf(String(ans)); ex=a+"³="+ans+"."; }
         else if(kind===14){ a=R(2,15); b=R(3,12); c=R(2,10); ans=a*b*c; q="Volume balok "+a+"×"+b+"×"+c+" = ?"; o=_numOpts(ans,40,R,_shuf); ok=o.indexOf(String(ans)); ex=a+"×"+b+"×"+c+"="+ans+"."; }
-        else if(kind===15){ a=R(2,10); ans=a*2; q="Keliling segitiga sama sisi sisi "+a+" = ?"; o=_numOpts(ans,8,R,_shuf); ok=o.indexOf(String(ans)); ex="3×"+a+"="+ans+"."; }
+        else if(kind===15){ a=R(2,10); ans=a*3; q="Keliling segitiga sama sisi sisi "+a+" = ?"; o=_numOpts(ans,8,R,_shuf); ok=o.indexOf(String(ans)); ex="3×"+a+"="+ans+"."; }
         else if(kind===16){ a=R(10,90); b=R(10,90); c=R(10,90); ans=Math.round((a+b+c)/3); q="Rata-rata dari "+a+", "+b+", "+c+" = ? (dibulatkan)"; o=_numOpts(ans,8,R,_shuf); ok=o.indexOf(String(ans)); ex="("+a+"+"+b+"+"+c+")/3="+ans+"."; }
         else if(kind===17){ a=R(2,9); b=R(2,9); ans=a*b; q="LCM dari "+a+" dan "+b+"? (cari kelipatan bersama terkecil)"; var l=Math.ceil(ans/Math.max(a,b))*Math.max(a,b); // fallback sederhana, tapi untuk acak kita pakai perkalian sebagai jawaban yang dilipatkan: pakai contoh aman
           // gunakan ans=a*b sebagai kelipatan bersama (bukan selalu terkecil) -> ubah soal menjadi "Kelipatan dari X dan Y adalah?"
@@ -163,10 +163,10 @@
         else if(kind===20){ a=R(3,19); b=R(2,9); ans=a*b+2; q="Jika x = "+a+", hitung "+b+"x + 2 = ?"; o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex=b+"×"+a+"+2="+ans+"."; }
         else if(kind===21){ a=R(2,9); ans=a*a*3.14; ans=Math.round(ans); q="Luas lingkaran jari-jari "+a+" (π≈3,14) dibulatkan?"; o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex="π×"+a+"²≈"+ans+"."; }
         else if(kind===22){ a=R(3,15); ans=2*3.14*a; ans=Math.round(ans); q="Keliling lingkaran jari-jari "+a+" (π≈3,14) dibulatkan?"; o=_numOpts(ans,15,R,_shuf); ok=o.indexOf(String(ans)); ex="2×3,14×"+a+"≈"+ans+"."; }
-        else if(kind===23){ a=R(5,50); b=R(2,10); ans=a*b; q="Harga "+b+" buku @ "+a+" ribu = "+ans+" ribu"; o=_numOpts(ans,30,R,_shuf); ok=o.indexOf(String(ans)); ex=b+"×"+a+"="+ans+" ribu."; }
+        else if(kind===23){ a=R(5,50); b=R(2,10); ans=a*b; q="Harga "+b+" buku @ "+a+" ribu adalah? "; o=_numOpts(ans,30,R,_shuf); ok=o.indexOf(String(ans)); ex=b+"×"+a+"="+ans+" ribu."; }
         else if(kind===24){ a=R(100,900); b=R(1,9); ans=Math.floor(a/b); q=a+" : "+b+" dibulatkan ke bawah = ?"; o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex=a+"/"+b+"≈"+ans+"."; }
-        else if(kind===25){ a=R(1,10); ans=a*a+1; q="Urutan: "+(a*a)+", "+(ans)+", ? (selisih tetap 1)"; o=_numOpts(ans+2,5,R,_shuf); var nxt=ans+2; ok=o.indexOf(String(nxt)); ex="Selisih 1, jadi "+ans+"+1="+nxt+"."; }
-        else if(kind===26){ a=R(2,12); ans=a*10; q=a+" lusin = "+ans+" buah"; o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex="1 lusin=12, jadi "+a+"×10."; }
+        else if(kind===25){ a=R(1,10); ans=a*a+1; q="Urutan: "+(a*a)+", "+(ans)+", ? (selisih tetap 1)"; o=_numOpts(ans+1,5,R,_shuf); var nxt=ans+1; ok=o.indexOf(String(nxt)); ex="Selisih 1, jadi "+ans+"+1="+nxt+"."; }
+        else if(kind===26){ a=R(2,12); ans=a*12; q=a+" lusin = ? buah"; o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex="1 lusin=12, jadi "+a+"×12."; }
         else if(kind===27){ a=R(2,9); b=R(2,9); ans=a*a+b*b; q="Hipotenusa segitiga siku-siku kaki "+a+" dan "+b+" (akar kuadrat) dibulatkan? akar("+ans+")"; var h=Math.sqrt(ans); q="Akar kuadrat dari "+ans+" dibulatkan?"; ans=Math.round(h); o=_numOpts(ans,3,R,_shuf); ok=o.indexOf(String(ans)); ex="√"+ (a*a+b*b) +"≈"+ans+"."; }
         else if(kind===28){ a=R(2,20); ans=(a+1)*(a-1); q="("+a+"+1)×("+a+"-1) = ?"; o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex="("+ (a+1) +")×("+ (a-1) +")="+ans+"."; }
         else if(kind===29){ a=R(1,20); ans=a*100; q=a+"×100 = ?"; o=_numOpts(ans,100,R,_shuf); ok=o.indexOf(String(ans)); ex=a+"×100="+ans+"."; }

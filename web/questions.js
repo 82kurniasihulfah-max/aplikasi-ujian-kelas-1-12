@@ -37,8 +37,8 @@ const BANK = {
 ["Tubuh perlu istirahat setelah berolahraga agar?",["Lemah","Pulih tenaga","Sering sakit","Tidak fit"],1,"Recovery/pemulihan."],
 ["Tendangan penalti dilakukan dari titik?",["Tengah lapangan","Titik penalti 11 meter","Sudut","Tengah gawang"],1,"11 meter dari gawang."],
 ["Pencak silat berasal dari?",["Jawa, Indonesia","China","Jepang","Korea"],0,"Pencak silat Indonesia."],
-["Gerakan menelan bola ke gawang basket disebut?",["Shooting","Passing","Dribbling","Lay up adalah layup bukan shooting saja"],0,"Shooting = tembakan."],
-["Jumlah poin 3 dalam basket terjadi dari?",["Lemparan bebas","Garis 3 poin","Lay up","Tepatnya dari luar garis 3 poin"],1,"Tembakan 3 angka."],
+["Gerakan memasukkan bola ke ring basket disebut?",["Shooting","Passing","Dribbling","Lay up"],0,"Shooting = tembakan."],
+["Jumlah poin 3 dalam basket terjadi dari?",["Lemparan bebas","Dari luar garis 3 poin","Lay up","Dari dalam garis 3 poin"],1,"Tembakan 3 angka."],
 ["Sebelum berenang kita pemanasan untuk?",["Takut air","Kesiapan otot","Tidak bisa","Tidak penting"],1,"Kesiapan tubuh."],
 ["Alat yang dipakai untuk memukul kok adalah?",["Tongkat","Raket","Bola","Batang"],1,"Raket bulu tangkis."],
 ["Atletik lari jarak jauh biasanya?",["100 m","1500 m+","50 m","Tongkat"],1,"Jarak jauh >1500m."],
@@ -78,17 +78,17 @@ const BANK = {
 ["Mata uang resmi Indonesia?",["Ringgit","Rupiah","Dolar","Yen"],1,"Rupiah."],
 ["Tokoh proklamator?",["Soekarno & Hatta","Ki Hajar Dewantara & Soekarno","Bung Karno & Bung Tomo","Soeharto & Hatta"],0,"Soekarno-Hatta."],
 ["Gunung tertinggi di Indonesia?",["Semeru","Jaya Wijaya (Carstensz)","Rinjani","Kerinci"],1,"Puncak Jaya Wijaya."],
-["Negara tetangga Indonesia di barat?",["Malaysia (Kalimantan)","Malaysia (Semenanjung)","Filipina","Singapura"],1,"Malaysia di Semenanjung berbatasan barat."],
+["Negara tetangga Indonesia di utara?",["Malaysia (Kalimantan)","Malaysia (Semenanjung)","Filipina","Singapura"],1,"Malaysia (Semenanjung) di utara Indonesia."],
 ["Lembaga yang beranggotakan DPR dan DPD adalah?",["DPR","DPD","MPR","Presiden"],2,"MPR beranggotakan DPR dan DPD."],
-["Lagu wajib nasional yang bertema angkat?",["Indonesia Raya","Garuda Pancasila","Halo-Halo Bandung","Maju Tak Gentar"],0,"Indonesia Raya."],
+["Lagu kebangsaan Indonesia adalah?",["Indonesia Raya","Garuda Pancasila","Halo-Halo Bandung","Maju Tak Gentar"],0,"Indonesia Raya."],
 ["Samudra terbesar di dunia adalah?",["Atlantik","Pasifik","Hindia","Arktik"],1,"Pasifik terluas."],
 ["Fosil homo sapiens ditemukan di?",["Sangiran","Ngandong","Wajak","Trinil"],2,"Wajak kediri."],
 ["Sungai terpanjang di Indonesia?",["Musi","Kapuas","Bengawan Solo","Barito"],1,"Kapuas terpanjang di Kalimantan."],
 ["Ibukota provinsi Jawa Barat?",["Cirebon","Bandung","Bekasi","Bogor"],1,"Bandung."],
-["Negara terbesar di Asia Tenggara daratan?",["Indonesia","Myanmar / Thailand daratan","Vietnam","Malaysia"],1,"Myanmar daratan terluas; Indonesia kepulauan terbesar."],
+["Negara terbesar di Asia Tenggara daratan?",["Indonesia","Myanmar","Vietnam","Malaysia"],1,"Myanmar daratan terluas; Indonesia kepulauan terbesar."],
 ["Simbol peta yang menunjukkan gunung?",["Segitiga","Lingkaran","Garis","Titik"],0,"Segitiga gunung."],
 ["UUD 1945 disahkan pada?",["18 Agustus 1945","17 Agustus 1945","1 Juni 1945","7 September 1945"],0,"18 Agustus 1945 PPKI."],
-["Nama lain Pancasila sila pertama?",["Ketuhanan Yang Maha Esa","Kemanusiaan","Persatuan","Demokrasi"],0,"Sila 1 Ketuhanan."],
+["Bunyi sila pertama Pancasila adalah?",["Ketuhanan Yang Maha Esa","Kemanusiaan","Persatuan","Demokrasi"],0,"Sila 1 Ketuhanan."],
 ],
 "pai": [
 ["Rukun Islam yang ada 5, zakat adalah rukun ke-?",["1","2","3","4"],2,"Zakat rukun ke-3 (Syahadat, Salat, Zakat, Puasa, Haji)."],
@@ -103,13 +103,13 @@ const BANK = {
 ["Rukun haji yang dilakukan di Arafah adalah wajib?",["Ihram","Wukuf di Arafah","Thawaf","Sa'i"],1,"Wukuf Arafah."],
 ["Iman kepada malaikat artinya?",["Malaikat adalah makhluk Allah","Malaikat manusia","Malaikat tidak ada","Malaikat jin"],0,"Percaya malaikat."],
 ["Kata 'salat' hukumnya?",["Wajib","Sunnah","Haram","Makruh"],0,"Salat wajib."],
-["Guru/dosen hari akhir adalah?",["Malaikat Jibril","Malaikat Raqib","Allah","Nabi"],2,"Allah yang menghitung amal."],
+["Siapa yang paling mengetahui hari akhir menurut agama Islam?",["Malaikat Jibril","Malaikat Raqib","Allah","Nabi"],2,"Allah yang menghitung amal."],
 ["Dua kalimat syahadat menyebut?",["Allah & Muhammad","Yesus & Maria","Musa & Firaun","Allah & Nabi lain"],0,"Allah & Muhammad."],
 ["Zakat fitrah diberikan?",["Setelah Idulfitri","Sebelum/bersamaan Idul Fitri","Awal Ramadan","Hari raya haji"],1,"Sebelum Idulfitri / saat fitri."],
 ["Buku-buku Allah kecuali Al Quran adalah?",["Taurat, Zabur, Injil","Alkitab","Tidak ada","Hanya Al Quran"],0,"Taurat Zabur Injil."],
 ["Air yang suci untuk bersuci?",["Air keruh","Air mutlak bersih","Air kotor","Air kopi"],1,"Air mutlak."],
 ["Doa setelah makan?",["Alhamdulillah","Bismillah","Amin","Barakallahu"] ,0,"Hamdalah setelah makan."],
-["Apa itu Al-Kitab?",["Kitab suci Nabi Isa","Kitab suci Nabi Muhammad","Kitab suci Nabi Musa","Kitab suci Nabi Ibrahim"],0,"Al-Kitab = Injil untuk Nabi Isa."],
+["Kitab suci Nabi Isa adalah?",["Injil","Al Quran","Taurat","Zabur"],0,"Injil untuk Nabi Isa."],
 ["Makna 'Alhamdulillah' adalah?",["Segala puji bagi Allah","Maha Suci Allah","Allah Maha Pengasih","Allah Maha Besar hanya untuk takbir"],0,"Alhamdulillah arti pujian bagi Allah."],
 ["Jumlah shalat wajib dalam sehari?",["5 waktu","3 waktu","4 waktu","6 waktu"],0,"5 waktu: Subuh, Zuhur, Asar, Magrib, Isya."],
 ["Lailatul Qadar lebih baik dari?",["1000 bulan","100 bulan","10 bulan","1 tahun"],0,"Lebih baik dari 1000 bulan."],
@@ -145,7 +145,7 @@ const BANK = {
 ["Software yang tidak bisa diubah disebut?",["Firmware","Middleware","Algorithm","Program"],0,"Firmware."],
 ["Bahasa pemrograman untuk web frontend?",["Python","HTML/CSS/JS","SQL","Java C Compiler"],1,"HTML/CSS/JS web."],
 ["Unit terkecil data digital?",["Byte","Bit","Kilobyte","Megabyte"],1,"Bit 0/1."],
-["Internet kepanjangan dari?",["International Network","Interconnected Network","Internal Network","Inter Network"],3,"Inter Network asal kata."],
+["Internet kepanjangan dari?",["International Network","Interconnected Network","Internal Network","Intranet Network"],1,"Interconnected Network = jaringan yang saling terhubung."],
 ["Fungsi tombol Ctrl+C?",["Paste","Copy","Cut","Save"],1,"Copy."],
 ["1 byte = ? bit",["8 bit","10 bit","4 bit","16 bit"],0,"1 byte 8 bit."],
 ["Alat input utama?",["Monitor","Keyboard","Printer","Speaker"],1,"Keyboard input."],
@@ -155,7 +155,7 @@ const BANK = {
 ["RAM bersifat?",["Permanen","Volatile/sementara","Optik","Magnetik saja"],1,"Volatile."],
 ["Untuk berbagi file secara umum biasa memakai?",["USB lokal","Cloud storage","Kabel","Disket"],1,"Cloud storage."],
 ["Simbol untuk logika DAN adalah?",["OR","AND (∧)","NOT","XOR"],1,"AND."],
-["Program yang dibuat untuk malware disebut?",["Antivirus","Malware","Compiler","Browser"],1,"Malware jahat."],
+["Program jahat yang merusak komputer disebut?",["Antivirus","Malware","Compiler","Browser"],1,"Malware adalah program jahat."],
 ["Ekstensi dokumen Word?",[".txt",".docx",".jpg",".mp3"],1,"docx."],
 ["JavaScript adalah bahasa untuk?",["Backend compiler","Interaktivitas web","Kalkulasi saja","Pembuatan musik"],1,"Interaktivitas web."],
 ],
@@ -174,7 +174,7 @@ const BANK = {
 ["Motif batik Mega Mendung berasal dari?",["Cirebon","Solo","Yogyakarta","Pekalongan"],0,"Cirebon."],
 ["Pementasan wayang memakai dalang sebagai?",["Sang penari","Pencerita/pemain boneka","Penyanyi","Pelukis"],1,"Dalang."],
 ["Tari Piring berasal dari?",["Minangkabau, Sumatra Barat","Bali","Jawa","Betawi"],0,"Piring Minang."],
-["Warna sekunder dihasilkan dari campuran primer?",["Hijau dari biru+kuning","Merah dari biru+kuning","Ungu dari merah+kuning","Oranye dari biru+merah adalah oranye benar"],0,"Hijau biru+kuning."],
+["Warna sekunder dihasilkan dari campuran primer?",["Hijau dari biru+kuning","Merah dari biru+kuning","Ungu dari merah+kuning","Oranye dari biru+kuning"],0,"Hijau biru+kuning."],
 ["Alat musik angklung dari bambu asal?",["Sunda, Jawa Barat","Mandailing","Jawa Timur","Maluku"],0,"Angklung Sunda."],
 ["Monas berada di?",["Jakarta","Surabaya","Medan","Makassar"],0,"Monas Jakarta."],
 ["Lagu daerah 'Ampar-Ampar Pisang' dari?",["Kalimantan Selatan","Jawa","Bali","Papua"],0,"Kalsel."],
@@ -191,7 +191,7 @@ const BANK = {
 ["Kerajaan Sriwijaya berpusat di?",["Palembang, Sumatra","Jawa Timur","Kalimantan","Sulawesi"],0,"Sriwijaya Palembang."],
 ["Perang Padri 1803-1837 adalah?",["Padri vs Belanda","Padri vs Inggris","Padri vs kaum adat saja","Padri vs Mataram"],0,"Padri vs Belanda."],
 ["Tokoh pahlawan Maluku?",["Pattimura","Diponegoro","Imam Bonjol","Sisingamangaraja","Kartini"],0,"Pattimura."],
-["Bendera Belanda dikibarkan kembali di Jakarta setelah merdeka setahun berikutnya?",["1946 (insiden Hotel Yamato)","1945 Merdeka","1944","1947"],0,"1946 Yamato Surabaya."],
+["Bendera Belanda dikibarkan kembali di Surabaya setelah merdeka?",["1945 (insiden Hotel Yamato)","1946","1944","1947"],0,"Insiden Hotel Yamato Surabaya 1945."],
 ["Kongres Pemuda 1928 menghasilkan Sumpah Pemuda di?",["Jakarta","Bandung","Surabaya","Jogja","Semarang"],0,"Jakarta (Kongres Pemuda II)."],
 ["Tokoh emansipasi wanita?",["R.A. Kartini","Cut Meutia","Martha Christina Tiahahu","K.H. Dewantara","Bung Hatta"],0,"Kartini."],
 ["Pertempuran 10 November 1945 di?",["Surabaya","Bandung","Jakarta","Semarang","Medan"],0,"Surabaya."],
@@ -326,7 +326,7 @@ window.buildExam=buildExam;
     // arah kebalikan: B -> A
     pairs.forEach(function(pb){
       var a=pb[0], b=pb[1];
-      var opts=_opts(pairs,a,1);
+      var opts=_opts(pairs,a,0);
       var ok=opts.indexOf(a);
       if(ok<0) return;
       BANK[subject].push([qfn(b,a), opts, ok, exfn(b,a)]);
@@ -351,12 +351,12 @@ window.buildExam=buildExam;
   // ==================================================================
   // 3) BAHASA INDONESIA — Antonim, sinonim, baku, imbuhan
   // ==================================================================
-  var antonymBi=_p("besar|kecil;tinggi|rendah;cepat|lambat;panas|dingin;terang|gelap;kaya|miskin;kuat|lemah;senang|sedih;baik|buruk;benar|salah;atas|bawah;depan|belakang;jauh|dekat;keras|lunak;berat|ringan;luas|sempit;panjang|pendek;bersih|kotor;baru|lama;tua|muda;hidup|mati;siang|malam;naik|turun;buka|tutup;menang|kalah;rajin|malas;pintar|bodoh;majemuk|majmuk|rusak|bagus|awal|akhir;maju|mundur;dalam|luar;kiri|kanan;timur|barat;utara|selatan;sehat|sakit;asli|palsu;kaku|lentur;tajam|tumpul;halus|kasar;ramai|sepi;cerah|muram;murah|mahal;selamat|celaka;penuh|kosong;hadir|absen;pergi|pulang;tidur|bangun;damai|perang;suka|benci;berani|pengecut;manis|pahit;aktif|pasif;putih|hitam");
+  var antonymBi=_p("besar|kecil;tinggi|rendah;cepat|lambat;panas|dingin;terang|gelap;kaya|miskin;kuat|lemah;senang|sedih;baik|buruk;benar|salah;atas|bawah;depan|belakang;jauh|dekat;keras|lunak;berat|ringan;luas|sempit;panjang|pendek;bersih|kotor;baru|lama;tua|muda;hidup|mati;siang|malam;naik|turun;buka|tutup;menang|kalah;rajin|malas;pintar|bodoh;majemuk|tunggal|rusak|baik|awal|akhir;maju|mundur;dalam|luar;kiri|kanan;timur|barat;utara|selatan;sehat|sakit;asli|palsu;kaku|lentur;tajam|tumpul;halus|kasar;ramai|sepi;cerah|muram;murah|mahal;selamat|celaka;penuh|kosong;hadir|absen;pergi|pulang;tidur|bangun;damai|perang;suka|benci;berani|pengecut;manis|pahit;aktif|pasif;putih|hitam");
   antonymBi=antonymBi.filter(function(p,i,a){ return a.findIndex(function(q){return q[0]===p[0]&&q[1]===p[1];})===i; });
   _addPairs("bahasa-indonesia", antonymBi, function(a){ return 'Antonim dari "'+a+'" adalah?'; }, function(a,b){ return 'Antonim dari '+a+' adalah '+b+'.'; });
   _addPairsRev("bahasa-indonesia", antonymBi, function(a){ return 'Antonim dari "'+a+'" adalah?'; }, function(a,b){ return 'Antonim dari '+a+' adalah '+b+'.'; });
 
-  var synonymBi=_p("cepat|kilat;besar|raksasa;kecil|mungil;senang|gembira;sedih|duka;pandai|cerdas;rajin|tekun;lambat|lelet;kaya|berada;miskin|melarat;gelap|kelam;kuat|kokoh;marah|murka;takut|cemas;wangi|harum;sehat|bugar;baru|anyar;lama|kuno;tahu|paham;lihat|tengok;pergi|berangkat;datang|hadir;bicara|berkata;rumah|kediaman;bohong|dusta;gembira|riang;terang|jelas;indah|elok;murah|ringan harga|mahal|tinggi harga");
+  var synonymBi=_p("cepat|kilat;besar|raksasa;kecil|mungil;senang|gembira;sedih|duka;pandai|cerdas;rajin|tekun;lambat|lelet;kaya|berada;miskin|melarat;gelap|kelam;kuat|kokoh;marah|murka;takut|gentar;wangi|harum;sehat|bugar;baru|anyar;lama|kuno;tahu|paham;lihat|tengok;pergi|berangkat;datang|hadir;bicara|berkata;rumah|kediaman;bohong|dusta;gembira|riang;terang|jelas;indah|elok;murah|terjangkau");
   synonymBi=synonymBi.filter(function(p){ return p[0] && p[1]; });
   _addPairs("bahasa-indonesia", synonymBi, function(a){ return 'Sinonim (kata semakna) dari "'+a+'" adalah?'; }, function(a,b){ return a+' mempunyai arti sama dengan '+b+'.'; });
 
@@ -389,7 +389,7 @@ window.buildExam=buildExam;
   var prov=_p("Aceh|Banda Aceh;Sumatra Utara|Medan;Sumatra Barat|Padang;Riau|Pekanbaru;Jambi|Jambi;Sumatra Selatan|Palembang;Bengkulu|Bengkulu;Lampung|Bandar Lampung;Kepulauan Bangka Belitung|Pangkal Pinang;Kepulauan Riau|Tanjung Pinang;Banten|Serang;Jawa Barat|Bandung;Jawa Tengah|Semarang;Yogyakarta|Yogyakarta;Jawa Timur|Surabaya;Bali|Denpasar;Nusa Tenggara Barat|Mataram;Nusa Tenggara Timur|Kupang;Kalimantan Barat|Pontianak;Kalimantan Tengah|Palangkaraya;Kalimantan Selatan|Banjarbaru;Kalimantan Timur|Samarinda;Kalimantan Utara|Tanjung Selor;Sulawesi Utara|Manado;Sulawesi Tengah|Palu;Sulawesi Selatan|Makassar;Sulawesi Tenggara|Kendari;Sulawesi Barat|Mamuju;Gorontalo|Gorontalo;Maluku|Ambon;Maluku Utara|Sofifi;Papua|Jayapura;Papua Barat|Manokwari;Papua Selatan|Merauke;Papua Tengah|Nabire;Papua Pegunungan|Wamena;Papua Barat Daya|Sorong");
   _addPairs("ips", prov, function(a){ return 'Ibu kota provinsi "'+a+'" adalah?'; }, function(a,b){ return 'Ibu kota '+a+' adalah '+b+'.'; });
   _addPairsRev("ips", prov, function(a){ return 'Provinsi dengan ibu kota "'+a+'" adalah?'; }, function(a,b){ return b+' adalah ibu kota '+a+'.'; });
-  _addPairs("ips", _p("Pasifik|Samudra terbesar di dunia;Atlantik|Samudra di barat benua Amerika dan timur benua Europa;Hindia|Samudra di selatan Asia;Arktik|Samudra terkecil di kutub utara;Asia|Benua terbesar di dunia;Afrika|Benua terbesar kedua;Indonesia|Negara kepulauan terbesar di dunia;Kalimantan|Pulau terbesar di Indonesia;Kapuas|Sungai terpanjang di Indonesia;Jaya Wijaya|Gunung tertinggi di Indonesia;Rupiah|Mata uang resmi Indonesia;Indonesia Raya|Lagu kebangsaan Indonesia;Merah Putih|Warna bendera Indonesia"), function(a){ return 'Fakta geografi "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
+  _addPairs("ips", _p("Pasifik|Samudra terbesar di dunia;Atlantik|Samudra di timur benua Amerika dan barat benua Eropa-Afrika;Hindia|Samudra di selatan Asia;Arktik|Samudra terkecil di kutub utara;Asia|Benua terbesar di dunia;Afrika|Benua terbesar kedua;Indonesia|Negara kepulauan terbesar di dunia;Kalimantan|Pulau terbesar di Indonesia;Kapuas|Sungai terpanjang di Indonesia;Jaya Wijaya|Gunung tertinggi di Indonesia;Rupiah|Mata uang resmi Indonesia;Indonesia Raya|Lagu kebangsaan Indonesia;Merah Putih|Warna bendera Indonesia"), function(a){ return 'Fakta geografi "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addPairs("ips", _p("17 Agustus 1945|Proklamasi kemerdekaan;18 Agustus 1945|Pengesehan UUD 1945;28 Oktober 1928|Sumpah Pemuda;1 Juni 1945|Hari lahir Pancasila;10 November 1945|Pertempuran Surabaya Hari Pahlawan;1 Maret 1949|Serangan Umum di Yogyakarta;20 Mei 1908|Hari Kebangkitan Nasional;2 Mei|Hari Pendidikan Nasional (peringatan Ki Hajar Dewantara)"), function(a){ return 'Tanggal "'+a+'" diperingati sebagai?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addEssay("ips", prov, {q:function(a,b){return 'Jelaskan provinsi "'+a+'" — ibu kotanya, pulau yang ditempati, dan salah satu ciri khasnya.';}, sa:function(a,b){return a+' beribu kota '+b+'.';}, gg:function(a,b){return 'Penuh: ibu kota '+b+' benar dan ada ciri khas. Sebagian: ibu kota benar.';}, ex:function(a,b){return a+' beribu kota '+b+'.';}});
 
@@ -412,8 +412,8 @@ window.buildExam=buildExam;
   // 7) PPKn — sila, pasal, lembaga, tanggal
   // ==================================================================
   _addPairs("ppkn", _p("Ketuhanan Yang Maha Esa|Sila pertama Pancasila;Kemanusiaan yang adil dan beradab|Sila kedua Pancasila;Persatuan Indonesia|Sila ketiga Pancasila;Kerakyatan yang dipimpin oleh hikmat kebijaksanaan|Sila keempat Pancasila;Keadilan sosial bagi seluruh rakyat Indonesia|Sila kelima Pancasila;Bhinneka Tunggal Ika|Semboyan bangsa yang artinya berbeda-beda tetapi tetap satu jua;Garuda Pancasila|Lambang negara Indonesia"), function(a){ return 'Bunyi dari "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
-  _addPairs("ppkn", _p("Pasal 35|Bendera Negara;Pasal 36|Lagu Kebangsaan;Pasal 37|Lambang Negara;Pasal 28Hak Asasi Manusia;Pasal 29|Kepercayaan kepada Tuhan Yang Maha Esa;Pasal 30|Bela negara;Pasal 31|Pendidikan;Pasal 33|Perekonomian;Pasal 34|Kesejahteraan sosial;Pasal 27|Kewarganegaraan"), function(a){ return '"'+a+'" mengatur tentang?'; }, function(a,b){ return a+' mengatur '+b+'.'; });
-  _addPairs("ppkn", _p("DPR|Lembaga legislatif pembuat undang-undang;MPR|Pemegang kedaulatan rakyat menurut UUD 1945;DPD|Dewan perwakilan daerah;Presiden|Kepala negara dan kepala pemerintahan;Mahkamah Agung|Kekuasaan kehakiman;Komisi Pemberantasan Korupsi|Lembaga pemberantasan korupsi"), function(a){ return 'Fungsi "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
+  _addPairs("ppkn", _p("Pasal 35|Bendera Negara;Pasal 36|Lagu Kebangsaan;Pasal 36A|Lambang Negara;Pasal 28|Hak Asasi Manusia;Pasal 29|Kepercayaan kepada Tuhan Yang Maha Esa;Pasal 30|Bela negara;Pasal 31|Pendidikan;Pasal 33|Perekonomian;Pasal 34|Kesejahteraan sosial;Pasal 27|Kewarganegaraan"), function(a){ return '"'+a+'" mengatur tentang?'; }, function(a,b){ return a+' mengatur '+b+'.'; });
+  _addPairs("ppkn", _p("DPR|Lembaga legislatif pembuat undang-undang;MPR|Lembaga beranggotakan DPR dan DPD;DPD|Dewan perwakilan daerah;Presiden|Kepala negara dan kepala pemerintahan;Mahkamah Agung|Kekuasaan kehakiman;Komisi Pemberantasan Korupsi|Lembaga pemberantasan korupsi"), function(a){ return 'Fungsi "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addPairs("ppkn", _p("17 Agustus 1945|Proklamasi;1 Juni 1945|Lahirnya Pancasila;18 Agustus 1945|Pengesehan UUD 1945;28 Oktober 1928|Sumpah Pemuda;10 Desember 1948|Hari Hak Asasi Manusia sedunia"), function(a){ return 'Tanggal "'+a+'" diperingati sebagai?'; }, function(a,b){ return a+' : '+b+'.'; });
 
   // ==================================================================
@@ -429,7 +429,7 @@ window.buildExam=buildExam;
   // ==================================================================
   // 9) SENI BUDAYA — wilayah/seni, campuran warna, keluarga alat
   // ==================================================================
-  _addPairs("seni-budaya", _p("Bali|Tari Kecak;Jawa|Wayang kulit;Aceh|Tari Saman;Minangkabau|Tari Piring;Sunda|Angklung;Papua|Tifa;Batak|Gondang;Toraja|Tongkonan;Betawi|Tanjidor;Dayak|Tari Piring Dayak;Bugis|Tari Pattenung"), function(a){ return 'Kesenian khas "'+a+'" adalah?'; }, function(a,b){ return b+' adalah kesenian khas '+a+'.'; });
+  _addPairs("seni-budaya", _p("Bali|Tari Kecak;Jawa|Wayang kulit;Aceh|Tari Saman;Minangkabau|Tari Piring;Sunda|Angklung;Papua|Tifa;Batak|Gondang;Toraja|Tari Pa'gellu;Betawi|Tanjidor;Dayak|Tari Mandau;Bugis|Tari Pattenung"), function(a){ return 'Kesenian khas "'+a+'" adalah?'; }, function(a,b){ return b+' adalah kesenian khas '+a+'.'; });
   _addPairs("seni-budaya", _p("Bali|Tari Kecak (kearifan lokal: tari dengan tari Kecak);Aceh|Tari Saman;Minangkabau|Tari Piring (tari piring);Sunda|Angklung (alat musik angklung);Jawa Barat|Tari Jaipong;Jawa|Wayang kulit (pertunjukan wayang);Papua|Tifa (tifa untuk tari);Batak|Gondang (alat musik gondang)"), function(a){ return 'Kesenian "'+a+'" terkenal adalah?'; }, function(a,b){ return b+'.'; });
   _addPairs("seni-budaya", _p("Biru + kuning|Hijau;Merah + biru|Ungu;Merah + kuning|Oranye;Merah primer|Warna dasar;Biru primer|Warna dasar;Kuning primer|Warna dasar"), function(a){ return 'Hasil campuran warna "'+a+'" adalah?'; }, function(a,b){ return a+' menghasilkan '+b+'.'; });
   _addPairs("seni-budaya", _p("Suling|Alat tiup;Seruling|Alat tiup;Serunai|Alat tiup;Angklung|Alat pukul (shaker);Gendang|Alat pukul;Gamelan|Alat pukul;Kecapi|Alat petik;Gitar|Alat petik"), function(a){ return 'Keluarga alat musik "'+a+'" adalah?'; }, function(a,b){ return a+' termasuk '+b+'.'; });
@@ -439,14 +439,14 @@ window.buildExam=buildExam;
   // ==================================================================
   _addPairs("sejarah", _p("Tarumanegara|Kerajaan Hindu tertua di Indonesia;Sriwijaya|Kerajaan Budha di Sumatra;Majapahit|Kerajaan Hindu di Jawa;Mataram Kuno|Kerajaan Budha di Jawa;Demak|Kerajaan Islam pertama di Jawa;Sailendra|Dinasti pendiri Borobudur"), function(a){ return 'Fakta sejarah "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addPairs("sejarah", _p("Gajah Mada|Mahapatih Majapahit;Diponegoro|Pahlawan Perang Diponegoro;Cut Nyak Dien|Pahlawan dari Aceh;Pattimura|Pahlawan dari Maluku;R.A. Kartini|Pahlawan emansipasi wanita;Ki Hajar Dewantara|Bapak Pendidikan Nasional;Soekarno|Proklamator Indonesia;Mohammad Hatta|Proklamator Indonesia;Sultan Hasanuddin|Pahlawan dari Sulawesi Selatan"), function(a){ return 'Tokoh "'+a+'" dikenal sebagai?'; }, function(a,b){ return a+' : '+b+'.'; });
-  _addPairs("sejarah", _p("1293|Berdirinya Majapahit oleh Raden Wijaya;1602|Berdirinya VOC;1945|Proklamasi Indonesia;1948|Agresi Militer Belanda II (di Yogyakarta);1949|Konferensi Meja Bundar;1950|Republik Indonesia Serikat (RIS)"), function(a){ return 'Peristiwa sejarah pada tahun "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
+  _addPairs("sejarah", _p("1293|Berdirinya Majapahit oleh Raden Wijaya;1602|Berdirinya VOC;1945|Proklamasi Indonesia;1948|Agresi Militer Belanda II (di Yogyakarta);1949|Konferensi Meja Bundar;1950|Pembubaran Republik Indonesia Serikat (RIS)"), function(a){ return 'Peristiwa sejarah pada tahun "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
 
   // ==================================================================
   // 11) PJOK — pemain, alat, tujuan, asal
   // ==================================================================
   _addPairs("pjok", _p("sepak bola|11;basket|5;voli indoor|6;handball|7;futsal|5;baseball|9"), function(a){ return 'Jumlah pemain satu tim "'+a+'" di lapangan adalah?'; }, function(a,b){ return b+' adalah jumlah pemain '+a+'.'; });
   _addPairs("pjok", _p("bulu tangkis|Raket dan kok;voli|Bola dan net;sepak bola|Bola dan gawang;basket|Bola dan ring;tenis|Raket dan net;golf|Tongkat golf"), function(a){ return 'Peralatan utama "'+a+'" adalah?'; }, function(a,b){ return b+' adalah peralatan utama '+a+'.'; });
-  _addPairs("pjok", _p("rounders|Inggris;baseball|Amerika Serikat;basket|Amerika Serikat;voli|Amerika Serikat;karate|Jepang;taekwondo|Korea;taekwondo?"), function(a){ return 'Olahraga "'+a+'" berasal dari?'; }, function(a,b){ return a+' berasal dari '+b+'.'; });
+  _addPairs("pjok", _p("rounders|Inggris;baseball|Amerika Serikat;basket|Amerika Serikat;voli|Amerika Serikat;karate|Jepang;taekwondo|Korea"), function(a){ return 'Olahraga "'+a+'" berasal dari?'; }, function(a,b){ return a+' berasal dari '+b+'.'; });
 
   // ==================================================================
   // 12) ESSAYS tambahan dari data paket
@@ -498,7 +498,7 @@ window.buildExam=buildExam;
       else if(kind===17){ var a=rnd(3,30); ans=a*a-1; q=a+'² - 1 = ?'; o=pickOpts(ans,30); ok=o.indexOf(String(ans)); ex=a+'²-1 = '+a*a+'-1 = '+ans+'.'; }
       else if(kind===18){ var a=rnd(5,25); ans=2*a; q='Dua kali '+a+' ditambah 0 adalah?'; o=pickOpts(ans,10); ok=o.indexOf(String(ans)); ex='2×'+a+'='+ans+'.'; }
       else if(kind===19){ var a=rnd(10,99); ans=a-9; q='Angka satu kurang dari sembilan pada '+a+'? (hanya pengurangan 9)'; ans=a-9; q=a+' - 9 = ?'; o=pickOpts(ans,10); ok=o.indexOf(String(ans)); ex=a+'-9='+ans+'.'; }
-      else if(kind===20){ var x=rnd(2,20), t=rnd(2,10); ans=x+t; q='x + '+t+' = '+ans+' jika x = '+x+'? (soal cepat)'; o=pickOpts(ans,5); ok=o.indexOf(String(ans)); ex=x+'+'+t+'='+ans+'.'; }
+      else if(kind===20){ var x=rnd(2,20), t=rnd(2,10); ans=x+t; q='Jika x = '+x+', hitung x + '+t+' = ?'; o=pickOpts(ans,5); ok=o.indexOf(String(ans)); ex=x+'+'+t+'='+ans+'.'; }
       else if(kind===21){ var x=rnd(3,15); ans=3*x; q='3 × '+x+' = ?'; o=pickOpts(ans,10); ok=o.indexOf(String(ans)); ex='3×'+x+'='+ans+'.'; }
       else if(kind===22){ var a=rnd(100,900), b=rnd(100,900); ans=a*b; q=a+' × '+b+' untuk kelas atas? gunakan '+Math.floor(a/100)+'×'+b+' (jawaban dihitung penuh '+ans+')'; // simplifikasi: pakai contoh kecil yang benar
         var a2=rnd(3,9), b2=rnd(3,9); ans=a2*b2; q=a2+' × '+b2+' (versi sederhana) = ?'; o=pickOpts(ans,10); ok=o.indexOf(String(ans)); ex=a2+'×'+b2+'='+ans+'.'; }
@@ -516,7 +516,8 @@ window.buildExam=buildExam;
       if(k%4===0){
         out.push(mke('Hitung '+a+' + '+b+' dan tunjukkan cara menjumlahnya dengan rincian.', 'Penjumlahan bersusun: '+(a+b)+'.', 'Penuh: hasil '+(a+b)+' dan cara benar. Sebagian: hasil benar.', 'Hasil '+a+'+'+b+'='+(a+b)+'.'));
       } else if(k%4===1){
-        out.push(mke('Cerita soal: Seorang penjual memiliki '+a+' bungkus permen, setiap bungkus berisi '+rnd(2,9)+' permen, lalu ia menambah '+rnd(10,99)+' permen. Berapa jumlah permen sekarang? Jelaskan langkahnya.', 'Contoh: '+a+'×? (sesuaikan) — hasil yang dihitung benar dari bilangan yang diberikan.', 'Penuh: operasi benar dan hasil konsisten dengan bilangan soal. Sebagian: operasi benar.', 'Tulis operasi perkalian lalu penjumlahan dan hitung hasilnya.'));
+        var e1=rnd(2,9), e2=rnd(10,99), etot=a*e1+e2;
+        out.push(mke('Cerita soal: Seorang penjual memiliki '+a+' bungkus permen, setiap bungkus berisi '+e1+' permen, lalu ia menambah '+e2+' permen. Berapa jumlah permen sekarang? Jelaskan langkahnya.', etot+'.', 'Penuh: hasil '+etot+' dan langkah × lalu + benar. Sebagian: hasil benar.', etot+' permen.'));
       } else if(k%4===2){
         out.push(mke('Jelaskan cara menghitung '+a+' − '+b+' (jika hasil negatif, tulis hasilnya).', 'Pengurangan bersusun memberikan '+(a-b)+'.', 'Penuh: hasil '+(a-b)+' dan cara pinjam yang benar.', 'Hasil '+a+'−'+b+'='+(a-b)+'.'));
       } else {
@@ -649,7 +650,7 @@ console.log('Bank soal aktif:', (typeof window!=="undefined" && window.__bankCou
   function _addRev(subject, rows, qfn, exfn){
     rows.forEach(function(pb){
       var a=pb[0], b=pb[1];
-      var opts=_opts(rows,a,1);
+      var opts=_opts(rows,a,0);
       var ok=opts.indexOf(a);
       if(ok<0) return;
       BANK[subject].push([qfn(b,a), opts, ok, exfn(b,a)]);
@@ -667,7 +668,7 @@ console.log('Bank soal aktif:', (typeof window!=="undefined" && window.__bankCou
   var pjokEquip=_p("bulu tangkis|Raket dan kok;sepak bola|Bola dan gawang;basket|Bola dan ring;voli|Bola dan net;tenis|Raket dan net;tenis meja|Bet dan bola kecil;golf|Tongkat golf;renang|Kolam renang;senam|Matras");
   _add("pjok", pjokEquip, function(a){ return 'Peralatan utama "'+a+'" adalah?'; }, function(a,b){ return b+' adalah peralatan utama '+a+'.'; });
   _addRev("pjok", pjokEquip, function(a){ return 'Peralatan "'+a+'" digunakan dalam olahraga?'; }, function(a,b){ return a+' digunakan dalam '+b+'.'; });
-  var pjokHealth=_p("Otot kaki|Membantu berjalan dan berlari;Otot dada| Membantu pernapasan;Otot perut|Menjaga keseimbangan tubuh;Otot punggung|Menopang postur tubuh;Vitamin C|Membantu daya tahan tubuh;Protein|Membantu pertumbuhan otot;Karbohidrat|Sebagai sumber energi utama;Lemak|Sebagai cadangan energi;Mineral|Membantu fungsi tubuh;Serat|Membantu pencernaan");
+  var pjokHealth=_p("Otot kaki|Membantu berjalan dan berlari;Otot dada|Membantu pernapasan;Otot perut|Menjaga keseimbangan tubuh;Otot punggung|Menopang postur tubuh;Vitamin C|Membantu daya tahan tubuh;Protein|Membantu pertumbuhan otot;Karbohidrat|Sebagai sumber energi utama;Lemak|Sebagai cadangan energi;Mineral|Membantu fungsi tubuh;Serat|Membantu pencernaan");
   _add("pjok", pjokHealth, function(a){ return 'Fungsi atau manfaat "'+a+'" yang tepat adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addEss("pjok", pjokSports, {q:function(a,b){return 'Jelaskan cara bermain "'+a+'" dan jumlah pemainnya.';}, sa:function(a,b){return a+' dimainkan '+b+' pemain per tim.';}, gg:function(a,b){return 'Penuh: menjelaskan '+b+' pemain dan cara bermain dasar.';}, ex:function(a,b){return a+' '+b+' pemain.';}});
 
@@ -684,7 +685,7 @@ console.log('Bank soal aktif:', (typeof window!=="undefined" && window.__bankCou
   _addEss("sejarah", _p("Sriwijaya|Kerajaan Budha di Sumatra;Majapahit|Kerajaan Hindu di Jawa;Mataram Kuno|Kerajaan Budha-Hindu di Jawa;VOC|Perusahaan dagang Belanda"), {q:function(a,b){return 'Ceritakan secara singkat kerajaan atau lembaga "'+a+'" ('+b+').';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: menjelaskan '+b+' dengan benar.';}, ex:function(a,b){return a+' : '+b+'.';}});
 
   // ---------- Seni tambahan ----------
-  var seniRegions=_p("Bali|Tari Kecak;Aceh|Tari Saman;Minangkabau|Tari Piring;Sunda|Angklung;Jawa Barat|Tari Jaipong;Papua|Tari Tifa;Batak|Gondang;Toraja|Tongkonan;Betawi|Lenong;Banjar|Tari Baksa;Dayak|Tari Piring (Dayak);Sasak|Tari Perang Lombok;Bugis|Tari Baleganci;Melayu|Tari Zapin;Nias|Tari Maena");
+  var seniRegions=_p("Bali|Tari Kecak;Aceh|Tari Saman;Minangkabau|Tari Piring;Sunda|Angklung;Jawa Barat|Tari Jaipong;Papua|Tari Tifa;Batak|Gondang;Toraja|Tari Pa'gellu;Betawi|Lenong;Banjar|Tari Baksa;Dayak|Tari Mandau;Sasak|Tari Perang Lombok;Bugis|Tari Baleganci;Melayu|Tari Zapin;Nias|Tari Maena");
   _add("seni-budaya", seniRegions, function(a){ return 'Kesenian khas dari "'+a+'" adalah?'; }, function(a,b){ return b+' berasal dari '+a+'.'; });
   _addRev("seni-budaya", seniRegions, function(a){ return 'Kesenian "'+a+'" berasal dari daerah?'; }, function(a,b){ return a+' berasal dari '+b+'.'; });
   _add("seni-budaya", _p("Kecak|Tari Bali;Saman|Tari Aceh;Piring|Tari Minangkabau;Jaipong|Tari Sunda;Tifa|Tari Papua;Gondang|Musik Batak"), function(a){ return '"'+a+'" adalah nama tari atau musik dari?'; }, function(a,b){ return a+' : '+b+'.'; });
@@ -797,7 +798,7 @@ console.log('Expansion 2 selesai. Counts:', (typeof window!=="undefined" && wind
   _add("pai", _p("Subuh|2 rakaat;Dzuhur|4 rakaat;Asr|4 rakaat;Magrib|3 rakaat;Isya|4 rakaat;Rukun Islam|5 perkara;Rukun Iman|6 perkara;Jumlah surah pendek Al-Ikhlas|4 ayat;Jumlah surah Al-Falaq|5 ayat;Jumlah surah An-Nas|6 ayat;Jumlah surah Al-Kausar|3 ayat;Jumlah surah Al-Asr|3 ayat;Jumlah surah Al-Fil|5 ayat;Jumlah surah Al-Lahab|5 ayat;Jumlah surah An-Nasr|3 ayat;Jumlah surah Al-Kafirun|6 ayat"), function(a,b){ return 'Fakta ibadah: '+a+' — jumlahnya?'; }, function(a,b){ return a+' : '+b+'.'; });
 
   // PPKn
-  _add("ppkn", _p("Pasal 1|NKRI; Pasal 27|Kewajiban warga negara;Pasal 28|Hak asasi manusia;Pasal 29|Ketuhanan; Pasal 31|Pendidikan; Pasal 33|Perekonomian;Pasal 34|Fakir miskin dipelihara negara;Pasal 37|Bendera dan lambang negara"), function(a,b){ return 'Isi '+a+' mengenai?'; }, function(a,b){ return a+' : '+b+'.'; });
+  _add("ppkn", _p("Pasal 1|NKRI;Pasal 27|Kewajiban warga negara;Pasal 28|Hak asasi manusia;Pasal 29|Ketuhanan;Pasal 31|Pendidikan;Pasal 33|Perekonomian;Pasal 34|Fakir miskin dipelihara negara;Pasal 37|Perubahan UUD"), function(a,b){ return 'Isi '+a+' mengenai?'; }, function(a,b){ return a+' : '+b+'.'; });
   _add("ppkn", _p("MPR|Majelis Permusyawaratan Rakyat;DPR|Dewan Perwakilan Rakyat;MA|Mahkamah Agung;MK|Mahkamah Konstitusi;KY|Komisi Yudisial;BPK|Badan Pemeriksa Keuangan;BI|Bank Indonesia"), function(a,b){ return '"'+a+'" kepanjangan dari?'; }, function(a,b){ return a+' adalah '+b+'.'; });
   _add("ppkn", _p("17 helai bulu sayap Garuda|17 Agustus;8 helai bulu ekor|8;19 helai bulu pangkal ekor|19;45 helai pada leher|45"), function(a,b){ return 'Simbol Garuda: '+a+' bermakna?'; }, function(a,b){ return 'Bulu Garuda melambangkan tahun 17-8-1945.'; });
 
@@ -868,7 +869,7 @@ console.log('Expansion 2 selesai. Counts:', (typeof window!=="undefined" && wind
         else if(kind===12){ a=R(4,20); b=R(2,12); ans=Math.round(0.5*a*b); q="Luas segitiga alas "+a+" tinggi "+b+" = ?"; o=_numOpts(ans,10,R,_shuf); ok=o.indexOf(String(ans)); ex="½×"+a+"×"+b+"="+ans+"."; }
         else if(kind===13){ a=R(2,12); ans=a*a*a; q="Volume kubus sisi "+a+" = ?"; o=_numOpts(ans,50,R,_shuf); ok=o.indexOf(String(ans)); ex=a+"³="+ans+"."; }
         else if(kind===14){ a=R(2,15); b=R(3,12); c=R(2,10); ans=a*b*c; q="Volume balok "+a+"×"+b+"×"+c+" = ?"; o=_numOpts(ans,40,R,_shuf); ok=o.indexOf(String(ans)); ex=a+"×"+b+"×"+c+"="+ans+"."; }
-        else if(kind===15){ a=R(2,10); ans=a*2; q="Keliling segitiga sama sisi sisi "+a+" = ?"; o=_numOpts(ans,8,R,_shuf); ok=o.indexOf(String(ans)); ex="3×"+a+"="+ans+"."; }
+        else if(kind===15){ a=R(2,10); ans=a*3; q="Keliling segitiga sama sisi sisi "+a+" = ?"; o=_numOpts(ans,8,R,_shuf); ok=o.indexOf(String(ans)); ex="3×"+a+"="+ans+"."; }
         else if(kind===16){ a=R(10,90); b=R(10,90); c=R(10,90); ans=Math.round((a+b+c)/3); q="Rata-rata dari "+a+", "+b+", "+c+" = ? (dibulatkan)"; o=_numOpts(ans,8,R,_shuf); ok=o.indexOf(String(ans)); ex="("+a+"+"+b+"+"+c+")/3="+ans+"."; }
         else if(kind===17){ a=R(2,9); b=R(2,9); ans=a*b; q="LCM dari "+a+" dan "+b+"? (cari kelipatan bersama terkecil)"; var l=Math.ceil(ans/Math.max(a,b))*Math.max(a,b); // fallback sederhana, tapi untuk acak kita pakai perkalian sebagai jawaban yang dilipatkan: pakai contoh aman
           // gunakan ans=a*b sebagai kelipatan bersama (bukan selalu terkecil) -> ubah soal menjadi "Kelipatan dari X dan Y adalah?"
@@ -880,10 +881,10 @@ console.log('Expansion 2 selesai. Counts:', (typeof window!=="undefined" && wind
         else if(kind===20){ a=R(3,19); b=R(2,9); ans=a*b+2; q="Jika x = "+a+", hitung "+b+"x + 2 = ?"; o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex=b+"×"+a+"+2="+ans+"."; }
         else if(kind===21){ a=R(2,9); ans=a*a*3.14; ans=Math.round(ans); q="Luas lingkaran jari-jari "+a+" (π≈3,14) dibulatkan?"; o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex="π×"+a+"²≈"+ans+"."; }
         else if(kind===22){ a=R(3,15); ans=2*3.14*a; ans=Math.round(ans); q="Keliling lingkaran jari-jari "+a+" (π≈3,14) dibulatkan?"; o=_numOpts(ans,15,R,_shuf); ok=o.indexOf(String(ans)); ex="2×3,14×"+a+"≈"+ans+"."; }
-        else if(kind===23){ a=R(5,50); b=R(2,10); ans=a*b; q="Harga "+b+" buku @ "+a+" ribu = "+ans+" ribu"; o=_numOpts(ans,30,R,_shuf); ok=o.indexOf(String(ans)); ex=b+"×"+a+"="+ans+" ribu."; }
+        else if(kind===23){ a=R(5,50); b=R(2,10); ans=a*b; q="Harga "+b+" buku @ "+a+" ribu adalah? "; o=_numOpts(ans,30,R,_shuf); ok=o.indexOf(String(ans)); ex=b+"×"+a+"="+ans+" ribu."; }
         else if(kind===24){ a=R(100,900); b=R(1,9); ans=Math.floor(a/b); q=a+" : "+b+" dibulatkan ke bawah = ?"; o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex=a+"/"+b+"≈"+ans+"."; }
-        else if(kind===25){ a=R(1,10); ans=a*a+1; q="Urutan: "+(a*a)+", "+(ans)+", ? (selisih tetap 1)"; o=_numOpts(ans+2,5,R,_shuf); var nxt=ans+2; ok=o.indexOf(String(nxt)); ex="Selisih 1, jadi "+ans+"+1="+nxt+"."; }
-        else if(kind===26){ a=R(2,12); ans=a*10; q=a+" lusin = "+ans+" buah"; o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex="1 lusin=12, jadi "+a+"×10."; }
+        else if(kind===25){ a=R(1,10); ans=a*a+1; q="Urutan: "+(a*a)+", "+(ans)+", ? (selisih tetap 1)"; o=_numOpts(ans+1,5,R,_shuf); var nxt=ans+1; ok=o.indexOf(String(nxt)); ex="Selisih 1, jadi "+ans+"+1="+nxt+"."; }
+        else if(kind===26){ a=R(2,12); ans=a*12; q=a+" lusin = ? buah"; o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex="1 lusin=12, jadi "+a+"×12."; }
         else if(kind===27){ a=R(2,9); b=R(2,9); ans=a*a+b*b; q="Hipotenusa segitiga siku-siku kaki "+a+" dan "+b+" (akar kuadrat) dibulatkan? akar("+ans+")"; var h=Math.sqrt(ans); q="Akar kuadrat dari "+ans+" dibulatkan?"; ans=Math.round(h); o=_numOpts(ans,3,R,_shuf); ok=o.indexOf(String(ans)); ex="√"+ (a*a+b*b) +"≈"+ans+"."; }
         else if(kind===28){ a=R(2,20); ans=(a+1)*(a-1); q="("+a+"+1)×("+a+"-1) = ?"; o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex="("+ (a+1) +")×("+ (a-1) +")="+ans+"."; }
         else if(kind===29){ a=R(1,20); ans=a*100; q=a+"×100 = ?"; o=_numOpts(ans,100,R,_shuf); ok=o.indexOf(String(ans)); ex=a+"×100="+ans+"."; }

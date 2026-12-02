@@ -25,7 +25,7 @@
   function _addRev(subject, rows, qfn, exfn){
     rows.forEach(function(pb){
       var a=pb[0], b=pb[1];
-      var opts=_opts(rows,a,1);
+      var opts=_opts(rows,a,0);
       var ok=opts.indexOf(a);
       if(ok<0) return;
       BANK[subject].push([qfn(b,a), opts, ok, exfn(b,a)]);
@@ -43,7 +43,7 @@
   var pjokEquip=_p("bulu tangkis|Raket dan kok;sepak bola|Bola dan gawang;basket|Bola dan ring;voli|Bola dan net;tenis|Raket dan net;tenis meja|Bet dan bola kecil;golf|Tongkat golf;renang|Kolam renang;senam|Matras");
   _add("pjok", pjokEquip, function(a){ return 'Peralatan utama "'+a+'" adalah?'; }, function(a,b){ return b+' adalah peralatan utama '+a+'.'; });
   _addRev("pjok", pjokEquip, function(a){ return 'Peralatan "'+a+'" digunakan dalam olahraga?'; }, function(a,b){ return a+' digunakan dalam '+b+'.'; });
-  var pjokHealth=_p("Otot kaki|Membantu berjalan dan berlari;Otot dada| Membantu pernapasan;Otot perut|Menjaga keseimbangan tubuh;Otot punggung|Menopang postur tubuh;Vitamin C|Membantu daya tahan tubuh;Protein|Membantu pertumbuhan otot;Karbohidrat|Sebagai sumber energi utama;Lemak|Sebagai cadangan energi;Mineral|Membantu fungsi tubuh;Serat|Membantu pencernaan");
+  var pjokHealth=_p("Otot kaki|Membantu berjalan dan berlari;Otot dada|Membantu pernapasan;Otot perut|Menjaga keseimbangan tubuh;Otot punggung|Menopang postur tubuh;Vitamin C|Membantu daya tahan tubuh;Protein|Membantu pertumbuhan otot;Karbohidrat|Sebagai sumber energi utama;Lemak|Sebagai cadangan energi;Mineral|Membantu fungsi tubuh;Serat|Membantu pencernaan");
   _add("pjok", pjokHealth, function(a){ return 'Fungsi atau manfaat "'+a+'" yang tepat adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addEss("pjok", pjokSports, {q:function(a,b){return 'Jelaskan cara bermain "'+a+'" dan jumlah pemainnya.';}, sa:function(a,b){return a+' dimainkan '+b+' pemain per tim.';}, gg:function(a,b){return 'Penuh: menjelaskan '+b+' pemain dan cara bermain dasar.';}, ex:function(a,b){return a+' '+b+' pemain.';}});
 
@@ -60,7 +60,7 @@
   _addEss("sejarah", _p("Sriwijaya|Kerajaan Budha di Sumatra;Majapahit|Kerajaan Hindu di Jawa;Mataram Kuno|Kerajaan Budha-Hindu di Jawa;VOC|Perusahaan dagang Belanda"), {q:function(a,b){return 'Ceritakan secara singkat kerajaan atau lembaga "'+a+'" ('+b+').';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: menjelaskan '+b+' dengan benar.';}, ex:function(a,b){return a+' : '+b+'.';}});
 
   // ---------- Seni tambahan ----------
-  var seniRegions=_p("Bali|Tari Kecak;Aceh|Tari Saman;Minangkabau|Tari Piring;Sunda|Angklung;Jawa Barat|Tari Jaipong;Papua|Tari Tifa;Batak|Gondang;Toraja|Tongkonan;Betawi|Lenong;Banjar|Tari Baksa;Dayak|Tari Piring (Dayak);Sasak|Tari Perang Lombok;Bugis|Tari Baleganci;Melayu|Tari Zapin;Nias|Tari Maena");
+  var seniRegions=_p("Bali|Tari Kecak;Aceh|Tari Saman;Minangkabau|Tari Piring;Sunda|Angklung;Jawa Barat|Tari Jaipong;Papua|Tari Tifa;Batak|Gondang;Toraja|Tari Pa'gellu;Betawi|Lenong;Banjar|Tari Baksa;Dayak|Tari Mandau;Sasak|Tari Perang Lombok;Bugis|Tari Baleganci;Melayu|Tari Zapin;Nias|Tari Maena");
   _add("seni-budaya", seniRegions, function(a){ return 'Kesenian khas dari "'+a+'" adalah?'; }, function(a,b){ return b+' berasal dari '+a+'.'; });
   _addRev("seni-budaya", seniRegions, function(a){ return 'Kesenian "'+a+'" berasal dari daerah?'; }, function(a,b){ return a+' berasal dari '+b+'.'; });
   _add("seni-budaya", _p("Kecak|Tari Bali;Saman|Tari Aceh;Piring|Tari Minangkabau;Jaipong|Tari Sunda;Tifa|Tari Papua;Gondang|Musik Batak"), function(a){ return '"'+a+'" adalah nama tari atau musik dari?'; }, function(a,b){ return a+' : '+b+'.'; });
