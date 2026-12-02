@@ -24,7 +24,7 @@ function subjLabel(id){return (SUBJECTS.find(s=>s.id===id)||{}).label||id;}
 function tokenize(s){return (s||'').toLowerCase().split(/[^a-z0-9]+/).filter(w=>w.length>3);}
 function essayCorrect(st,sa){st=(st||'').trim();sa=(sa||'').trim();if(!st||!sa||st.length<10)return false;const tok=[...new Set(tokenize(sa))];if(!tok.length)return st.length>=20;const set=new Set(tokenize(st));const hit=tok.filter(t=>set.has(t)).length;return hit/tok.length>=0.3;}
 function scorePct(a,b){return b?Math.round(a/b*100):0;}
-const APP_VERSION='5.0.0',APP_BUILD=5;
+const APP_VERSION='6.0.0',APP_BUILD=6;
 function getAttempts(){try{return JSON.parse(localStorage.getItem('attempts')||'[]');}catch(e){return[];}}
 function setAttempts(a){try{localStorage.setItem('attempts',JSON.stringify(a.slice(0,100)));}catch(e){}}
 function getSettings(){try{return Object.assign({useTimer:false,timerMinutes:30,passScore:75,showKalah:true,showWrongInHistory:true},JSON.parse(localStorage.getItem('settings')||'{}'));}catch(e){return{useTimer:false,timerMinutes:30,passScore:75,showKalah:true,showWrongInHistory:true};}}
@@ -95,6 +95,8 @@ function startExam(){
   // acak urutan tapi pertahankan label jenis untuk feedback
   // shuffle ringan:
   for(let i=qs.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[qs[i],qs[j]]=[qs[j],qs[i]];}
+  // v6: acak juga urutan pilihan A-D, kunci tetap benar
+  qs.forEach(function(q){ if(q.kind!=='essay' && q.options && q.options.length>1){ const idx=q.options.map(function(_,i){return i;}); for(let i=idx.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[idx[i],idx[j]]=[idx[j],idx[i]];} q.options=idx.map(function(i){return q.options[i];}); q.correctIndex=idx.indexOf(q.correctIndex); } });
   const st0=getSettings();
   session={grade:sel.grade,subject:sel.subject,difficulty:sel.difficulty,qs,idx:0,selAns:null,essayDraft:'',locked:false,answers:Array(qs.length).fill(-1),essayAnswers:Array(qs.length).fill(''),correctCount:0,finished:false,score:0,startedAt:Date.now(),timerEnabled:!!st0.useTimer,timerMinutes:st0.timerMinutes||30,endsAt:st0.useTimer?Date.now()+(st0.timerMinutes||30)*60000:null,passScore:st0.passScore||75,timerId:null,timeUp:false};
   if(session.timerEnabled){session.timerId=setInterval(()=>{if(!session)return;const left=Math.max(0,Math.floor((session.endsAt-Date.now())/1000));const tb=$('timerBar');if(tb){tb.hidden=false;tb.className='timerBar'+(left<=60?' urgent':'');tb.textContent='Sisa waktu: '+String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0');}if(left<=0){clearInterval(session.timerId);session.timeUp=true;finish();}},1000);}
@@ -106,10 +108,11 @@ function curQ(){return session.qs[session.idx];}
 function renderQuestion(){
   const q=curQ(); const isEssay=q.kind==='essay';
   $('metaPill').textContent=`${subjLabel(session.subject)} • Kelas ${session.grade}`;
-  $('metaCount').textContent=`Soal ${session.idx+1} dari ${session.qs.length} • ${isEssay?'Uraian':'Pilihan Ganda'}${q.figure?' • Bergambar':''} • ${session.difficulty}`;
+  $('metaCount').textContent=`Soal ${session.idx+1} dari ${session.qs.length} • ${isEssay?'Uraian':'Pilihan Ganda'}${q.video?' • Bervideo':''}${q.figure?' • Bergambar':''} • ${session.difficulty}`;
   $('bar').style.width=((session.idx+(session.locked?1:0))/session.qs.length*100)+'%';
   $('qtext').textContent=q.question;
   const body=$('body'); body.innerHTML='';
+  if(q.video){const _v=document.createElement('div'); _v.className='qvideo'; _v.innerHTML=`<div class="qvideo-hd">▶ Video soal (offline) — perhatikan baik-baik, lalu jawab.</div>${String(q.video).endsWith('.gif')?`<img class="qfig-video" src="${q.video}" alt="video soal" loading="eager">`:`<video class="qfig-video" src="${q.video}" controls loop muted playsinline preload="auto"></video>`}`; body.appendChild(_v);}
   if(q.figure){const _fig=document.createElement('div'); _fig.className='qfig'; _fig.innerHTML=q.figure; body.appendChild(_fig);}
   if(isEssay){
     const ta=document.createElement('textarea'); ta.className='essay'; ta.value=session.essayDraft; ta.disabled=session.locked; ta.placeholder='Tulis jawaban lengkap di sini...';

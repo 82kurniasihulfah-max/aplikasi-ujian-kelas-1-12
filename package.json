@@ -1,6 +1,6 @@
 {
   "name": "aplikasi-ujian-kelas-1-12",
-  "version": "5.0.0",
+  "version": "6.0.0",
   "description": "Aplikasi ujian kelas 1-12 (Android/APK via Capacitor + GitHub Actions)",
   "scripts": {
     "sync": "npx cap sync",

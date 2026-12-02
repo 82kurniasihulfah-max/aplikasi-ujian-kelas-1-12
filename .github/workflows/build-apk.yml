@@ -43,6 +43,6 @@ jobs:
       - name: Release APK
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v5.0.0
-          name: Aplikasi Ujian v5.0.0
+          tag_name: v6.0.0
+          name: Aplikasi Ujian v6.0.0
           files: ./aplikasi-ujian-debug.apk
