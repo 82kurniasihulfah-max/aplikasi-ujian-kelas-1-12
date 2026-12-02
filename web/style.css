@@ -90,3 +90,47 @@ button{transition:transform .06s ease}
 button:active{transform:scale(.985)}
 .timerBar{font-size:15px}
 .hist li{align-items:flex-start}
+
+/* ===== v6.2: dark-mode contrast fix (feedback putih-di-putih) ===== */
+@media (prefers-color-scheme:dark){
+  .feedback{color:#f5f5f5}
+  .feedback.good{background:#0f2d1a;color:#d6f5e0;border-color:#2e7d4f}
+  .feedback.bad{background:#3a1414;color:#ffe1e1;border-color:#b3261e}
+  .feedback.good b,.feedback.bad b{color:#fff}
+  .opt.ok{background:#0f2d1a;color:#e8f8ec;border-color:#2e7d4f}
+  .opt.bad{background:#3a1414;color:#ffe8e8;border-color:#b3261e}
+  .opt.sel{background:#1c2a3a;color:#e6f0ff;border-color:#4c98d7}
+  .opt .L{background:#2a2a2a;color:#f5f5f5;border-color:#2e2e2e}
+  .err{background:#3a1414;color:#ffe1e1;border-color:#b3261e}
+  .badge.pass{background:#0f2d1a;color:#a7f3c1;border-color:#2e7d4f}
+  .badge.rem{background:#3a2a0a;color:#ffe38a;border-color:#d9b23a}
+  .profileCard{background:#1c2a3a;color:#e6f0ff;border-color:#2e4a66}
+  .profileCard .avatar{background:#2a3a4a;color:#fff}
+  .profileCard .mut{color:#b0c0d0}
+  .profileForm input{background:#2a2a2a;color:#f5f5f5;border-color:#2e2e2e}
+  .settings .row{background:#232323;color:#f5f5f5;border-color:#2e2e2e}
+  .settings input[type=number]{background:#2a2a2a;color:#f5f5f5;border-color:#2e2e2e}
+  .timerBar{background:#2a2a2a;color:#f5f5f5;border-color:#2e2e2e}
+  .timerBar.urgent{background:#3a1414;color:#ffe1e1;border-color:#b3261e}
+  .verBar{background:#1c2a3a;color:#d6e6ff;border-color:#2e4a66}
+  .verBar a{color:#8ec5ff}
+  header{background:#1a1a1a;border-color:#2e2e2e;color:#f5f5f5}
+  .sub,.eyebrow,.hint,.resultLabel{color:#b0b0b0}
+  .subjectList button.sel{background:#1c2a3a;border-color:#4c98d7;color:#e6f0ff}
+  .subjectList button.sel .t span{color:#b0c0d0}
+  .subjectList button.sel .t b{color:#fff}
+  .gradeGrid button.sel,.lvlRow button.sel{background:#2a5a8a;color:#fff;border-color:#2a5a8a}
+  .gradeGrid button.sel,.lvlRow button.sel span{color:#d6e6ff}
+  .qfig{background:#232323;border-color:#2e2e2e}
+  .qvideo{background:#1c2a3a;border-color:#2e4a66;color:#e6f0ff}
+  .qvideo-hd{color:#8ec5ff}
+  .qfig-video{background:#fff}
+  .histCtl select{background:#2a2a2a;color:#f5f5f5;border-color:#2e2e2e}
+  .histList-detail{color:#f5f5f5}
+  .hist li b{color:#fff}
+  .hist li small{color:#b0b0b0}
+  .review li{color:#f5f5f5}
+  .essay{color:#f5f5f5}
+  .track{background:#2a2a2a}
+  .card h2,.card h3{color:#f5f5f5}
+}

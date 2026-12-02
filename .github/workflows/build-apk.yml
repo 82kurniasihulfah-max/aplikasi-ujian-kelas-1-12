@@ -31,16 +31,16 @@ jobs:
         run: |
           APK=$(find android -name "*.apk" -path "*outputs/apk/release*" | head -1)
           echo "APK=$APK"
-          cp "$APK" ./aplikasi-ujian-v6.1.0.apk
-          ls -lh ./aplikasi-ujian-v6.1.0.apk
+          cp "$APK" ./aplikasi-ujian-v6.2.0.apk
+          ls -lh ./aplikasi-ujian-v6.2.0.apk
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: aplikasi-ujian-v6.1.0
-          path: ./aplikasi-ujian-v6.1.0.apk
+          name: aplikasi-ujian-v6.2.0
+          path: ./aplikasi-ujian-v6.2.0.apk
       - name: Release APK
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v6.1.0
-          name: Aplikasi Ujian v6.1.0
-          files: ./aplikasi-ujian-v6.1.0.apk
+          tag_name: v6.2.0
+          name: Aplikasi Ujian v6.2.0
+          files: ./aplikasi-ujian-v6.2.0.apk
