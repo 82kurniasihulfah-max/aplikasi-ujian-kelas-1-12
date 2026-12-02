@@ -78,7 +78,7 @@ const BANK = {
 ["Mata uang resmi Indonesia?",["Ringgit","Rupiah","Dolar","Yen"],1,"Rupiah."],
 ["Tokoh proklamator?",["Soekarno & Hatta","Ki Hajar Dewantara & Soekarno","Bung Karno & Bung Tomo","Soeharto & Hatta"],0,"Soekarno-Hatta."],
 ["Gunung tertinggi di Indonesia?",["Semeru","Jaya Wijaya (Carstensz)","Rinjani","Kerinci"],1,"Puncak Jaya Wijaya."],
-["Negara tetangga Indonesia di semenanjung bagian barat laut adalah?",["Malaysia","Thailand","Vietnam","Filipina"],0,"Malaysia (Semenanjung)."],
+["Negara yang wilayahnya di Semenanjung Malaysia dan bertetangga dengan Indonesia adalah?",["Malaysia","Thailand","Vietnam","Filipina"],0,"Malaysia di Semenanjung Malaysia."],
 ["Lembaga yang beranggotakan DPR dan DPD adalah?",["DPR","DPD","MPR","Presiden"],2,"MPR beranggotakan DPR dan DPD."],
 ["Lagu kebangsaan Indonesia adalah?",["Indonesia Raya","Garuda Pancasila","Halo-Halo Bandung","Maju Tak Gentar"],0,"Indonesia Raya."],
 ["Samudra terbesar di dunia adalah?",["Atlantik","Pasifik","Hindia","Arktik"],1,"Pasifik terluas."],
@@ -412,7 +412,7 @@ window.buildExam=buildExam;
   // 7) PPKn — sila, pasal, lembaga, tanggal
   // ==================================================================
   _addPairs("ppkn", _p("Ketuhanan Yang Maha Esa|Sila pertama Pancasila;Kemanusiaan yang adil dan beradab|Sila kedua Pancasila;Persatuan Indonesia|Sila ketiga Pancasila;Kerakyatan yang dipimpin oleh hikmat kebijaksanaan|Sila keempat Pancasila;Keadilan sosial bagi seluruh rakyat Indonesia|Sila kelima Pancasila;Bhinneka Tunggal Ika|Semboyan bangsa yang artinya berbeda-beda tetapi tetap satu jua;Garuda Pancasila|Lambang negara Indonesia"), function(a){ return 'Bunyi dari "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
-  _addPairs("ppkn", _p("Pasal 35|Bendera Negara;Pasal 36|Lagu Kebangsaan;Pasal 36A|Lambang Negara;Pasal 28|Hak Asasi Manusia;Pasal 29|Kepercayaan kepada Tuhan Yang Maha Esa;Pasal 30|Bela negara;Pasal 31|Pendidikan;Pasal 33|Perekonomian;Pasal 34|Kesejahteraan sosial;Pasal 27|Kewarganegaraan"), function(a){ return '"'+a+'" mengatur tentang?'; }, function(a,b){ return a+' mengatur '+b+'.'; });
+  _addPairs("ppkn", _p("Pasal 35|Bendera Negara;Pasal 36B|Lagu Kebangsaan;Pasal 36A|Lambang Negara;Pasal 28|Hak Asasi Manusia;Pasal 29|Kepercayaan kepada Tuhan Yang Maha Esa;Pasal 30|Bela negara;Pasal 31|Pendidikan;Pasal 33|Perekonomian;Pasal 34|Kesejahteraan sosial;Pasal 27|Kewarganegaraan"), function(a){ return '"'+a+'" mengatur tentang?'; }, function(a,b){ return a+' mengatur '+b+'.'; });
   _addPairs("ppkn", _p("DPR|Lembaga legislatif pembuat undang-undang;MPR|Lembaga beranggotakan DPR dan DPD;DPD|Dewan perwakilan daerah;Presiden|Kepala negara dan kepala pemerintahan;Mahkamah Agung|Kekuasaan kehakiman;Komisi Pemberantasan Korupsi|Lembaga pemberantasan korupsi"), function(a){ return 'Fungsi "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addPairs("ppkn", _p("17 Agustus 1945|Proklamasi;1 Juni 1945|Lahirnya Pancasila;18 Agustus 1945|Pengesehan UUD 1945;28 Oktober 1928|Sumpah Pemuda;10 Desember 1948|Hari Hak Asasi Manusia sedunia"), function(a){ return 'Tanggal "'+a+'" diperingati sebagai?'; }, function(a,b){ return a+' : '+b+'.'; });
 
@@ -873,7 +873,7 @@ console.log('Expansion 2 selesai. Counts:', (typeof window!=="undefined" && wind
         else if(kind===16){ a=R(10,90); b=R(10,90); c=R(10,90); ans=Math.round((a+b+c)/3); q="Rata-rata dari "+a+", "+b+", "+c+" = ? (dibulatkan)"; o=_numOpts(ans,8,R,_shuf); ok=o.indexOf(String(ans)); ex="("+a+"+"+b+"+"+c+")/3="+ans+"."; }
         else if(kind===17){ a=R(2,9); b=R(2,9); ans=a*b; q="LCM dari "+a+" dan "+b+"? (cari kelipatan bersama terkecil)"; var l=Math.ceil(ans/Math.max(a,b))*Math.max(a,b); // fallback sederhana, tapi untuk acak kita pakai perkalian sebagai jawaban yang dilipatkan: pakai contoh aman
           // gunakan ans=a*b sebagai kelipatan bersama (bukan selalu terkecil) -> ubah soal menjadi "Kelipatan dari X dan Y adalah?"
-          q="KPK (kelipatan bersama terkecil) dari "+a+" dan "+b+" adalah?"; { var gg=function(x,y){ while(y){ var tt=y; y=x%y; x=tt; } return x; }; ans=a*b/gg(a,b); } o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex="Kelipatan "+a+"×"+b+"="+ans+"."; }
+          q="KPK (kelipatan bersama terkecil) dari "+a+" dan "+b+" adalah?"; { var gg=function(x,y){ while(y){ var tt=y; y=x%y; x=tt; } return x; }; ans=a*b/gg(a,b); ex="KPK "+a+" dan "+b+" = "+ans+"."; } o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); }
         else if(kind===18){ a=R(1,12); b=R(1,12); // pecahan 1/2 dari angka
           ans=a*b/2; ans=Math.round(ans); q="Setengah dari "+(ans*2)+" = ?"; o=_numOpts(ans,10,R,_shuf); ok=o.indexOf(String(ans)); ex=(ans*2)+"/2="+ans+"."; }
         else if(kind===19){ a=R(20,90); ans=Math.round(a*10/100*10); // a% dari 100 = a, too trivial; instead persen dari 1000? 
@@ -900,7 +900,7 @@ console.log('Expansion 2 selesai. Counts:', (typeof window!=="undefined" && wind
         function(){ var a=R(3,9), b=R(4,12); return mke("Cerita: Di kelas ada "+a+" kotak berisi "+b+" kelereng. Berapa total kelereng? Jelaskan.", a+"×"+b+"="+(a*b)+" kelereng.", "Penuh: "+(a*b)+" dan penjelasan perkalian.", a+"×"+b+"="+(a*b)+"."); },
         function(){ var a=R(5,15), b=R(2,9); return mke("Jelaskan langkah menyelesaikan "+a+"×"+b+" dan tulis hasilnya.", a+"×"+b+"="+(a*b)+".", "Penuh: hasil "+(a*b)+" benar.", a+"×"+b+"="+(a*b)+"."); },
         function(){ var a=R(4,12), b=R(2,8); return mke("Sebuah persegi panjang panjang "+a+" cm lebar "+b+" cm. Hitung luas dan keliling, jelaskan rumusnya.", "L="+a+"×"+b+"="+(a*b)+" cm²; K=2×("+a+"+"+b+")="+ (2*(a+b)) +" cm.", "Penuh: luas "+(a*b)+" dan keliling "+(2*(a+b))+" benar.", "Luas=p×l, Keliling=2(p+l)."); },
-        function(){ var a=R(30,80), b=R(10,40); return mke("Toko menjual "+a+" kg gula, terjual "+b+" kg. Berapa sisa? Jelaskan.", "Sisa "+(a-b)+" kg.", "Penuh: "+(a-b)+" kg dan pengurangan benar.", a+"-"+b+"="+(a-b)+"."); },
+        function(){ var a=R(30,80); var b=R(10,a-1); return mke("Toko menjual "+a+" kg gula, terjual "+b+" kg. Berapa sisa? Jelaskan.", "Sisa "+(a-b)+" kg.", "Penuh: "+(a-b)+" kg dan pengurangan benar.", a+"-"+b+"="+(a-b)+"."); },
         function(){ var a=R(2,6), b=R(3,9), c=R(2,5); return mke("Hitung "+a+"×"+b+"+"+c+" langkah demi langkah.", a+"×"+b+"+"+c+"="+(a*b+c)+".", "Penuh: "+(a*b+c)+" benar.", "Kalikan dulu, lalu tambah."); },
         function(){ var a=R(10,30), b=R(2,6); return mke("Sebuah kubus sisi "+a+" cm. Jelaskan cara menghitung volume dan hasilnya.", "V="+a+"³="+(a*a*a)+" cm³.", "Penuh: volume "+(a*a*a)+" benar.", "V=s×s×s."); },
         function(){ var a=R(20,70), b=R(20,70); return mke("Rata-rata dari "+a+" dan "+b+" adalah? Jelaskan.", "Rata-rata "+((a+b)/2)+".", "Penuh: "+((a+b)/2)+" benar.", "Jumlah dibagi 2."); }
