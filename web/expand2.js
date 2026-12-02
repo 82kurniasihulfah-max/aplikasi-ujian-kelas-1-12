@@ -70,10 +70,10 @@
 
   // ---------- PAI tambahan ----------
   _add("pai", _p("Al-Fatihah|7 ayat;Al-Baqarah|286 ayat;Ali Imran|200 ayat;An-Nisa|176 ayat;Al-Maidah|120 ayat;Al-Anam|165 ayat;Al-Araf|206 ayat;Al-Anfal|75 ayat;At-Taubah|129 ayat;Yunus|109 ayat;Hud|123 ayat;Yusuf|111 ayat;Yasin|83 ayat;Al-Mulk|30 ayat;Al-Ikhlas|4 ayat;Al-Falaq|5 ayat;An-Nas|6 ayat;Al-Kausar|3 ayat;Al-Asr|3 ayat;Al-Fil|5 ayat"), function(a){ return 'Jumlah ayat surah "'+a+'" adalah?'; }, function(a,b){ return a+' berjumlah '+b+'.'; });
-  _add("pai", _p("Allah|Tuhan yang Maha Esa;Muhammad|Rasul terakhir;Al Quran|Kitab suci umat Islam;Malaikat|Makhluk Allah;Hari Kiamat|Hari akhir;Qada dan Qadar|Ketetapan Allah"), function(a){ return 'Rukun iman yang pertama adalah?'; }, function(a,b){ return b+'.'; });
+  // rukun iman: generator lama dihapus (pertanyaan sama dengan kunci berbeda)
   _add("pai", _p("Allah|Maha Pengasih;Allah|Maha Penyayang;Lailah?"), function(a){ return '"'+a+'" adalah nama?'; }, function(a,b){ return a+' : '+b+'.'; });
   _add("pai", _p("Wudu|Bersuci dengan air untuk salat;Tayammum|Bersuci dengan debu apabila tidak ada air;Ghusl|Mandi wajib;Istinja|Mencuci kemaluan setelah buang air"), function(a){ return '"'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
-  _addEss("pai", _p("Syahadat|Rukun Islam pertama;Salat|Rukun Islam kedua;Zakat|Rukun Islam keempat;Puasa|Rukun Islam keempat?;Haji|Rukun Islam kelima"), {q:function(a,b){return 'Jelaskan "'+a+'" ('+b+') dengan bahasamu sendiri.';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: penjelasan '+b+' jelas dan benar.';}, ex:function(a,b){return a+' : '+b+'.';}});
+  _addEss("pai", _p("Syahadat|Rukun Islam pertama;Salat|Rukun Islam kedua;Zakat|Rukun Islam ketiga;Puasa|Rukun Islam keempat;Haji|Rukun Islam kelima"), {q:function(a,b){return 'Jelaskan "'+a+'" ('+b+') dengan bahasamu sendiri.';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: penjelasan '+b+' jelas dan benar.';}, ex:function(a,b){return a+' : '+b+'.';}});
 
   // ---------- IPA tambahan ----------
   _add("ipa", _p("Tuas|Mesin sederhana untuk mengungkit;Katrol|Mesin sederhana untuk mengangkat;Bidang miring|Mesin sederhana untuk memindahkan benda berat;Roda|Mesin sederhana untuk memperkecil gesekan"), function(a){ return '"'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });

@@ -102,7 +102,7 @@
   // ==================================================================
   // 6) PAI — rukun, nabi, malaikat, surah, doa
   // ==================================================================
-  _addPairs("pai", _p("Syahadat|Rukun Islam pertama;Salat|Rukun Islam kedua;Zakat|Rukun Islam keempat;Puasa|Rukun Islam keempat kedua?"), function(a){ return 'Kedudukan "'+a+'" dalam Islam adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
+  _addPairs("pai", _p("Syahadat|Rukun Islam pertama;Salat|Rukun Islam kedua;Zakat|Rukun Islam ketiga;Puasa|Rukun Islam keempat"), function(a){ return 'Kedudukan "'+a+'" dalam Islam adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addPairs("pai", _p("Subuh|2 rakaat;Zuhur|4 rakaat;Asar|4 rakaat;Magrib|3 rakaat;Isya|4 rakaat"), function(a){ return 'Jumlah rakaat salat "'+a+'" (fardu) adalah?'; }, function(a,b){ return 'Salat '+a+' berjumlah '+b+'.'; });
   _addPairs("pai", _p("Muhammad|Al Quran;Musa|Taurat;Dawud|Zabur;Isa|Injil;Ibrahim|Suhuf Ibrahim"), function(a){ return 'Kitab yang diterima oleh Nabi "'+a+'" adalah?'; }, function(a,b){ return 'Nabi '+a+' menerima kitab '+b+'.'; });
   _addPairs("pai", _p("Jibril|Menyampaikan wahyu;Mikail|Mengatur rezeki dan hujan;Raqib|Mencatat amal baik;Atid|Mencatat amal buruk;Ridwan|Menjaga surga;Malik|Menjaga neraka;Izrail|Mencabut nyawa;Munkar|Bertanya di alam kubur"), function(a){ return 'Tugas malaikat "'+a+'" adalah?'; }, function(a,b){ return 'Malaikat '+a+' bertugas '+b+'.'; });

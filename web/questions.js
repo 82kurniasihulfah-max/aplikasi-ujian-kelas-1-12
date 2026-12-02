@@ -8,7 +8,7 @@ const BANK = {
 ["Kalimat yang menggunakan huruf kapital benar adalah?",["jakarta adalah ibu kota","Jakarta adalah ibu kota.","jakarta adalah ibu kota.","Jakarta adalah ibu kota"],3,"Nama tempat ditulis kapital."],
 ["Tanda baca yang benar untuk akhiran kalimat tanya adalah?",["Titik (.)","Tanda tanya (?)","Tanda seru (!)","Koma (,)"] ,1,"Kalimat tanya diakhiri ?."],
 ["Kata 'membaca' terdiri dari awalan?",["me-","ber-","-kan","di-"],0,"Membaca = me- + baca."],
-["Kata turunan dari 'makan' adalah?",["pemakan","makanan","memakan","makanan"],1,"Pemakan = orang yang makan."],
+["Kata turunan dari 'makan' yang berarti 'orang yang makan' adalah?",["pemakan","makanan","memakan","dimakan"],0,"Pemakan = orang yang makan."],
 ["Judul karangan yang benar ditulis?",["my house","My House","My house","my House"],1,"Tiap kata judul diawali kapital."],
 ["Persamaan kata dari 'cepat' adalah?",["kilat","lambat","tiba-tiba","segera"],0,"Cepat sama artinya kilat/segera."],
 ["Kalimat ajakan ditandai dengan?",["Tanda titik","Tanda seru","Tanda tanya","Tanda hubung"],1,"Kalimat ajakan/perintah sering pakai !."],
@@ -44,7 +44,7 @@ const BANK = {
 ["Atletik lari jarak jauh biasanya?",["100 m","1500 m+","50 m","Tongkat"],1,"Jarak jauh >1500m."],
 ["Gerakan meloncat memakai dua kaki adalah?",["Jumping","Skipping","Hopping 1 kaki","Walking"],0,"Jumping dua kaki."],
 ["Mandi setelah berolahraga bermanfaat untuk?",["Kebersihan","Kotoran saja","Lapar","Takut"],0,"Kebersihan tubuh."],
-["Pemain voli di posisi libero biasanya memakai jersey?",["1","2","7","Nomor tertentu biasanya 12/20 sesuai tim"],0,"Libero dengan libery jersey beda warna-nya biasanya nomor khusus; 1 adalah contoh jawaban yang sering dipakai kelas."],
+["Posisi libero dalam bola voli dicirikan dengan?",["Jersey berbeda warna","Nomor 1 selalu","Selalu di barisan depan","Tidak boleh diganti"],0,"Libero memakai jersey beda warna; nomornya tidak tetap."]
 ],
 "ipa": [
 ["Satuan panjang dalam SI adalah?",["Mil","Meter","Inci","Kaki"],1,"Meter satuan SI."],
@@ -69,7 +69,7 @@ const BANK = {
 ["Energi kinetik adalah energi?",["Diam","Bergerak","Cahaya","Panas yang tersimpan"],1,"Energi gerak."],
 ],
 "ips": [
-["Ibu kota Indonesia?",["Bandung","Jakarta (Nusantara baru)","Surabaya","Medan"],1,"Ibu kota Nusantara; pada waktu lama Jakarta. Untuk kelas dasar Jakarta diterima."],
+["Ibukota Indonesia dulu (sebelum Nusantara) adalah?",["Bandung","Jakarta","Surabaya","Medan"],1,"Jakarta adalah ibukota sebelumnya; Nusantara ditetapkan sebagai penggantinya."],
 ["Bendera Indonesia merah putih berdasarkan UUD 1945 pasal?",["Pasal 35","Pasal 36","Pasal 33","Pasal 1"],0,"Pasal 35 bendera negara."],
 ["Suku terbesar di Sumatra utara berbahasa Batak adalah?",["Minangkabau","Batak","Melayu","Nias"],1,"Batak Sumatra Utara."],
 ["Sumber daya alam yang dapat diperbarui adalah?",["Batu bara","Hutan","Minyak bumi","Gas alam"],1,"Hutan dapat ditanam ulang."],
@@ -91,7 +91,7 @@ const BANK = {
 ["Nama lain Pancasila sila pertama?",["Ketuhanan Yang Maha Esa","Kemanusiaan","Persatuan","Demokrasi"],0,"Sila 1 Ketuhanan."],
 ],
 "pai": [
-["Rukun Islam yang ada 5, zakat adalah rukun ke-?",["1","2","3","4"],3,"Zakat rukun ke-4."],
+["Rukun Islam yang ada 5, zakat adalah rukun ke-?",["1","2","3","4"],2,"Zakat rukun ke-3 (Syahadat, Salat, Zakat, Puasa, Haji)."],
 ["Niat shalat diucapkan?",["Dalam hati","Lisan","Keras","Berbisik"],0,"Niat di hati."],
 ["Surah Al-Fatihah jumlah ayatnya?",["5","6","7","8"],2,"7 ayat."],
 ["Kitab suci umat Islam?",["Al Quran","Alkitab","Taurat","Zabur"],0,"Al Quran."],
@@ -396,7 +396,7 @@ window.buildExam=buildExam;
   // ==================================================================
   // 6) PAI — rukun, nabi, malaikat, surah, doa
   // ==================================================================
-  _addPairs("pai", _p("Syahadat|Rukun Islam pertama;Salat|Rukun Islam kedua;Zakat|Rukun Islam keempat;Puasa|Rukun Islam keempat kedua?"), function(a){ return 'Kedudukan "'+a+'" dalam Islam adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
+  _addPairs("pai", _p("Syahadat|Rukun Islam pertama;Salat|Rukun Islam kedua;Zakat|Rukun Islam ketiga;Puasa|Rukun Islam keempat"), function(a){ return 'Kedudukan "'+a+'" dalam Islam adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addPairs("pai", _p("Subuh|2 rakaat;Zuhur|4 rakaat;Asar|4 rakaat;Magrib|3 rakaat;Isya|4 rakaat"), function(a){ return 'Jumlah rakaat salat "'+a+'" (fardu) adalah?'; }, function(a,b){ return 'Salat '+a+' berjumlah '+b+'.'; });
   _addPairs("pai", _p("Muhammad|Al Quran;Musa|Taurat;Dawud|Zabur;Isa|Injil;Ibrahim|Suhuf Ibrahim"), function(a){ return 'Kitab yang diterima oleh Nabi "'+a+'" adalah?'; }, function(a,b){ return 'Nabi '+a+' menerima kitab '+b+'.'; });
   _addPairs("pai", _p("Jibril|Menyampaikan wahyu;Mikail|Mengatur rezeki dan hujan;Raqib|Mencatat amal baik;Atid|Mencatat amal buruk;Ridwan|Menjaga surga;Malik|Menjaga neraka;Izrail|Mencabut nyawa;Munkar|Bertanya di alam kubur"), function(a){ return 'Tugas malaikat "'+a+'" adalah?'; }, function(a,b){ return 'Malaikat '+a+' bertugas '+b+'.'; });
@@ -690,10 +690,10 @@ console.log('Bank soal aktif:', (typeof window!=="undefined" && window.__bankCou
 
   // ---------- PAI tambahan ----------
   _add("pai", _p("Al-Fatihah|7 ayat;Al-Baqarah|286 ayat;Ali Imran|200 ayat;An-Nisa|176 ayat;Al-Maidah|120 ayat;Al-Anam|165 ayat;Al-Araf|206 ayat;Al-Anfal|75 ayat;At-Taubah|129 ayat;Yunus|109 ayat;Hud|123 ayat;Yusuf|111 ayat;Yasin|83 ayat;Al-Mulk|30 ayat;Al-Ikhlas|4 ayat;Al-Falaq|5 ayat;An-Nas|6 ayat;Al-Kausar|3 ayat;Al-Asr|3 ayat;Al-Fil|5 ayat"), function(a){ return 'Jumlah ayat surah "'+a+'" adalah?'; }, function(a,b){ return a+' berjumlah '+b+'.'; });
-  _add("pai", _p("Allah|Tuhan yang Maha Esa;Muhammad|Rasul terakhir;Al Quran|Kitab suci umat Islam;Malaikat|Makhluk Allah;Hari Kiamat|Hari akhir;Qada dan Qadar|Ketetapan Allah"), function(a){ return 'Rukun iman yang pertama adalah?'; }, function(a,b){ return b+'.'; });
+  // rukun iman: generator lama dihapus (pertanyaan sama dengan kunci berbeda)
   _add("pai", _p("Allah|Maha Pengasih;Allah|Maha Penyayang;Lailah?"), function(a){ return '"'+a+'" adalah nama?'; }, function(a,b){ return a+' : '+b+'.'; });
   _add("pai", _p("Wudu|Bersuci dengan air untuk salat;Tayammum|Bersuci dengan debu apabila tidak ada air;Ghusl|Mandi wajib;Istinja|Mencuci kemaluan setelah buang air"), function(a){ return '"'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
-  _addEss("pai", _p("Syahadat|Rukun Islam pertama;Salat|Rukun Islam kedua;Zakat|Rukun Islam keempat;Puasa|Rukun Islam keempat?;Haji|Rukun Islam kelima"), {q:function(a,b){return 'Jelaskan "'+a+'" ('+b+') dengan bahasamu sendiri.';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: penjelasan '+b+' jelas dan benar.';}, ex:function(a,b){return a+' : '+b+'.';}});
+  _addEss("pai", _p("Syahadat|Rukun Islam pertama;Salat|Rukun Islam kedua;Zakat|Rukun Islam ketiga;Puasa|Rukun Islam keempat;Haji|Rukun Islam kelima"), {q:function(a,b){return 'Jelaskan "'+a+'" ('+b+') dengan bahasamu sendiri.';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: penjelasan '+b+' jelas dan benar.';}, ex:function(a,b){return a+' : '+b+'.';}});
 
   // ---------- IPA tambahan ----------
   _add("ipa", _p("Tuas|Mesin sederhana untuk mengungkit;Katrol|Mesin sederhana untuk mengangkat;Bidang miring|Mesin sederhana untuk memindahkan benda berat;Roda|Mesin sederhana untuk memperkecil gesekan"), function(a){ return '"'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
