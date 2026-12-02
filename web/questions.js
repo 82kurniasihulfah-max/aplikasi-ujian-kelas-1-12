@@ -10,7 +10,7 @@ const BANK = {
 ["Kata 'membaca' terdiri dari awalan?",["me-","ber-","-kan","di-"],0,"Membaca = me- + baca."],
 ["Kata turunan dari 'makan' yang berarti 'orang yang makan' adalah?",["pemakan","makanan","memakan","dimakan"],0,"Pemakan = orang yang makan."],
 ["Judul karangan yang benar ditulis?",["my house","My House","My house","my House"],1,"Tiap kata judul diawali kapital."],
-["Persamaan kata dari 'cepat' adalah?",["kilat","lambat","tiba-tiba","segera"],0,"Cepat sama artinya kilat/segera."],
+["Persamaan kata dari 'cepat' adalah?",["kilat","lambat","tiba-tiba","pelan"],0,"Cepat sama artinya kilat."],
 ["Kalimat ajakan ditandai dengan?",["Tanda titik","Tanda seru","Tanda tanya","Tanda hubung"],1,"Kalimat ajakan/perintah sering pakai !."],
 ["Kata 'di mana' ditulis terpisah karena?",["'di' adalah kata depan","Satu kata","Jarang dipakai","Kata ganti"],0,"Kata depan di ditulis terpisah dari tempat."],
 ["Kata ganti orang kedua tunggal untuk resmi adalah?",["kamu","Anda","kau","engkau"],1,"Anda formal untuk orang kedua."],
