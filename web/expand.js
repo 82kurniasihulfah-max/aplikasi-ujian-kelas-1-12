@@ -198,7 +198,7 @@
       if(kind===11){ var gcd=function(x,y){ while(y){ var t=y; y=x%y; x=t; } return x; }; var x=rnd(6,60), y=rnd(6,60); ans=gcd(x,y); q='FPB dari '+x+' dan '+y+' adalah?'; o=pickOpts(ans,5); ok=o.indexOf(String(ans)); ex='FPB '+x+' dan '+y+' adalah '+ans+'.'; }
       else if(kind===12){ var x=rnd(2,12), y=rnd(2,12); var _lcm=x*y/Math.max(1,1); var gcd=function(x,y){ while(y){ var t=y; y=x%y; x=t; } return x; }; ans=x*y/gcd(x,y); q='KPK dari '+x+' dan '+y+' adalah?'; o=pickOpts(ans,20); ok=o.indexOf(String(ans)); ex='KPK '+x+' dan '+y+' adalah '+ans+'.'; }
       else if(kind===13){ var p=rnd(3,20); ans=p*4; q='Keliling persegi dengan sisi '+p+' cm adalah?'; o=pickOpts(ans,10); ok=o.indexOf(String(ans)); ex='Keliling = 4×sisi = 4×'+p+'='+ans+' cm.'; }
-      else if(kind===14){ var al=rnd(4,20), t=rnd(4,15); ans=al*t/2; q='Luas segitiga dengan alas '+al+' cm dan tinggi '+t+' cm adalah?'; o=pickOpts(ans,20); ok=o.indexOf(String(ans)); ex='L = ½×'+al+'×'+t+' = '+ans+' cm².'; }
+      else if(kind===14){ var al=rnd(2,10)*2, t=rnd(4,15); ans=al*t/2; q='Luas segitiga dengan alas '+al+' cm dan tinggi '+t+' cm adalah?'; o=pickOpts(ans,20); ok=o.indexOf(String(ans)); ex='L = ½×'+al+'×'+t+' = '+ans+' cm².'; }
       else if(kind===15){ var r=rnd(2,14); ans=r*r; q='Luas persegi dengan sisi '+r+' cm adalah?'; o=pickOpts(ans,30); ok=o.indexOf(String(ans)); ex='L = s×s = '+r+'×'+r+'='+ans+' cm².'; }
       else if(kind===16){ var n=rnd(3,12); ans=n*(n+1)/2; q='Jumlah 1 sampai '+n+' adalah?'; o=pickOpts(ans,10); ok=o.indexOf(String(ans)); ex='S = n(n+1)/2 = '+n+'×'+(n+1)+'/2 = '+ans+'.'; }
       else if(kind===17){ var a=rnd(3,30); ans=a*a-1; q=a+'² - 1 = ?'; o=pickOpts(ans,30); ok=o.indexOf(String(ans)); ex=a+'²-1 = '+a*a+'-1 = '+ans+'.'; }

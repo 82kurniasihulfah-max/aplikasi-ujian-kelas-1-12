@@ -37,7 +37,7 @@ const BANK = {
 ["Tubuh perlu istirahat setelah berolahraga agar?",["Lemah","Pulih tenaga","Sering sakit","Tidak fit"],1,"Recovery/pemulihan."],
 ["Tendangan penalti dilakukan dari titik?",["Tengah lapangan","Titik penalti 11 meter","Sudut","Tengah gawang"],1,"11 meter dari gawang."],
 ["Pencak silat berasal dari?",["Jawa, Indonesia","China","Jepang","Korea"],0,"Pencak silat Indonesia."],
-["Gerakan memasukkan bola ke ring basket disebut?",["Shooting","Passing","Dribbling","Lay up"],0,"Shooting = tembakan."],
+["Gerakan memasukkan bola ke ring basket disebut?",["Shooting","Passing","Dribbling","Rebound"],0,"Shooting = tembakan."],
 ["Jumlah poin 3 dalam basket terjadi dari?",["Lemparan bebas","Dari luar garis 3 poin","Lay up","Dari dalam garis 3 poin"],1,"Tembakan 3 angka."],
 ["Sebelum berenang kita pemanasan untuk?",["Takut air","Kesiapan otot","Tidak bisa","Tidak penting"],1,"Kesiapan tubuh."],
 ["Alat yang dipakai untuk memukul kok adalah?",["Tongkat","Raket","Bola","Batang"],1,"Raket bulu tangkis."],
@@ -78,7 +78,7 @@ const BANK = {
 ["Mata uang resmi Indonesia?",["Ringgit","Rupiah","Dolar","Yen"],1,"Rupiah."],
 ["Tokoh proklamator?",["Soekarno & Hatta","Ki Hajar Dewantara & Soekarno","Bung Karno & Bung Tomo","Soeharto & Hatta"],0,"Soekarno-Hatta."],
 ["Gunung tertinggi di Indonesia?",["Semeru","Jaya Wijaya (Carstensz)","Rinjani","Kerinci"],1,"Puncak Jaya Wijaya."],
-["Negara tetangga Indonesia di utara?",["Malaysia (Kalimantan)","Malaysia (Semenanjung)","Filipina","Singapura"],1,"Malaysia (Semenanjung) di utara Indonesia."],
+["Negara tetangga Indonesia di semenanjung bagian barat laut adalah?",["Malaysia","Thailand","Vietnam","Filipina"],0,"Malaysia (Semenanjung)."],
 ["Lembaga yang beranggotakan DPR dan DPD adalah?",["DPR","DPD","MPR","Presiden"],2,"MPR beranggotakan DPR dan DPD."],
 ["Lagu kebangsaan Indonesia adalah?",["Indonesia Raya","Garuda Pancasila","Halo-Halo Bandung","Maju Tak Gentar"],0,"Indonesia Raya."],
 ["Samudra terbesar di dunia adalah?",["Atlantik","Pasifik","Hindia","Arktik"],1,"Pasifik terluas."],
@@ -492,7 +492,7 @@ window.buildExam=buildExam;
       if(kind===11){ var gcd=function(x,y){ while(y){ var t=y; y=x%y; x=t; } return x; }; var x=rnd(6,60), y=rnd(6,60); ans=gcd(x,y); q='FPB dari '+x+' dan '+y+' adalah?'; o=pickOpts(ans,5); ok=o.indexOf(String(ans)); ex='FPB '+x+' dan '+y+' adalah '+ans+'.'; }
       else if(kind===12){ var x=rnd(2,12), y=rnd(2,12); var _lcm=x*y/Math.max(1,1); var gcd=function(x,y){ while(y){ var t=y; y=x%y; x=t; } return x; }; ans=x*y/gcd(x,y); q='KPK dari '+x+' dan '+y+' adalah?'; o=pickOpts(ans,20); ok=o.indexOf(String(ans)); ex='KPK '+x+' dan '+y+' adalah '+ans+'.'; }
       else if(kind===13){ var p=rnd(3,20); ans=p*4; q='Keliling persegi dengan sisi '+p+' cm adalah?'; o=pickOpts(ans,10); ok=o.indexOf(String(ans)); ex='Keliling = 4×sisi = 4×'+p+'='+ans+' cm.'; }
-      else if(kind===14){ var al=rnd(4,20), t=rnd(4,15); ans=al*t/2; q='Luas segitiga dengan alas '+al+' cm dan tinggi '+t+' cm adalah?'; o=pickOpts(ans,20); ok=o.indexOf(String(ans)); ex='L = ½×'+al+'×'+t+' = '+ans+' cm².'; }
+      else if(kind===14){ var al=rnd(2,10)*2, t=rnd(4,15); ans=al*t/2; q='Luas segitiga dengan alas '+al+' cm dan tinggi '+t+' cm adalah?'; o=pickOpts(ans,20); ok=o.indexOf(String(ans)); ex='L = ½×'+al+'×'+t+' = '+ans+' cm².'; }
       else if(kind===15){ var r=rnd(2,14); ans=r*r; q='Luas persegi dengan sisi '+r+' cm adalah?'; o=pickOpts(ans,30); ok=o.indexOf(String(ans)); ex='L = s×s = '+r+'×'+r+'='+ans+' cm².'; }
       else if(kind===16){ var n=rnd(3,12); ans=n*(n+1)/2; q='Jumlah 1 sampai '+n+' adalah?'; o=pickOpts(ans,10); ok=o.indexOf(String(ans)); ex='S = n(n+1)/2 = '+n+'×'+(n+1)+'/2 = '+ans+'.'; }
       else if(kind===17){ var a=rnd(3,30); ans=a*a-1; q=a+'² - 1 = ?'; o=pickOpts(ans,30); ok=o.indexOf(String(ans)); ex=a+'²-1 = '+a*a+'-1 = '+ans+'.'; }
@@ -866,14 +866,14 @@ console.log('Expansion 2 selesai. Counts:', (typeof window!=="undefined" && wind
         else if(kind===9){ a=R(2,20); b=R(2,9); ans=2*(a+b); q="Keliling persegi panjang panjang "+a+" lebar "+b+" = ?"; o=_numOpts(ans,10,R,_shuf); ok=o.indexOf(String(ans)); ex="2×("+a+"+"+b+")="+ans+"."; }
         else if(kind===10){ a=R(3,20); b=R(3,20); ans=a*b; q="Luas persegi panjang "+a+" × "+b+" = ?"; o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex=a+"×"+b+"="+ans+"."; }
         else if(kind===11){ a=R(4,30); ans=a*a; q="Luas persegi sisi "+a+" = ?"; o=_numOpts(ans,30,R,_shuf); ok=o.indexOf(String(ans)); ex=a+"×"+a+"="+ans+"."; }
-        else if(kind===12){ a=R(4,20); b=R(2,12); ans=Math.round(0.5*a*b); q="Luas segitiga alas "+a+" tinggi "+b+" = ?"; o=_numOpts(ans,10,R,_shuf); ok=o.indexOf(String(ans)); ex="½×"+a+"×"+b+"="+ans+"."; }
+        else if(kind===12){ a=R(2,10)*2; b=R(2,12); ans=0.5*a*b; q="Luas segitiga alas "+a+" tinggi "+b+" = ?"; o=_numOpts(ans,10,R,_shuf); ok=o.indexOf(String(ans)); ex="½×"+a+"×"+b+"="+ans+"."; }
         else if(kind===13){ a=R(2,12); ans=a*a*a; q="Volume kubus sisi "+a+" = ?"; o=_numOpts(ans,50,R,_shuf); ok=o.indexOf(String(ans)); ex=a+"³="+ans+"."; }
         else if(kind===14){ a=R(2,15); b=R(3,12); c=R(2,10); ans=a*b*c; q="Volume balok "+a+"×"+b+"×"+c+" = ?"; o=_numOpts(ans,40,R,_shuf); ok=o.indexOf(String(ans)); ex=a+"×"+b+"×"+c+"="+ans+"."; }
         else if(kind===15){ a=R(2,10); ans=a*3; q="Keliling segitiga sama sisi sisi "+a+" = ?"; o=_numOpts(ans,8,R,_shuf); ok=o.indexOf(String(ans)); ex="3×"+a+"="+ans+"."; }
         else if(kind===16){ a=R(10,90); b=R(10,90); c=R(10,90); ans=Math.round((a+b+c)/3); q="Rata-rata dari "+a+", "+b+", "+c+" = ? (dibulatkan)"; o=_numOpts(ans,8,R,_shuf); ok=o.indexOf(String(ans)); ex="("+a+"+"+b+"+"+c+")/3="+ans+"."; }
         else if(kind===17){ a=R(2,9); b=R(2,9); ans=a*b; q="LCM dari "+a+" dan "+b+"? (cari kelipatan bersama terkecil)"; var l=Math.ceil(ans/Math.max(a,b))*Math.max(a,b); // fallback sederhana, tapi untuk acak kita pakai perkalian sebagai jawaban yang dilipatkan: pakai contoh aman
           // gunakan ans=a*b sebagai kelipatan bersama (bukan selalu terkecil) -> ubah soal menjadi "Kelipatan dari X dan Y adalah?"
-          q="Salah satu kelipatan bersama "+a+" dan "+b+" adalah?"; ans=a*b; o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex="Kelipatan "+a+"×"+b+"="+ans+"."; }
+          q="KPK (kelipatan bersama terkecil) dari "+a+" dan "+b+" adalah?"; { var gg=function(x,y){ while(y){ var tt=y; y=x%y; x=tt; } return x; }; ans=a*b/gg(a,b); } o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex="Kelipatan "+a+"×"+b+"="+ans+"."; }
         else if(kind===18){ a=R(1,12); b=R(1,12); // pecahan 1/2 dari angka
           ans=a*b/2; ans=Math.round(ans); q="Setengah dari "+(ans*2)+" = ?"; o=_numOpts(ans,10,R,_shuf); ok=o.indexOf(String(ans)); ex=(ans*2)+"/2="+ans+"."; }
         else if(kind===19){ a=R(20,90); ans=Math.round(a*10/100*10); // a% dari 100 = a, too trivial; instead persen dari 1000? 

@@ -148,14 +148,14 @@
         else if(kind===9){ a=R(2,20); b=R(2,9); ans=2*(a+b); q="Keliling persegi panjang panjang "+a+" lebar "+b+" = ?"; o=_numOpts(ans,10,R,_shuf); ok=o.indexOf(String(ans)); ex="2×("+a+"+"+b+")="+ans+"."; }
         else if(kind===10){ a=R(3,20); b=R(3,20); ans=a*b; q="Luas persegi panjang "+a+" × "+b+" = ?"; o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex=a+"×"+b+"="+ans+"."; }
         else if(kind===11){ a=R(4,30); ans=a*a; q="Luas persegi sisi "+a+" = ?"; o=_numOpts(ans,30,R,_shuf); ok=o.indexOf(String(ans)); ex=a+"×"+a+"="+ans+"."; }
-        else if(kind===12){ a=R(4,20); b=R(2,12); ans=Math.round(0.5*a*b); q="Luas segitiga alas "+a+" tinggi "+b+" = ?"; o=_numOpts(ans,10,R,_shuf); ok=o.indexOf(String(ans)); ex="½×"+a+"×"+b+"="+ans+"."; }
+        else if(kind===12){ a=R(2,10)*2; b=R(2,12); ans=0.5*a*b; q="Luas segitiga alas "+a+" tinggi "+b+" = ?"; o=_numOpts(ans,10,R,_shuf); ok=o.indexOf(String(ans)); ex="½×"+a+"×"+b+"="+ans+"."; }
         else if(kind===13){ a=R(2,12); ans=a*a*a; q="Volume kubus sisi "+a+" = ?"; o=_numOpts(ans,50,R,_shuf); ok=o.indexOf(String(ans)); ex=a+"³="+ans+"."; }
         else if(kind===14){ a=R(2,15); b=R(3,12); c=R(2,10); ans=a*b*c; q="Volume balok "+a+"×"+b+"×"+c+" = ?"; o=_numOpts(ans,40,R,_shuf); ok=o.indexOf(String(ans)); ex=a+"×"+b+"×"+c+"="+ans+"."; }
         else if(kind===15){ a=R(2,10); ans=a*3; q="Keliling segitiga sama sisi sisi "+a+" = ?"; o=_numOpts(ans,8,R,_shuf); ok=o.indexOf(String(ans)); ex="3×"+a+"="+ans+"."; }
         else if(kind===16){ a=R(10,90); b=R(10,90); c=R(10,90); ans=Math.round((a+b+c)/3); q="Rata-rata dari "+a+", "+b+", "+c+" = ? (dibulatkan)"; o=_numOpts(ans,8,R,_shuf); ok=o.indexOf(String(ans)); ex="("+a+"+"+b+"+"+c+")/3="+ans+"."; }
         else if(kind===17){ a=R(2,9); b=R(2,9); ans=a*b; q="LCM dari "+a+" dan "+b+"? (cari kelipatan bersama terkecil)"; var l=Math.ceil(ans/Math.max(a,b))*Math.max(a,b); // fallback sederhana, tapi untuk acak kita pakai perkalian sebagai jawaban yang dilipatkan: pakai contoh aman
           // gunakan ans=a*b sebagai kelipatan bersama (bukan selalu terkecil) -> ubah soal menjadi "Kelipatan dari X dan Y adalah?"
-          q="Salah satu kelipatan bersama "+a+" dan "+b+" adalah?"; ans=a*b; o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex="Kelipatan "+a+"×"+b+"="+ans+"."; }
+          q="KPK (kelipatan bersama terkecil) dari "+a+" dan "+b+" adalah?"; { var gg=function(x,y){ while(y){ var tt=y; y=x%y; x=tt; } return x; }; ans=a*b/gg(a,b); } o=_numOpts(ans,20,R,_shuf); ok=o.indexOf(String(ans)); ex="Kelipatan "+a+"×"+b+"="+ans+"."; }
         else if(kind===18){ a=R(1,12); b=R(1,12); // pecahan 1/2 dari angka
           ans=a*b/2; ans=Math.round(ans); q="Setengah dari "+(ans*2)+" = ?"; o=_numOpts(ans,10,R,_shuf); ok=o.indexOf(String(ans)); ex=(ans*2)+"/2="+ans+"."; }
         else if(kind===19){ a=R(20,90); ans=Math.round(a*10/100*10); // a% dari 100 = a, too trivial; instead persen dari 1000? 
