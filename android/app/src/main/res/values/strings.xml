@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ujian 1-12</string>
+    <string name="title_activity_main">Ujian 1-12</string>
+    <string name="package_name">id.wabi.ujian</string>
+    <string name="custom_url_scheme">id.wabi.ujian</string>
+</resources>

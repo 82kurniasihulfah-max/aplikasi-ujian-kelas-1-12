@@ -13,8 +13,8 @@ Aplikasi ujian untuk kelas 1–12 dengan banyak pelajaran, level kesulitan, soal
 
 ## Cara pakai
 1. Web: buka `web/index.html` di browser (offline, tanpa server). Atau jalankan lokal: `npx serve web`
-2. Android (APK): lihat **Actions → Build APK** di GitHub. Workflow akan membuat **debug APK** dan mengunggah sebagai artifact + release. Unduh dari run tersebut.
-3. Build lokal (opsional): `npm i && npx cap add android && npx cap sync && cd android && ./gradlew assembleDebug` (perlu JDK 17 + Android SDK)
+2. Android (APK): lihat **Actions → Build APK** di GitHub. Workflow akan membuat **release APK bertanda tangan tetap** (keystore permanen `android/app/release.keystore` + signingConfigs di `android/app/build.gradle`) dan mengunggah sebagai artifact + release. Unduh dari run tersebut.
+3. Build lokal (opsional): `npm i && (bila belum ada android/) npx cap add android && npx cap sync && cd android && ./gradlew assembleRelease` (perlu JDK 17 + Android SDK)
 
 ## Struktur
 - `web/` — aplikasi web statis (offline)
