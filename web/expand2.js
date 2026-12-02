@@ -56,7 +56,7 @@
   // ---------- Sejarah tambahan ----------
   _add("sejarah", _p("Sriwijaya|Palembang;Mataram Kuno|Jawa Tengah;Majapahit|Trowulan (Jawa Timur);Demak|Demak (Jawa Tengah);Pajajaran|Pakuan (Jawa Barat);Banten|Banten;Aceh|Aceh;Matara Islam|Kuta Gede (Yogyakarta)"), function(a){ return 'Ibu kota atau pusat kerajaan "'+a+'" adalah?'; }, function(a,b){ return a+' berpusat di '+b+'.'; });
   _addRev("sejarah", _p("Sriwijaya|Kerajaan Budha terbesar di Sumatra;Majapahit|Kerajaan Hindu terakhir yang besar di Jawa;Demak|Kerajaan Islam pertama di Jawa;VOC|Perusahaan dagang Belanda"), function(a){ return 'Fakta "'+a+'" yang tepat adalah?'; }, function(a,b){ return b+'.'; });
-  _add("sejarah", _p("Soekarno|Proklamator pertama;Ki Hajar Dewantara|Bapak Pendidikan;Joko Widodo|Presiden Indonesia;Pattimura|Pahlawan Maluku;Cut Mutia|Pahlawan Aceh;Raden Ajeng Kartini|Pahlawan emansipasi wanita;Bung Hatta|Proklamator;Soedirman|Panglima Besar TNI"), function(a){ return 'Tokoh "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
+  _add("sejarah", _p("Soekarno|Proklamator pertama;Ki Hajar Dewantara|Bapak Pendidikan Nasional;Joko Widodo|Presiden ke-7 Indonesia (2014-2024);Pattimura|Pahlawan Maluku;Cut Mutia|Pahlawan Aceh;Raden Ajeng Kartini|Pahlawan emansipasi wanita;Bung Hatta|Proklamator;Soedirman|Panglima Besar TNI"), function(a){ return 'Tokoh "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addEss("sejarah", _p("Sriwijaya|Kerajaan Budha di Sumatra;Majapahit|Kerajaan Hindu di Jawa;Mataram Kuno|Kerajaan Budha-Hindu di Jawa;VOC|Perusahaan dagang Belanda"), {q:function(a,b){return 'Ceritakan secara singkat kerajaan atau lembaga "'+a+'" ('+b+').';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: menjelaskan '+b+' dengan benar.';}, ex:function(a,b){return a+' : '+b+'.';}});
 
   // ---------- Seni tambahan ----------
@@ -76,7 +76,7 @@
   // ---------- IPA tambahan ----------
   _add("ipa", _p("Tuas|Mesin sederhana untuk mengungkit;Katrol|Mesin sederhana untuk mengangkat;Bidang miring|Mesin sederhana untuk memindahkan benda berat;Roda|Mesin sederhana untuk memperkecil gesekan"), function(a){ return '"'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   _add("ipa", _p("Gaya|Tarikan atau dorongan;Magnet|Menarik benda besi;Gesekan|Gaya yang memperlambat gerak;Berat|Gaya tarik Bumi kepada benda"), function(a){ return '"'+a+'" yang tepat adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
-  _addRev("ipa", _p("Tertutup|Tidak bisa dioksidasi udara;Terbuka|Bisa dioksidasi;Magnetik|Tertarik magnet"), function(a){ return '"'+a+'" berarti?'; }, function(a,b){ return a+' : '+b+'.'; });
+  _addRev("ipa", _p("Tertutup|Tidak bisa dioksidasi udara;Terbuka|Bisa dioksidasi;Magnetik|Tertarik magnet;Konduktor|Dapat menghantarkan listrik"), function(a){ return '"'+a+'" berarti?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addEss("ipa", _p("Tuas|Mesin sederhana (tuas);Katrol|Mesin sederhana (katrol);Bidang miring|Mesin sederhana (bidang miring)"), {q:function(a,b){return 'Jelaskan mesin sederhana "'+a+'" ('+b+') dan manfaatnya.';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: menjelaskan '+b+' dan manfaat.';}, ex:function(a,b){return a+' : '+b+'.';}});
 
   // ---------- BI tambahan (bina tarik) ----------
