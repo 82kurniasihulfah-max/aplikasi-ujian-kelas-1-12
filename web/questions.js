@@ -5,7 +5,7 @@ const BANK = {
 "bahasa-indonesia": [
 ["Kata baku dari 'ijin' adalah?",["Ijin","Izin","Izen","Ejin"],1,"Baku: izin."],
 ["Antonim dari 'gemar' adalah?",["suka","senang","benci","hobi"],2,"Gemar=suka, antonimnya benci."],
-["Kalimat yang menggunakan huruf kapital benar adalah?",["jakarta adalah ibu kota","Jakarta adalah ibu kota.","jakarta adalah ibu kota.","Jakarta adalah ibu kota"],3,"Nama tempat ditulis kapital."],
+["Kalimat yang menggunakan huruf kapital benar adalah?",["jakarta adalah ibu kota","Jakarta adalah ibu kota.","jakarta adalah ibu kota.","JAKARTA ADALAH IBU KOTA"],1,"Awal kalimat dan nama tempat ditulis kapital."],
 ["Tanda baca yang benar untuk akhiran kalimat tanya adalah?",["Titik (.)","Tanda tanya (?)","Tanda seru (!)","Koma (,)"] ,1,"Kalimat tanya diakhiri ?."],
 ["Kata 'membaca' terdiri dari awalan?",["me-","ber-","-kan","di-"],0,"Membaca = me- + baca."],
 ["Kata turunan dari 'makan' yang berarti 'orang yang makan' adalah?",["pemakan","makanan","memakan","dimakan"],0,"Pemakan = orang yang makan."],
@@ -21,7 +21,7 @@ const BANK = {
 ["Akhiran -nya pada 'mainnya' menunjukkan?",["Barang","Kebiasaan","Tempat","Waktu"],1,"Mainnya = kebiasaannya bermain."],
 ["Kalimat 'Ayah pergi ke pasar.' subjeknya?",["pergi","Ayah","pasar","ke pasar"],1,"Subjek = siapa yang melakukan."],
 ["Kata kerja dalam 'Anak itu sedang membaca.' adalah?",["Anak","itu","sedang","membaca"],3,"Membaca adalah perbuatannya."],
-["Penulisan kata 'ke' searah rintang yang benar?",["ke sawah","kesawah","ke-sawah","keSawah"],0,"Kata depan ke ditulis terpisah."],
+["Penulisan kata 'ke' sebagai kata depan yang benar adalah?",["ke sawah","kesawah","ke-sawah","keSawah"],0,"Kata depan ke ditulis terpisah."],
 ["Kata 'tidak' lawan katanya?",["bukan","jangan","ya","memang"],2,"Tidak lawan / antonimnya adalah ya (tidak-ya)."],
 ],
 "pjok": [
@@ -362,7 +362,7 @@ window.buildExam=buildExam;
 
   _addPairs("bahasa-indonesia", _p("ijin|izin;apotik|apotek;poto|foto;antri|antre;janjih|janji;praktek|praktik;nggak|tidak;gitu|begitu;pake|pakai;dikit|sedikit;tau|tahu;karna|karena;gimana|bagaimana;makasih|terima kasih|kalo|kalau|ngga|tidak"), function(a){ return 'Kata baku dari "'+a+'" adalah?'; }, function(a,b){ return 'Bentuk baku: '+b+'.'; });
 
-  _addPairs("bahasa-indonesia", _p("membaca|me-;menulis|me-;melukis|me-;memasak|me-;memakai|me-;berlari|ber-;berenang|ber-;bermain|ber-;belajar|ber-;bertanya|ber-;dimakan|di-;ditulis|di-;dibaca|di-;dibeli|di-;kedua|ke-;kesatu|ke-;sekelas|se-;sekantor|se-;terdengar|ter-;terpecah|ter-;terjatuh|ter-;pembaca|pe-;pemakan|pe-;penulis|pe-;penjual|pe-;makanan|-an;minuman|-an;pakaian|-an;tuliskan|-kan;bacakan|-kan;buatkan|-kan"), function(a,b){ return 'Afiks "'+b+'" pada kata "'+a+'" menunjukkan?'; }, function(a,b){ return 'Kata '+a+' mengandung afiks '+b+'.'; });
+  _addPairs("bahasa-indonesia", _p("membaca|me-;menulis|me-;melukis|me-;memasak|me-;memakai|me-;berlari|ber-;berenang|ber-;bermain|ber-;belajar|ber-;bertanya|ber-;dimakan|di-;ditulis|di-;dibaca|di-;dibeli|di-;kedua|ke-;kesatu|ke-;sekelas|se-;sekantor|se-;terdengar|ter-;terpecah|ter-;terjatuh|ter-;pembaca|pe-;pemakan|pe-;penulis|pe-;penjual|pe-;makanan|-an;minuman|-an;pakaian|-an;tuliskan|-kan;bacakan|-kan;buatkan|-kan"), function(a,b){ return 'Kata "'+a+'" mengandung afiks?'; }, function(a,b){ return 'Kata '+a+' mengandung afiks '+b+'.'; });
 
   // Essay BI: buat kalimat dari kata + sinonim/antonim tasks
   _addEssay("bahasa-indonesia", synonymBi, {q:function(a,b){return 'Jelaskan sinonim dari kata "'+a+'" dan buat kalimatnya.';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: sinonim '+b+' dan kalimat tepat. Sebagian: sinonim benar tapi kalimat kurang tepat.';}, ex:function(a,b){return a+' sinonim dengan '+b+'.';}});
@@ -791,7 +791,7 @@ console.log('Expansion 2 selesai. Counts:', (typeof window!=="undefined" && wind
   _add("ips", _p("Gunung Kerinci|Jambi;Gunung Rinjani|Nusa Tenggara Barat;Gunung Semeru|Jawa Timur;Gunung Latimojong|Sulawesi Selatan;Gunung Binaiya|Maluku;Gunung Jayawijaya|Papua Pegunungan;Laut Banda|Maluku;Selat Karimata|Kalimantan Barat;Selat Makassar|Kalimantan Timur;Selat Torres|Papua;Selat Lombok|NTB;Selat Bali|Jawa Timur"), function(a,b){ return a+' berkaitan dengan daerah?'; }, function(a,b){ return a+' berada di '+b+'.'; });
 
   // PAI: Asmaul Husna 30
-  var asma=_p("Ar-Rahman|Maha Pengasih;Ar-Rahim|Maha Penyayang;Al-Malik|Maha Merajai;Al-Quddus|Maha Suci;As-Salam|Maha Sejahtera;Al-Mu'min|Maha Memberi Keamanan;Al-Aziz|Maha Perkasa;Al-Jabbar|Maha Pemaksa;Al-Mutakabbir|Maha Memiliki Kebesaran;Al-Khaliq|Maha Pencipta;Al-Bari|Maha Mengadakan;Al-Musawwir|Maha Pembentuk;Al-Ghaffar|Maha Pengampun;Al-Wahhab|Maha Pemberi;Ar-Razzaq|Maha Pemberi Rezeki;Al-Fattah|Maha Pembuka;Al-Alim|Maha Mengetahui;As-Sami|Maha Mendengar;Al-Basir|Maha Melihat;Al-Hakam|Maha Mengadili;Al-Adl|Maha Adil;Al-Latif|Maha Lembut;Al-Khabir|Maha Waspada;Al-Halim|Maha Penyantun;Al-Azim|Maha Agung;Al-Ghafur|Maha Pemaaf;Asy-Syakur|Maha Mensyukuri;Al-Aliyy|Maha Tinggi;Al-Kabir|Maha Besar;Al-Hafiz|Maha Memelihara");
+  var asma=_p("Ar-Rahman|Maha Pengasih;Ar-Rahim|Maha Penyayang;Al-Malik|Maha Merajai;Al-Quddus|Maha Suci;As-Salam|Maha Sejahtera;Al-Mu'min|Maha Memberi Keamanan;Al-Aziz|Maha Perkasa;Al-Jabbar|Maha Pemaksa;Al-Mutakabbir|Maha Memiliki Kebesaran;Al-Khaliq|Maha Pencipta;Al-Bari|Maha Mengadakan;Al-Musawwir|Maha Pembentuk;Al-Ghaffar|Maha Pengampun;Al-Wahhab|Maha Pemberi;Ar-Razzaq|Maha Pemberi Rezeki;Al-Fattah|Maha Pembuka;Al-Alim|Maha Mengetahui;As-Sami|Maha Mendengar;Al-Basir|Maha Melihat;Al-Hakam|Maha Mengadili;Al-Adl|Maha Adil;Al-Latif|Maha Lembut;Al-Khabir|Maha Waspada;Al-Halim|Maha Penyantun;Al-Azim|Maha Agung;Asy-Syakur|Maha Mensyukuri;Al-Aliyy|Maha Tinggi;Al-Kabir|Maha Besar;Al-Hafiz|Maha Memelihara");
   _addPairs("pai", asma, function(a){ return 'Asmaul Husna "'+a+'" artinya?'; }, function(a,b){ return a+' artinya '+b+'.'; });
   _addPairsRev("pai", asma, function(a,b){ return 'Asmaul Husna yang artinya "'+b+'" adalah?'; }, function(a,b){ return b+' adalah arti '+a+'.'; });
   _add("pai", _p("Subuh|2 rakaat;Dzuhur|4 rakaat;Asr|4 rakaat;Magrib|3 rakaat;Isya|4 rakaat;Rukun Islam|5 perkara;Rukun Iman|6 perkara;Jumlah surah pendek Al-Ikhlas|4 ayat;Jumlah surah Al-Falaq|5 ayat;Jumlah surah An-Nas|6 ayat;Jumlah surah Al-Kausar|3 ayat;Jumlah surah Al-Asr|3 ayat;Jumlah surah Al-Fil|5 ayat;Jumlah surah Al-Lahab|5 ayat;Jumlah surah An-Nasr|3 ayat;Jumlah surah Al-Kafirun|6 ayat"), function(a,b){ return 'Fakta ibadah: '+a+' — jumlahnya?'; }, function(a,b){ return a+' : '+b+'.'; });
