@@ -9,7 +9,7 @@
     while(set.size<4 && t<400){ const c=pairs[Math.floor(Math.random()*pairs.length)][idx]; if(c!==undefined) set.add(c); t++; }
     var arr=[...set];
     for(var i=arr.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var tmp=arr[i]; arr[i]=arr[j]; arr[j]=tmp; }
-    while(arr.length<4){ arr.push(correct+'?'); }
+    while(arr.length<4){ arr.push(correct+' (variasi)'); }
     return arr;
   }
   function _add(subject, rows, qfn, exfn){
@@ -40,7 +40,6 @@
   // ---------- PJOK tambahan ----------
   var pjokSports=_p("sepak bola|11;basket|5;voli|6;handball|7;futsal|5;baseball|9;softball|9;rugby|15");
   _add("pjok", pjokSports, function(a){ return 'Jumlah pemain satu tim "'+a+'" di lapangan adalah?'; }, function(a,b){ return b+' pemain untuk '+a+'.'; });
-  _addRev("pjok", pjokSports, function(a){ return 'Olahraga dengan "'+a+'" pemain satu tim di lapangan adalah?'; }, function(a,b){ return b+' dimainkan dengan '+a+' pemain.'; });
   var pjokEquip=_p("bulu tangkis|Raket dan kok;sepak bola|Bola dan gawang;basket|Bola dan ring;voli|Bola dan net;tenis|Raket dan net;tenis meja|Bet dan bola kecil;golf|Tongkat golf;renang|Kolam renang;senam|Matras");
   _add("pjok", pjokEquip, function(a){ return 'Peralatan utama "'+a+'" adalah?'; }, function(a,b){ return b+' adalah peralatan utama '+a+'.'; });
   _addRev("pjok", pjokEquip, function(a){ return 'Peralatan "'+a+'" digunakan dalam olahraga?'; }, function(a,b){ return a+' digunakan dalam '+b+'.'; });
@@ -50,7 +49,6 @@
 
   // ---------- PPKn tambahan ----------
   _add("ppkn", _p("Pasal 28A|Hak untuk hidup;Pasal 28B|Hak untuk berkeluarga;Pasal 28C|Hak atas pendidikan;Pasal 28D|Hak atas pekerjaan;Pasal 28E|Hak atas kemerdekaan;Pasal 28F|Hak atas informasi;Pasal 28H|Hak atas lingkungan hidup;Pasal 28I|Hak atas perlindungan;Pasal 28J|Kewajiban menghormati hak orang lain"), function(a){ return '"'+a+'" mengatur tentang?'; }, function(a,b){ return a+' mengatur '+b+'.'; });
-  _addRev("ppkn", _p("Bintang|Lambang Ketuhanan Yang Maha Esa;Rantai|Ketuhanan? "), function(a){ return 'Simbol "'+a+'" pada Garuda Pancasila melambangkan?'; }, function(a,b){ return a+' melambangkan '+b+'.'; });
   _add("ppkn", _p("Bintang|Ketuhanan Yang Maha Esa;Rantai|Kemanusiaan yang adil dan beradab;Pohon Beringin|Persatuan Indonesia;Kepala Banteng|Kerakyatan yang dipimpin hikmat kebijaksaan;Padi dan Kapas|Keadilan sosial bagi seluruh rakyat Indonesia"), function(a){ return 'Lambang "'+a+'" pada Garuda Pancasila melambangkan?'; }, function(a,b){ return a+' melambangkan '+b+'.'; });
   _add("ppkn", _p("Berdoa|Contoh sila pertama;Menolong sesama|Contoh sila kedua;Gotong royong|Contoh sila ketiga;Musyawarah|Contoh sila keempat;Bekerja adil|Contoh sila kelima"), function(a){ return '"'+a+'" adalah contoh perilaku?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addEss("ppkn", _p("Bintang|Ketuhanan Yang Maha Esa;Rantai|Kemanusiaan yang adil dan beradab;Pohon Beringin|Persatuan Indonesia;Kepala Banteng|Kerakyatan yang dipimpin hikmat kebijaksanaan;Padi dan Kapas|Keadilan sosial"), {q:function(a,b){return 'Jelaskan lambang "'+a+'" pada Garuda Pancasila ('+b+') beserta contoh perilaku yang sesuai.';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: makna '+b+' dan contoh perilaku benar.';}, ex:function(a,b){return a+' melambangkan '+b+'.';}});
@@ -71,13 +69,13 @@
   // ---------- PAI tambahan ----------
   _add("pai", _p("Al-Fatihah|7 ayat;Al-Baqarah|286 ayat;Ali Imran|200 ayat;An-Nisa|176 ayat;Al-Maidah|120 ayat;Al-Anam|165 ayat;Al-Araf|206 ayat;Al-Anfal|75 ayat;At-Taubah|129 ayat;Yunus|109 ayat;Hud|123 ayat;Yusuf|111 ayat;Yasin|83 ayat;Al-Mulk|30 ayat;Al-Ikhlas|4 ayat;Al-Falaq|5 ayat;An-Nas|6 ayat;Al-Kausar|3 ayat;Al-Asr|3 ayat;Al-Fil|5 ayat"), function(a){ return 'Jumlah ayat surah "'+a+'" adalah?'; }, function(a,b){ return a+' berjumlah '+b+'.'; });
   // rukun iman: generator lama dihapus (pertanyaan sama dengan kunci berbeda)
-  _add("pai", _p("Allah|Maha Pengasih;Allah|Maha Penyayang;Lailah?"), function(a){ return '"'+a+'" adalah nama?'; }, function(a,b){ return a+' : '+b+'.'; });
+  // PAI: baris Allah dihapus (bukan Asmaul Husna)
   _add("pai", _p("Wudu|Bersuci dengan air untuk salat;Tayammum|Bersuci dengan debu apabila tidak ada air;Ghusl|Mandi wajib;Istinja|Mencuci kemaluan setelah buang air"), function(a){ return '"'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addEss("pai", _p("Syahadat|Rukun Islam pertama;Salat|Rukun Islam kedua;Zakat|Rukun Islam ketiga;Puasa|Rukun Islam keempat;Haji|Rukun Islam kelima"), {q:function(a,b){return 'Jelaskan "'+a+'" ('+b+') dengan bahasamu sendiri.';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: penjelasan '+b+' jelas dan benar.';}, ex:function(a,b){return a+' : '+b+'.';}});
 
   // ---------- IPA tambahan ----------
   _add("ipa", _p("Tuas|Mesin sederhana untuk mengungkit;Katrol|Mesin sederhana untuk mengangkat;Bidang miring|Mesin sederhana untuk memindahkan benda berat;Roda|Mesin sederhana untuk memperkecil gesekan"), function(a){ return '"'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
-  _add("ipa", _p("Gaya|Tarikan atau dorongan;Magnet|Menarik benda besi;Gesekan|Gaya yang memperlambat gerak"), function(a){ return '"'+a+'" yang tepat adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
+  _add("ipa", _p("Gaya|Tarikan atau dorongan;Magnet|Menarik benda besi;Gesekan|Gaya yang memperlambat gerak;Berat|Gaya tarik Bumi kepada benda"), function(a){ return '"'+a+'" yang tepat adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addRev("ipa", _p("Tertutup|Tidak bisa dioksidasi udara;Terbuka|Bisa dioksidasi;Magnetik|Tertarik magnet"), function(a){ return '"'+a+'" berarti?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addEss("ipa", _p("Tuas|Mesin sederhana (tuas);Katrol|Mesin sederhana (katrol);Bidang miring|Mesin sederhana (bidang miring)"), {q:function(a,b){return 'Jelaskan mesin sederhana "'+a+'" ('+b+') dan manfaatnya.';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: menjelaskan '+b+' dan manfaat.';}, ex:function(a,b){return a+' : '+b+'.';}});
 

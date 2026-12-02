@@ -3,7 +3,7 @@
 // Format MCQ: [soal, [A,B,C,D], correctIndex, penjelasan]
 const BANK = {
 "bahasa-indonesia": [
-["Kata baku dari 'ijin' adalah?",["Ijin","Izin","Izen","Ijin "],1,"Baku: izin."],
+["Kata baku dari 'ijin' adalah?",["Ijin","Izin","Izen","Ejin"],1,"Baku: izin."],
 ["Antonim dari 'gemar' adalah?",["suka","senang","benci","hobi"],2,"Gemar=suka, antonimnya benci."],
 ["Kalimat yang menggunakan huruf kapital benar adalah?",["jakarta adalah ibu kota","Jakarta adalah ibu kota.","jakarta adalah ibu kota.","Jakarta adalah ibu kota"],3,"Nama tempat ditulis kapital."],
 ["Tanda baca yang benar untuk akhiran kalimat tanya adalah?",["Titik (.)","Tanda tanya (?)","Tanda seru (!)","Koma (,)"] ,1,"Kalimat tanya diakhiri ?."],
@@ -13,7 +13,7 @@ const BANK = {
 ["Persamaan kata dari 'cepat' adalah?",["kilat","lambat","tiba-tiba","segera"],0,"Cepat sama artinya kilat/segera."],
 ["Kalimat ajakan ditandai dengan?",["Tanda titik","Tanda seru","Tanda tanya","Tanda hubung"],1,"Kalimat ajakan/perintah sering pakai !."],
 ["Kata 'di mana' ditulis terpisah karena?",["'di' adalah kata depan","Satu kata","Jarang dipakai","Kata ganti"],0,"Kata depan di ditulis terpisah dari tempat."],
-["Kata ganti orang kedua tunggal untuk resmi adalah?",["kamu","Anda","kau","kamu"],1,"Anda formal untuk orang kedua."],
+["Kata ganti orang kedua tunggal untuk resmi adalah?",["kamu","Anda","kau","engkau"],1,"Anda formal untuk orang kedua."],
 ["Kata 'buku' jamaknya?",["bukus","buku-buku","berbuku","bukuan"],1,"Pengulangan untuk jamak."],
 ["Kalimat 'lautan itu biru sekali' termasuk?",["Kalimat berita","Kalimat tanya","Kalimat seru","Kalimat ajakan"],0,"Menyampaikan informasi."],
 ["Fungsi tanda koma pada 'Ibu membeli sayur, buah, dan ikan.' adalah?",["Rincian","Tanya","Seru","Berhenti lama"],0,"Memisahkan rincian."],
@@ -21,8 +21,8 @@ const BANK = {
 ["Akhiran -nya pada 'mainnya' menunjukkan?",["Barang","Kebiasaan","Tempat","Waktu"],1,"Mainnya = kebiasaannya bermain."],
 ["Kalimat 'Ayah pergi ke pasar.' subjeknya?",["pergi","Ayah","pasar","ke pasar"],1,"Subjek = siapa yang melakukan."],
 ["Kata kerja dalam 'Anak itu sedang membaca.' adalah?",["Anak","itu","sedang","membaca"],3,"Membaca adalah perbuatannya."],
-["Penulisan kata 'ke' searah rintang yang benar?",["ke sawah","kesawah","ke-sawah","kesawah "],0,"Kata depan ke ditulis terpisah."],
-["Kata 'tidak' lawan katanya?",["bukan","jangan","ya","jangan"],2,"Tidak lawan / antonimnya adalah ya (tidak-ya)."],
+["Penulisan kata 'ke' searah rintang yang benar?",["ke sawah","kesawah","ke-sawah","keSawah"],0,"Kata depan ke ditulis terpisah."],
+["Kata 'tidak' lawan katanya?",["bukan","jangan","ya","memang"],2,"Tidak lawan / antonimnya adalah ya (tidak-ya)."],
 ],
 "pjok": [
 ["Game permainan rounders berasal dari negara?",["Amerika","Inggris","Jepang","Prancis"],1,"Rounders Inggris."],
@@ -309,7 +309,7 @@ window.buildExam=buildExam;
     while(set.size<4 && t<400){ const c=pairs[Math.floor(Math.random()*pairs.length)][idx]; if(c!==undefined) set.add(c); t++; }
     var arr=[...set];
     for(var i=arr.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var tmp=arr[i]; arr[i]=arr[j]; arr[j]=tmp; }
-    while(arr.length<4){ arr.push(correct+'?'); }
+    while(arr.length<4){ arr.push(correct+' (variasi)'); }
     return arr;
   }
   function _addPairs(subject, pairs, qfn, exfn){
@@ -351,7 +351,7 @@ window.buildExam=buildExam;
   // ==================================================================
   // 3) BAHASA INDONESIA — Antonim, sinonim, baku, imbuhan
   // ==================================================================
-  var antonymBi=_p("besar|kecil;tinggi|rendah;cepat|lambat;panas|dingin;terang|gelap;kaya|miskin;kuat|lemah;senang|sedih;baik|buruk;benar|salah;atas|bawah;depan|belakang;jauh|dekat;keras|lunak;berat|ringan;luas|sempit;panjang|pendek;bersih|kotor;baru|lama;tua|muda;hidup|mati;siang|malam;naik|turun;buka|tutup;menang|kalah;rajin|malas;pandai|bodoh;majemuk|majmuk|rusak|bagus|awal|akhir;maju|mundur;dalam|luar;kiri|kanan;timur|barat;utara|selatan;sehat|sakit;asli|palsu;dalam|dangkal;kaku|lentur;tajam|tumpul;halus|kasar;ramai|sepi;cerah|muram;murah|mahal;selamat|celaka;penuh|kosong;hadir|absen;pergi|pulang;tidur|bangun;damai|perang;suka|benci;cinta|benci;berani|pengecut;manis|pahit;aktif|pasif;putih|hitam;putih|gelap|jasad");
+  var antonymBi=_p("besar|kecil;tinggi|rendah;cepat|lambat;panas|dingin;terang|gelap;kaya|miskin;kuat|lemah;senang|sedih;baik|buruk;benar|salah;atas|bawah;depan|belakang;jauh|dekat;keras|lunak;berat|ringan;luas|sempit;panjang|pendek;bersih|kotor;baru|lama;tua|muda;hidup|mati;siang|malam;naik|turun;buka|tutup;menang|kalah;rajin|malas;pintar|bodoh;majemuk|majmuk|rusak|bagus|awal|akhir;maju|mundur;dalam|luar;kiri|kanan;timur|barat;utara|selatan;sehat|sakit;asli|palsu;kaku|lentur;tajam|tumpul;halus|kasar;ramai|sepi;cerah|muram;murah|mahal;selamat|celaka;penuh|kosong;hadir|absen;pergi|pulang;tidur|bangun;damai|perang;suka|benci;berani|pengecut;manis|pahit;aktif|pasif;putih|hitam");
   antonymBi=antonymBi.filter(function(p,i,a){ return a.findIndex(function(q){return q[0]===p[0]&&q[1]===p[1];})===i; });
   _addPairs("bahasa-indonesia", antonymBi, function(a){ return 'Antonim dari "'+a+'" adalah?'; }, function(a,b){ return 'Antonim dari '+a+' adalah '+b+'.'; });
   _addPairsRev("bahasa-indonesia", antonymBi, function(a){ return 'Antonim dari "'+a+'" adalah?'; }, function(a,b){ return 'Antonim dari '+a+' adalah '+b+'.'; });
@@ -362,7 +362,7 @@ window.buildExam=buildExam;
 
   _addPairs("bahasa-indonesia", _p("ijin|izin;apotik|apotek;poto|foto;antri|antre;janjih|janji;praktek|praktik;nggak|tidak;gitu|begitu;pake|pakai;dikit|sedikit;tau|tahu;karna|karena;gimana|bagaimana;makasih|terima kasih|kalo|kalau|ngga|tidak"), function(a){ return 'Kata baku dari "'+a+'" adalah?'; }, function(a,b){ return 'Bentuk baku: '+b+'.'; });
 
-  _addPairs("bahasa-indonesia", _p("membaca|me-|menulis|me-|melukis|me-|memasak|me-|memakai|me-|berlari|ber-|berenang|ber-|bermain|ber-|belajar|ber-|bertanya|ber-|dimakan|di-|ditulis|di-|dibaca|di-|dibeli|di-|kesekolah|ke-|kebun|ke-|sekelas|se-|sekantor|se-|terdengar|ter-|terpecah|ter-|terjatuh|ter-|pembaca|pe-|pemakan|pe-|penulis|pe-|penjual|pe-|makanan|-an|minuman|-an|pakaian|-an|tuliskan|-kan|bacakan|-kan|buatkan|-kan"), function(a,b){ return 'Afiks "'+b+'" pada kata "'+a+'" menunjukkan?'; }, function(a,b){ return 'Kata '+a+' mengandung afiks '+b+'.'; });
+  _addPairs("bahasa-indonesia", _p("membaca|me-;menulis|me-;melukis|me-;memasak|me-;memakai|me-;berlari|ber-;berenang|ber-;bermain|ber-;belajar|ber-;bertanya|ber-;dimakan|di-;ditulis|di-;dibaca|di-;dibeli|di-;kesekolah|ke-;kebun|ke-;sekelas|se-;sekantor|se-;terdengar|ter-;terpecah|ter-;terjatuh|ter-;pembaca|pe-;pemakan|pe-;penulis|pe-;penjual|pe-;makanan|-an;minuman|-an;pakaian|-an;tuliskan|-kan;bacakan|-kan;buatkan|-kan"), function(a,b){ return 'Afiks "'+b+'" pada kata "'+a+'" menunjukkan?'; }, function(a,b){ return 'Kata '+a+' mengandung afiks '+b+'.'; });
 
   // Essay BI: buat kalimat dari kata + sinonim/antonim tasks
   _addEssay("bahasa-indonesia", synonymBi, {q:function(a,b){return 'Jelaskan sinonim dari kata "'+a+'" dan buat kalimatnya.';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: sinonim '+b+' dan kalimat tepat. Sebagian: sinonim benar tapi kalimat kurang tepat.';}, ex:function(a,b){return a+' sinonim dengan '+b+'.';}});
@@ -372,21 +372,21 @@ window.buildExam=buildExam;
   // 4) IPA — planet, hewan, organ, satuan, wujud, energi
   // ==================================================================
   _addPairs("ipa", _p("Merkurius|1;Venus|2;Bumi|3;Mars|4;Jupiter|5;Saturnus|6;Uranus|7;Neptunus|8"), function(a){ return 'Urutan planet "'+a+'" dari Matahari adalah?'; }, function(a,b){ return a+' adalah planet ke-'+b+' dari Matahari.'; });
-  _addPairs("ipa", _p("Jupiter|Terbesar;Merkurius|Terdekat dari Matahari;Saturnus|Mempunyai cincin tebal;Mars|Planet merah;Venus|Planet terpanas;Neptunus|Terjauh dari Matahari;Neptunus|Berwarna biru;Uranus|Miring hampir menggelinding"), function(a){ return 'Fakta unik tentang "'+a+'" adalah?'; }, function(a,b){ return a+' adalah '+b+'.'; });
-  _addPairs("ipa", _p("manusia|mamalia;kelelawar|mamalia;kucing|mamalia;anjing|mamalia;ikan|ikannya? |katak|amfibi;ular|reptil;kura-kura|reptil;burung|aves;bebek|aves;pelikan|aves;lumba-lumba|mamalia;paus|mamalia;hiu|ikan;gurame|ikan;lelel? "), function(a){ return 'Hewan "'+a+'" termasuk kelompok?'; }, function(a,b){ return a+' termasuk '+b+'.'; });
+  _addPairs("ipa", _p("Jupiter|Terbesar;Merkurius|Terdekat dari Matahari;Saturnus|Mempunyai cincin tebal;Mars|Planet merah;Venus|Planet terpanas;Neptunus|Terjauh dari Matahari;Uranus|Miring hampir menggelinding"), function(a){ return 'Fakta unik tentang "'+a+'" adalah?'; }, function(a,b){ return a+' adalah '+b+'.'; });
+  _addPairs("ipa", _p("manusia|mamalia;kelelawar|mamalia;kucing|mamalia;anjing|mamalia;ikan|ikan;katak|amfibi;ular|reptil;kura-kura|reptil;burung|aves;bebek|aves;pelikan|aves;lumba-lumba|mamalia;paus|mamalia;hiu|ikan;gurame|ikan"), function(a){ return 'Hewan "'+a+'" termasuk kelompok?'; }, function(a,b){ return a+' termasuk '+b+'.'; });
   // gunakan data hewan yang jelas:
-  _addPairs("ipa", _p("kucing|mamalia;kelelawar|mamalia;lumba-lumba|mamalia;paus|mamalia;manusia|mamalia;ikan|ikan;hiu|ikan;gurame|ikan;lelel|ikan;katak|amfibi;salamander|amfibi;kodok|amfibi;ular|reptil;kadhall?"), function(a){ return 'Hewan "'+a+'" termasuk kelompok?'; }, function(a,b){ return a+' termasuk '+b+'.'; });
-  _addPairs("ipa", _p("jantung|memompa darah;paru-paru|menyerap oksigen;otak|mengatur saraf;lambung|mencerna makanan;ginjal|menyaring sisa makanan dalam darah;kulit|melindungi tubuh;mata|melihat;telinga|mendengar;hidung|mencium;lidah|mengecap;tulang|menopang tubuh;otot Alat untuk bergerak"), function(a,b){ return 'Fungsi "'+a+'" pada tubuh adalah?'; }, function(a,b){ return b+' adalah fungsi '+a+'.'; });
+  _addPairs("ipa", _p("kucing|mamalia;kelelawar|mamalia;lumba-lumba|mamalia;paus|mamalia;manusia|mamalia;ikan|ikan;hiu|ikan;gurame|ikan;lelel|ikan;katak|amfibi;salamander|amfibi;kodok|amfibi;ular|reptil;kadal|reptil"), function(a){ return 'Hewan "'+a+'" termasuk kelompok?'; }, function(a,b){ return a+' termasuk '+b+'.'; });
+  _addPairs("ipa", _p("jantung|memompa darah;paru-paru|menyerap oksigen;otak|mengatur saraf;lambung|mencerna makanan;ginjal|menyaring sisa makanan dalam darah;kulit|melindungi tubuh;mata|melihat;telinga|mendengar;hidung|mencium;lidah|mengecap;tulang|menopang tubuh;otot|alat untuk bergerak"), function(a,b){ return 'Fungsi "'+a+'" pada tubuh adalah?'; }, function(a,b){ return b+' adalah fungsi '+a+'.'; });
   _addPairs("ipa", _p("meter|100 cm;kilometer|1000 meter;kilogram|1000 gram;ton|1000 kilogram;liter|1000 mililiter;jam|60 menit;menit|60 detik;hari|24 jam;tahun|365 hari;minggu|7 hari;gram|1000 miligram;hektoliter|100 liter"), function(a){ return 'Konversi satuan "'+a+'" sama dengan?'; }, function(a,b){ return '1 '+a+' sama dengan '+b+'.'; });
-  _addPairs("ipa", _p("mencair|es menjadi air;membeku|air menjadi es;menguap|air menjadi uap;mengembun|uap menjadi air;menyembun? "), function(a){ return 'Perubahan wujud "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
-  _addPairs("ipa", _p("mencair|es menjadi air;membeku|air menjadi es;menguap|air menjadi uap;mengembun|uap menjadi titik-titik air;menyublim|padat menjadi gas;mengkristal|gas menjadi padat;melebur|padat menjadi cair karena panas;menguap|cair menjadi gas"), function(a){ return 'Perubahan wujud "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
+  _addPairs("ipa", _p("mencair|es menjadi air;membeku|air menjadi es;menguap|air menjadi uap;mengembun|uap menjadi titik-titik air"), function(a){ return 'Perubahan wujud "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
+  _addPairs("ipa", _p("mencair|es menjadi air;membeku|air menjadi es;menguap|air menjadi uap;mengembun|uap menjadi titik-titik air;menyublim|padat menjadi gas;mengkristal|gas menjadi padat;melebur|padat menjadi cair karena panas"), function(a){ return 'Perubahan wujud "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   // essays IPA
   _addEssay("ipa", _p("jantung|memompa darah;paru-paru|menyerap oksigen;otak|mengatur saraf;lambung|mencerna makanan;ginjal|menyaring darah;kulit|melindung tubuh;daun|fotosintesis;akar|menyerap air;batang|menopang dan mengangkut;daun|tempat fotosintesis"), {q:function(a,b){return 'Jelaskan fungsi "'+a+'" ('+b+') pada makhluk hidup.';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: fungsi '+b+' dapat dijelaskan dengan benar.';}, ex:function(a,b){return a+' berfungsi '+b+'.';}});
 
   // ==================================================================
   // 5) IPS — provinsi, geografi, nasional, tanggal
   // ==================================================================
-  var prov=_p("Aceh|Banda Aceh;Sumatra Utara|Medan;Sumatra Barat|Padang;Riau|Pekanbaru;Jambi|Jambi;Sumatra Selatan|Palembang;Bengkulu|Bengkulu;Lampung|Bandar Lampung;Kepulauan Bangka Belitung|Pangkal Pinang;Kepulauan Riau|Tanjung Pinang;Banten|Serang;Jawa Barat|Bandung;Jawa Tengah|Semarang;Yogyakarta|Yogyakarta;Jawa Timur|Surabaya;Bali|Denpasar;Nusa Tenggara Barat|Mataram;Nusa Tenggara Timur|Kupang;Kalimantan Barat|Pontianak;Kalimantan Tengah|Palangkaraya;Kalimantan Selatan|Banjarmasin;Kalimantan Timur|Samarinda;Kalimantan Utara|Tanjung Selor;Sulawesi Utara|Manado;Sulawesi Tengah|Palu;Sulawesi Selatan|Makassar;Sulawesi Tenggara|Kendari;Sulawesi Barat|Mamuju;Gorontalo|Gorontalo;Maluku|Ambon;Maluku Utara|Sofifi;Papua|Jayapura;Papua Barat|Manokwari;Papua Selatan|Merauke;Papua Tengah|Nabire;Papua Pegunungan|Wamena;Papua Barat Daya|Sorong");
+  var prov=_p("Aceh|Banda Aceh;Sumatra Utara|Medan;Sumatra Barat|Padang;Riau|Pekanbaru;Jambi|Jambi;Sumatra Selatan|Palembang;Bengkulu|Bengkulu;Lampung|Bandar Lampung;Kepulauan Bangka Belitung|Pangkal Pinang;Kepulauan Riau|Tanjung Pinang;Banten|Serang;Jawa Barat|Bandung;Jawa Tengah|Semarang;Yogyakarta|Yogyakarta;Jawa Timur|Surabaya;Bali|Denpasar;Nusa Tenggara Barat|Mataram;Nusa Tenggara Timur|Kupang;Kalimantan Barat|Pontianak;Kalimantan Tengah|Palangkaraya;Kalimantan Selatan|Banjarbaru;Kalimantan Timur|Samarinda;Kalimantan Utara|Tanjung Selor;Sulawesi Utara|Manado;Sulawesi Tengah|Palu;Sulawesi Selatan|Makassar;Sulawesi Tenggara|Kendari;Sulawesi Barat|Mamuju;Gorontalo|Gorontalo;Maluku|Ambon;Maluku Utara|Sofifi;Papua|Jayapura;Papua Barat|Manokwari;Papua Selatan|Merauke;Papua Tengah|Nabire;Papua Pegunungan|Wamena;Papua Barat Daya|Sorong");
   _addPairs("ips", prov, function(a){ return 'Ibu kota provinsi "'+a+'" adalah?'; }, function(a,b){ return 'Ibu kota '+a+' adalah '+b+'.'; });
   _addPairsRev("ips", prov, function(a){ return 'Provinsi dengan ibu kota "'+a+'" adalah?'; }, function(a,b){ return b+' adalah ibu kota '+a+'.'; });
   _addPairs("ips", _p("Pasifik|Samudra terbesar di dunia;Atlantik|Samudra di barat benua Amerika dan timur benua Europa;Hindia|Samudra di selatan Asia;Arktik|Samudra terkecil di kutub utara;Asia|Benua terbesar di dunia;Afrika|Benua terbesar kedua;Indonesia|Negara kepulauan terbesar di dunia;Kalimantan|Pulau terbesar di Indonesia;Kapuas|Sungai terpanjang di Indonesia;Jaya Wijaya|Gunung tertinggi di Indonesia;Rupiah|Mata uang resmi Indonesia;Indonesia Raya|Lagu kebangsaan Indonesia;Merah Putih|Warna bendera Indonesia"), function(a){ return 'Fakta geografi "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
@@ -397,7 +397,11 @@ window.buildExam=buildExam;
   // 6) PAI — rukun, nabi, malaikat, surah, doa
   // ==================================================================
   _addPairs("pai", _p("Syahadat|Rukun Islam pertama;Salat|Rukun Islam kedua;Zakat|Rukun Islam ketiga;Puasa|Rukun Islam keempat"), function(a){ return 'Kedudukan "'+a+'" dalam Islam adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
-  _addPairs("pai", _p("Subuh|2 rakaat;Zuhur|4 rakaat;Asar|4 rakaat;Magrib|3 rakaat;Isya|4 rakaat"), function(a){ return 'Jumlah rakaat salat "'+a+'" (fardu) adalah?'; }, function(a,b){ return 'Salat '+a+' berjumlah '+b+'.'; });
+  BANK["pai"].push(["Jumlah rakaat salat \"Subuh\" (fardu) adalah?",["1 rakaat","2 rakaat","3 rakaat","4 rakaat"],1,"Salat Subuh 2 rakaat."]);
+  BANK["pai"].push(["Jumlah rakaat salat \"Zuhur\" (fardu) adalah?",["2 rakaat","3 rakaat","4 rakaat","5 rakaat"],2,"Salat Zuhur 4 rakaat."]);
+  BANK["pai"].push(["Jumlah rakaat salat \"Asar\" (fardu) adalah?",["2 rakaat","3 rakaat","4 rakaat","5 rakaat"],2,"Salat Asar 4 rakaat."]);
+  BANK["pai"].push(["Jumlah rakaat salat \"Magrib\" (fardu) adalah?",["2 rakaat","3 rakaat","4 rakaat","5 rakaat"],1,"Salat Magrib 3 rakaat."]);
+  BANK["pai"].push(["Jumlah rakaat salat \"Isya\" (fardu) adalah?",["2 rakaat","3 rakaat","4 rakaat","5 rakaat"],2,"Salat Isya 4 rakaat."]);
   _addPairs("pai", _p("Muhammad|Al Quran;Musa|Taurat;Dawud|Zabur;Isa|Injil;Ibrahim|Suhuf Ibrahim"), function(a){ return 'Kitab yang diterima oleh Nabi "'+a+'" adalah?'; }, function(a,b){ return 'Nabi '+a+' menerima kitab '+b+'.'; });
   _addPairs("pai", _p("Jibril|Menyampaikan wahyu;Mikail|Mengatur rezeki dan hujan;Raqib|Mencatat amal baik;Atid|Mencatat amal buruk;Ridwan|Menjaga surga;Malik|Menjaga neraka;Izrail|Mencabut nyawa;Munkar|Bertanya di alam kubur"), function(a){ return 'Tugas malaikat "'+a+'" adalah?'; }, function(a,b){ return 'Malaikat '+a+' bertugas '+b+'.'; });
   _addPairs("pai", _p("Al-Fatihah|7 ayat;Al-Baqarah|286 ayat;Ali Imran|200 ayat;An-Nisa|176 ayat;Al-Maidah|120 ayat;Al-Anam|165 ayat;Yusuf|111 ayat;Yasin|83 ayat;Al-Mulk|30 ayat;Al-Ikhlas|4 ayat;Al-Falaq|5 ayat;An-Nas|6 ayat;Al-Kausar|3 ayat;Al-Asr|3 ayat;Al-Fil|5 ayat;Quraisy|4 ayat"), function(a){ return 'Jumlah ayat surah "'+a+'" adalah?'; }, function(a,b){ return a+' berjumlah '+b+'.'; });
@@ -425,8 +429,8 @@ window.buildExam=buildExam;
   // ==================================================================
   // 9) SENI BUDAYA — wilayah/seni, campuran warna, keluarga alat
   // ==================================================================
-  _addPairs("seni-budaya", _p("Bali|Tari Kecak;Jawa|Wayang kulit;Aceh|Tari Saman;Minangkabau|Tari Piring;Sunda|Angklung;Papua|Tifa;Batak|Gondang;Toraja|Tongkonan;Betawi|Tanjidor;Dayak|Tari Piring Dayak;Bugis|Kecak? "), function(a){ return 'Kesenian khas "'+a+'" adalah?'; }, function(a,b){ return b+' adalah kesenian khas '+a+'.'; });
-  _addPairs("seni-budaya", _p("Bali|Tari Kecak (kearifan lokal: tari dengan tari Kecak);Aceh|Tari Saman;Minangkabau|Tari Piring (tari piring);Sunda|Angklung (alat musik angklung);Jawa|Batik (kain batik);Jawa|Wayang kulit (pertunjukan wayang);Papua|Tifa (tifa untuk tari);Batak|Gondang (alat musik gondang)"), function(a){ return 'Kesenian "'+a+'" terkenal adalah?'; }, function(a,b){ return b+'.'; });
+  _addPairs("seni-budaya", _p("Bali|Tari Kecak;Jawa|Wayang kulit;Aceh|Tari Saman;Minangkabau|Tari Piring;Sunda|Angklung;Papua|Tifa;Batak|Gondang;Toraja|Tongkonan;Betawi|Tanjidor;Dayak|Tari Piring Dayak;Bugis|Tari Pattenung"), function(a){ return 'Kesenian khas "'+a+'" adalah?'; }, function(a,b){ return b+' adalah kesenian khas '+a+'.'; });
+  _addPairs("seni-budaya", _p("Bali|Tari Kecak (kearifan lokal: tari dengan tari Kecak);Aceh|Tari Saman;Minangkabau|Tari Piring (tari piring);Sunda|Angklung (alat musik angklung);Jawa Barat|Tari Jaipong;Jawa|Wayang kulit (pertunjukan wayang);Papua|Tifa (tifa untuk tari);Batak|Gondang (alat musik gondang)"), function(a){ return 'Kesenian "'+a+'" terkenal adalah?'; }, function(a,b){ return b+'.'; });
   _addPairs("seni-budaya", _p("Biru + kuning|Hijau;Merah + biru|Ungu;Merah + kuning|Oranye;Merah primer|Warna dasar;Biru primer|Warna dasar;Kuning primer|Warna dasar"), function(a){ return 'Hasil campuran warna "'+a+'" adalah?'; }, function(a,b){ return a+' menghasilkan '+b+'.'; });
   _addPairs("seni-budaya", _p("Suling|Alat tiup;Seruling|Alat tiup;Serunai|Alat tiup;Angklung|Alat pukul (shaker);Gendang|Alat pukul;Gamelan|Alat pukul;Kecapi|Alat petik;Gitar|Alat petik"), function(a){ return 'Keluarga alat musik "'+a+'" adalah?'; }, function(a,b){ return a+' termasuk '+b+'.'; });
 
@@ -440,8 +444,8 @@ window.buildExam=buildExam;
   // ==================================================================
   // 11) PJOK — pemain, alat, tujuan, asal
   // ==================================================================
-  _addPairs("pjok", _p("sepak bola|11 pemain;basket|5 pemain;voli indoor|6 pemain;handball|7 pemain;futsal|5 pemain;baseball|9 pemain"), function(a){ return 'Jumlah pemain satu tim "'+a+'" di lapangan adalah?'; }, function(a,b){ return b+' adalah jumlah pemain '+a+'.'; });
-  _addPairs("pjok", _p("bulu tangkis|kok dan raket;voli|net dan bola;sepak bola|gawang;basket|ring;tenis|raket dan net?;golf|tongkat golf"), function(a){ return 'Peralatan utama "'+a+'" adalah?'; }, function(a,b){ return b+' adalah peralatan utama '+a+'.'; });
+  _addPairs("pjok", _p("sepak bola|11;basket|5;voli indoor|6;handball|7;futsal|5;baseball|9"), function(a){ return 'Jumlah pemain satu tim "'+a+'" di lapangan adalah?'; }, function(a,b){ return b+' adalah jumlah pemain '+a+'.'; });
+  _addPairs("pjok", _p("bulu tangkis|Raket dan kok;voli|Bola dan net;sepak bola|Bola dan gawang;basket|Bola dan ring;tenis|Raket dan net;golf|Tongkat golf"), function(a){ return 'Peralatan utama "'+a+'" adalah?'; }, function(a,b){ return b+' adalah peralatan utama '+a+'.'; });
   _addPairs("pjok", _p("rounders|Inggris;baseball|Amerika Serikat;basket|Amerika Serikat;voli|Amerika Serikat;karate|Jepang;taekwondo|Korea;taekwondo?"), function(a){ return 'Olahraga "'+a+'" berasal dari?'; }, function(a,b){ return a+' berasal dari '+b+'.'; });
 
   // ==================================================================
@@ -629,7 +633,7 @@ console.log('Bank soal aktif:', (typeof window!=="undefined" && window.__bankCou
     while(set.size<4 && t<400){ const c=pairs[Math.floor(Math.random()*pairs.length)][idx]; if(c!==undefined) set.add(c); t++; }
     var arr=[...set];
     for(var i=arr.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var tmp=arr[i]; arr[i]=arr[j]; arr[j]=tmp; }
-    while(arr.length<4){ arr.push(correct+'?'); }
+    while(arr.length<4){ arr.push(correct+' (variasi)'); }
     return arr;
   }
   function _add(subject, rows, qfn, exfn){
@@ -660,7 +664,6 @@ console.log('Bank soal aktif:', (typeof window!=="undefined" && window.__bankCou
   // ---------- PJOK tambahan ----------
   var pjokSports=_p("sepak bola|11;basket|5;voli|6;handball|7;futsal|5;baseball|9;softball|9;rugby|15");
   _add("pjok", pjokSports, function(a){ return 'Jumlah pemain satu tim "'+a+'" di lapangan adalah?'; }, function(a,b){ return b+' pemain untuk '+a+'.'; });
-  _addRev("pjok", pjokSports, function(a){ return 'Olahraga dengan "'+a+'" pemain satu tim di lapangan adalah?'; }, function(a,b){ return b+' dimainkan dengan '+a+' pemain.'; });
   var pjokEquip=_p("bulu tangkis|Raket dan kok;sepak bola|Bola dan gawang;basket|Bola dan ring;voli|Bola dan net;tenis|Raket dan net;tenis meja|Bet dan bola kecil;golf|Tongkat golf;renang|Kolam renang;senam|Matras");
   _add("pjok", pjokEquip, function(a){ return 'Peralatan utama "'+a+'" adalah?'; }, function(a,b){ return b+' adalah peralatan utama '+a+'.'; });
   _addRev("pjok", pjokEquip, function(a){ return 'Peralatan "'+a+'" digunakan dalam olahraga?'; }, function(a,b){ return a+' digunakan dalam '+b+'.'; });
@@ -670,7 +673,6 @@ console.log('Bank soal aktif:', (typeof window!=="undefined" && window.__bankCou
 
   // ---------- PPKn tambahan ----------
   _add("ppkn", _p("Pasal 28A|Hak untuk hidup;Pasal 28B|Hak untuk berkeluarga;Pasal 28C|Hak atas pendidikan;Pasal 28D|Hak atas pekerjaan;Pasal 28E|Hak atas kemerdekaan;Pasal 28F|Hak atas informasi;Pasal 28H|Hak atas lingkungan hidup;Pasal 28I|Hak atas perlindungan;Pasal 28J|Kewajiban menghormati hak orang lain"), function(a){ return '"'+a+'" mengatur tentang?'; }, function(a,b){ return a+' mengatur '+b+'.'; });
-  _addRev("ppkn", _p("Bintang|Lambang Ketuhanan Yang Maha Esa;Rantai|Ketuhanan? "), function(a){ return 'Simbol "'+a+'" pada Garuda Pancasila melambangkan?'; }, function(a,b){ return a+' melambangkan '+b+'.'; });
   _add("ppkn", _p("Bintang|Ketuhanan Yang Maha Esa;Rantai|Kemanusiaan yang adil dan beradab;Pohon Beringin|Persatuan Indonesia;Kepala Banteng|Kerakyatan yang dipimpin hikmat kebijaksaan;Padi dan Kapas|Keadilan sosial bagi seluruh rakyat Indonesia"), function(a){ return 'Lambang "'+a+'" pada Garuda Pancasila melambangkan?'; }, function(a,b){ return a+' melambangkan '+b+'.'; });
   _add("ppkn", _p("Berdoa|Contoh sila pertama;Menolong sesama|Contoh sila kedua;Gotong royong|Contoh sila ketiga;Musyawarah|Contoh sila keempat;Bekerja adil|Contoh sila kelima"), function(a){ return '"'+a+'" adalah contoh perilaku?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addEss("ppkn", _p("Bintang|Ketuhanan Yang Maha Esa;Rantai|Kemanusiaan yang adil dan beradab;Pohon Beringin|Persatuan Indonesia;Kepala Banteng|Kerakyatan yang dipimpin hikmat kebijaksanaan;Padi dan Kapas|Keadilan sosial"), {q:function(a,b){return 'Jelaskan lambang "'+a+'" pada Garuda Pancasila ('+b+') beserta contoh perilaku yang sesuai.';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: makna '+b+' dan contoh perilaku benar.';}, ex:function(a,b){return a+' melambangkan '+b+'.';}});
@@ -691,13 +693,13 @@ console.log('Bank soal aktif:', (typeof window!=="undefined" && window.__bankCou
   // ---------- PAI tambahan ----------
   _add("pai", _p("Al-Fatihah|7 ayat;Al-Baqarah|286 ayat;Ali Imran|200 ayat;An-Nisa|176 ayat;Al-Maidah|120 ayat;Al-Anam|165 ayat;Al-Araf|206 ayat;Al-Anfal|75 ayat;At-Taubah|129 ayat;Yunus|109 ayat;Hud|123 ayat;Yusuf|111 ayat;Yasin|83 ayat;Al-Mulk|30 ayat;Al-Ikhlas|4 ayat;Al-Falaq|5 ayat;An-Nas|6 ayat;Al-Kausar|3 ayat;Al-Asr|3 ayat;Al-Fil|5 ayat"), function(a){ return 'Jumlah ayat surah "'+a+'" adalah?'; }, function(a,b){ return a+' berjumlah '+b+'.'; });
   // rukun iman: generator lama dihapus (pertanyaan sama dengan kunci berbeda)
-  _add("pai", _p("Allah|Maha Pengasih;Allah|Maha Penyayang;Lailah?"), function(a){ return '"'+a+'" adalah nama?'; }, function(a,b){ return a+' : '+b+'.'; });
+  // PAI: baris Allah dihapus (bukan Asmaul Husna)
   _add("pai", _p("Wudu|Bersuci dengan air untuk salat;Tayammum|Bersuci dengan debu apabila tidak ada air;Ghusl|Mandi wajib;Istinja|Mencuci kemaluan setelah buang air"), function(a){ return '"'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addEss("pai", _p("Syahadat|Rukun Islam pertama;Salat|Rukun Islam kedua;Zakat|Rukun Islam ketiga;Puasa|Rukun Islam keempat;Haji|Rukun Islam kelima"), {q:function(a,b){return 'Jelaskan "'+a+'" ('+b+') dengan bahasamu sendiri.';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: penjelasan '+b+' jelas dan benar.';}, ex:function(a,b){return a+' : '+b+'.';}});
 
   // ---------- IPA tambahan ----------
   _add("ipa", _p("Tuas|Mesin sederhana untuk mengungkit;Katrol|Mesin sederhana untuk mengangkat;Bidang miring|Mesin sederhana untuk memindahkan benda berat;Roda|Mesin sederhana untuk memperkecil gesekan"), function(a){ return '"'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
-  _add("ipa", _p("Gaya|Tarikan atau dorongan;Magnet|Menarik benda besi;Gesekan|Gaya yang memperlambat gerak"), function(a){ return '"'+a+'" yang tepat adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
+  _add("ipa", _p("Gaya|Tarikan atau dorongan;Magnet|Menarik benda besi;Gesekan|Gaya yang memperlambat gerak;Berat|Gaya tarik Bumi kepada benda"), function(a){ return '"'+a+'" yang tepat adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addRev("ipa", _p("Tertutup|Tidak bisa dioksidasi udara;Terbuka|Bisa dioksidasi;Magnetik|Tertarik magnet"), function(a){ return '"'+a+'" berarti?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addEss("ipa", _p("Tuas|Mesin sederhana (tuas);Katrol|Mesin sederhana (katrol);Bidang miring|Mesin sederhana (bidang miring)"), {q:function(a,b){return 'Jelaskan mesin sederhana "'+a+'" ('+b+') dan manfaatnya.';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: menjelaskan '+b+' dan manfaat.';}, ex:function(a,b){return a+' : '+b+'.';}});
 
@@ -770,9 +772,9 @@ console.log('Expansion 2 selesai. Counts:', (typeof window!=="undefined" && wind
   // ---------- FAKTA BARU ----------
 
   // Bahasa Indonesia: antonim & sinonim tambahan (unik)
-  _addPairs("bahasa-indonesia", _p("besar|kecil;panjang|pendek;tinggi|rendah;luas|sempit;dalam|dangkal;berat|ringan;cepat|lambat;baru|lama;muda|tua;kaya|miskin;baik|buruk;jujur|curang;kuat|lemah;panas|dingin;cerah|redup;ramai|sepi;bersih|kotor;rapi|berantakan;terang|gelap;penuh|kosong;terbuka|tertutup;naik|turun;maju|mundur;atas|bawah;depan|belakang;bangkit|rebah;menang|kalah;hidup|mati;senang|sedih;manis|pahit;asam|manis;asin|tawar;basah|kering;keras|lunak;dingin|panas;sehat|sakit;lapar|kenyang;haus|segar;takut|berani;malas|rajin;pelit|dermawan;bodoh|pintar;penuh|kosong;sunyi|berisik"), function(a){ return 'Antonim dari "'+a+'" adalah?'; }, function(a,b){ return 'Antonim dari '+a+' adalah '+b+'.'; });
-  _addPairsRev("bahasa-indonesia", _p("besar|kecil;panjang|pendek;tinggi|rendah;luas|sempit;dalam|dangkal;berat|ringan;cepat|lambat;baru|lama;muda|tua;kaya|miskin;baik|buruk;jujur|curang;kuat|lemah;cepat|lambat;cerah|redup;ramai|sepi;bersih|kotor;rapi|berantakan;terang|gelap;penuh|kosong;terbuka|tertutup;naik|turun;maju|mundur;atas|bawah;depan|belakang;bangkit|rebah;menang|kalah;hidup|mati;senang|sedih;manis|pahit;asam|manis;asin|tawar;basah|kering;keras|lunak;dingin|panas;sehat|sakit;lapar|kenyang;haus|segar;takut|berani;malas|rajin;pelit|dermawan;bodoh|pintar;sunyi|berisik"), function(a,b){ return 'Lawan kata dari "'+b+'" adalah?'; }, function(a,b){ return 'Antonim dari '+b+' adalah '+a+'.'; });
-  _addPairs("bahasa-indonesia", _p("cepat|kilat;cepat|segera;cepat|tangkas;senang|gembira;senang|sukacita;besar|raya;besar|dahsyat;besar|luas;baik|bagus;baik|utama;baik|elok;baik|mulia;bodoh|bengal;bodoh|tolol;indah|ayu;indah|elok;indah|cantik;indah|permai;sakit|nyeri;sakit|pedih;takut|gentar;takut|ngeri;cepat|pantas;anak|putra;anak|buah hati;lembut|kasar;senyum|tertawa;tidur|berbaring;bicara|berkata;lihat|tengok;lihat|pandang;dengar|kuping;pulang|kembali;jauh|dekatsekali;dekat|rapat;rapat|dekat;nanti|kelak;cepat|kilat;rajin|tekun;malas|jemu;hemat|simpan;pelit|kikir;dermawan|suka memberi"), function(a){ return 'Persamaan kata dari "'+a+'" adalah?'; }, function(a,b){ return a+' semakna dengan '+b+'.'; });
+  _addPairs("bahasa-indonesia", _p("besar|kecil;panjang|pendek;tinggi|rendah;luas|sempit;dalam|luar;berat|ringan;cepat|lambat;baru|lama;muda|tua;kaya|miskin;baik|buruk;jujur|curang;kuat|lemah;panas|dingin;cerah|muram;ramai|sepi;bersih|kotor;rapi|berantakan;terang|gelap;penuh|kosong;terbuka|tertutup;naik|turun;maju|mundur;atas|bawah;depan|belakang;bangkit|rebah;menang|kalah;hidup|mati;senang|sedih;manis|pahit;asam|manis;asin|tawar;basah|kering;keras|lunak;dingin|panas;sehat|sakit;lapar|kenyang;haus|segar;takut|berani;malas|rajin;pelit|dermawan;bodoh|pintar;sunyi|berisik"), function(a){ return 'Antonim dari "'+a+'" adalah?'; }, function(a,b){ return 'Antonim dari '+a+' adalah '+b+'.'; });
+  _addPairsRev("bahasa-indonesia", _p("besar|kecil;panjang|pendek;tinggi|rendah;luas|sempit;dalam|luar;berat|ringan;cepat|lambat;baru|lama;muda|tua;kaya|miskin;baik|buruk;jujur|curang;kuat|lemah;cerah|muram;ramai|sepi;bersih|kotor;rapi|berantakan;terang|gelap;penuh|kosong;terbuka|tertutup;naik|turun;maju|mundur;atas|bawah;depan|belakang;bangkit|rebah;menang|kalah;hidup|mati;senang|sedih;manis|pahit;asam|manis;asin|tawar;basah|kering;keras|lunak;dingin|panas;sehat|sakit;lapar|kenyang;haus|segar;takut|berani;malas|rajin;pelit|dermawan;bodoh|pintar;sunyi|berisik"), function(a,b){ return 'Lawan kata dari "'+b+'" adalah?'; }, function(a,b){ return 'Antonim dari '+b+' adalah '+a+'.'; });
+  _addPairs("bahasa-indonesia", _p("cepat|kilat;senang|gembira;besar|raksasa;baik|bagus;bodoh|tolol;indah|elok;sakit|nyeri;takut|gentar;anak|putra;tidur|berbaring;bicara|berkata;lihat|tengok;pulang|kembali;dekat|rapat;rapat|dekat;nanti|kelak;rajin|tekun;malas|jemu;hemat|simpan;pelit|kikir;dermawan|suka memberi"), function(a){ return 'Persamaan kata dari "'+a+'" adalah?'; }, function(a,b){ return a+' semakna dengan '+b+'.'; });
 
   // IPA: unsur kimia (simbol|nama) 25
   var unsur=_p("H|Hidrogen;O|Oksigen;C|Karbon;N|Nitrogen;Na|Natrium;Fe|Besi;Cu|Tembaga;Zn|Seng;Al|Aluminium;Ca|Kalsium;K|Kalium;S|Belerang;P|Fosfor;Cl|Klor;Br|Brom;I|Iodin;Hg|Raksa;Ag|Perak;Au|Emas;Pt|Platina;Sn|Timah;Pb|Timbal;Mg|Magnesium;F|Fluor;Si|Silikon");
@@ -789,7 +791,7 @@ console.log('Expansion 2 selesai. Counts:', (typeof window!=="undefined" && wind
   _add("ips", _p("Gunung Kerinci|Jambi;Gunung Rinjani|Nusa Tenggara Barat;Gunung Semeru|Jawa Timur;Gunung Latimojong|Sulawesi Selatan;Gunung Binaiya|Maluku;Gunung Jayawijaya|Papua Pegunungan;Laut Banda|Maluku;Selat Karimata|Kalimantan Barat;Selat Makassar|Kalimantan Timur;Selat Torres|Papua;Selat Lombok|NTB;Selat Bali|Jawa Timur"), function(a,b){ return a+' berkaitan dengan daerah?'; }, function(a,b){ return a+' berada di '+b+'.'; });
 
   // PAI: Asmaul Husna 30
-  var asma=_p("Ar-Rahman|Maha Pengasih;Ar-Rahim|Maha Penyayang;Al-Malik|Maha Merajai;Al-Quddus|Maha Suci;As-Salam|Maha Sejahtera;Al-Mu'min|Maha Memberi Keamanan;Al-Aziz|Maha Perkasa;Al-Jabbar|Maha Pemaksa;Al-Mutakabbir|Maha Memiliki Kebesaran;Al-Khaliq|Maha Pencipta;Al-Bari|Maha Mengadakan;Al-Musawwir|Maha Pembentuk;Al-Ghaffar|Maha Pengampun;Al-Wahhab|Maha Pemberi;Ar-Razzaq|Maha Pemberi Rezeki;Al-Fattah|Maha Pembuka;Al-Alim|Maha Mengetahui;As-Sami|Maha Mendengar;Al-Basir|Maha Melihat;Al-Hakam|Maha Mengadili;Al-Adl|Maha Adil;Al-Latif|Maha Lembut;Al-Khabir|Maha Waspada;Al-Halim|Maha Penyantun;Al-Azim|Maha Agung;Al-Ghafur|Maha Pengampun;Asy-Syakur|Maha Mensyukuri;Al-Aliyy|Maha Tinggi;Al-Kabir|Maha Besar;Al-Hafiz|Maha Memelihara");
+  var asma=_p("Ar-Rahman|Maha Pengasih;Ar-Rahim|Maha Penyayang;Al-Malik|Maha Merajai;Al-Quddus|Maha Suci;As-Salam|Maha Sejahtera;Al-Mu'min|Maha Memberi Keamanan;Al-Aziz|Maha Perkasa;Al-Jabbar|Maha Pemaksa;Al-Mutakabbir|Maha Memiliki Kebesaran;Al-Khaliq|Maha Pencipta;Al-Bari|Maha Mengadakan;Al-Musawwir|Maha Pembentuk;Al-Ghaffar|Maha Pengampun;Al-Wahhab|Maha Pemberi;Ar-Razzaq|Maha Pemberi Rezeki;Al-Fattah|Maha Pembuka;Al-Alim|Maha Mengetahui;As-Sami|Maha Mendengar;Al-Basir|Maha Melihat;Al-Hakam|Maha Mengadili;Al-Adl|Maha Adil;Al-Latif|Maha Lembut;Al-Khabir|Maha Waspada;Al-Halim|Maha Penyantun;Al-Azim|Maha Agung;Al-Ghafur|Maha Pemaaf;Asy-Syakur|Maha Mensyukuri;Al-Aliyy|Maha Tinggi;Al-Kabir|Maha Besar;Al-Hafiz|Maha Memelihara");
   _addPairs("pai", asma, function(a){ return 'Asmaul Husna "'+a+'" artinya?'; }, function(a,b){ return a+' artinya '+b+'.'; });
   _addPairsRev("pai", asma, function(a,b){ return 'Asmaul Husna yang artinya "'+b+'" adalah?'; }, function(a,b){ return b+' adalah arti '+a+'.'; });
   _add("pai", _p("Subuh|2 rakaat;Dzuhur|4 rakaat;Asr|4 rakaat;Magrib|3 rakaat;Isya|4 rakaat;Rukun Islam|5 perkara;Rukun Iman|6 perkara;Jumlah surah pendek Al-Ikhlas|4 ayat;Jumlah surah Al-Falaq|5 ayat;Jumlah surah An-Nas|6 ayat;Jumlah surah Al-Kausar|3 ayat;Jumlah surah Al-Asr|3 ayat;Jumlah surah Al-Fil|5 ayat;Jumlah surah Al-Lahab|5 ayat;Jumlah surah An-Nasr|3 ayat;Jumlah surah Al-Kafirun|6 ayat"), function(a,b){ return 'Fakta ibadah: '+a+' — jumlahnya?'; }, function(a,b){ return a+' : '+b+'.'; });
