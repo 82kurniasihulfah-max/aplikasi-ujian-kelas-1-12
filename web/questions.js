@@ -69,7 +69,7 @@ const BANK = {
 ["Energi kinetik adalah energi?",["Diam","Bergerak","Cahaya","Panas yang tersimpan"],1,"Energi gerak."],
 ],
 "ips": [
-["Ibukota Indonesia dulu (sebelum Nusantara) adalah?",["Bandung","Jakarta","Surabaya","Medan"],1,"Jakarta adalah ibukota sebelumnya; Nusantara ditetapkan sebagai penggantinya."],
+["Ibukota Indonesia pada awal kemerdekaan adalah?",["Bandung","Jakarta","Surabaya","Medan"],1,"Jakarta menjadi ibukota pada awal kemerdekaan."],
 ["Bendera Indonesia merah putih berdasarkan UUD 1945 pasal?",["Pasal 35","Pasal 36","Pasal 33","Pasal 1"],0,"Pasal 35 bendera negara."],
 ["Suku terbesar di Sumatra utara berbahasa Batak adalah?",["Minangkabau","Batak","Melayu","Nias"],1,"Batak Sumatra Utara."],
 ["Sumber daya alam yang dapat diperbarui adalah?",["Batu bara","Hutan","Minyak bumi","Gas alam"],1,"Hutan dapat ditanam ulang."],
@@ -79,7 +79,7 @@ const BANK = {
 ["Tokoh proklamator?",["Soekarno & Hatta","Ki Hajar Dewantara & Soekarno","Bung Karno & Bung Tomo","Soeharto & Hatta"],0,"Soekarno-Hatta."],
 ["Gunung tertinggi di Indonesia?",["Semeru","Jaya Wijaya (Carstensz)","Rinjani","Kerinci"],1,"Puncak Jaya Wijaya."],
 ["Negara tetangga Indonesia di barat?",["Malaysia (Kalimantan)","Malaysia (Semenanjung)","Filipina","Singapura"],1,"Malaysia di Semenanjung berbatasan barat."],
-["Lembaga tertinggi menurut UUD 1945?",["DPR","MPR","DPD","Presiden"],1,"MPR."],
+["Lembaga yang beranggotakan DPR dan DPD adalah?",["DPR","DPD","MPR","Presiden"],2,"MPR beranggotakan DPR dan DPD."],
 ["Lagu wajib nasional yang bertema angkat?",["Indonesia Raya","Garuda Pancasila","Halo-Halo Bandung","Maju Tak Gentar"],0,"Indonesia Raya."],
 ["Samudra terbesar di dunia adalah?",["Atlantik","Pasifik","Hindia","Arktik"],1,"Pasifik terluas."],
 ["Fosil homo sapiens ditemukan di?",["Sangiran","Ngandong","Wajak","Trinil"],2,"Wajak kediri."],
@@ -390,7 +390,7 @@ window.buildExam=buildExam;
   _addPairs("ips", prov, function(a){ return 'Ibu kota provinsi "'+a+'" adalah?'; }, function(a,b){ return 'Ibu kota '+a+' adalah '+b+'.'; });
   _addPairsRev("ips", prov, function(a){ return 'Provinsi dengan ibu kota "'+a+'" adalah?'; }, function(a,b){ return b+' adalah ibu kota '+a+'.'; });
   _addPairs("ips", _p("Pasifik|Samudra terbesar di dunia;Atlantik|Samudra di barat benua Amerika dan timur benua Europa;Hindia|Samudra di selatan Asia;Arktik|Samudra terkecil di kutub utara;Asia|Benua terbesar di dunia;Afrika|Benua terbesar kedua;Indonesia|Negara kepulauan terbesar di dunia;Kalimantan|Pulau terbesar di Indonesia;Kapuas|Sungai terpanjang di Indonesia;Jaya Wijaya|Gunung tertinggi di Indonesia;Rupiah|Mata uang resmi Indonesia;Indonesia Raya|Lagu kebangsaan Indonesia;Merah Putih|Warna bendera Indonesia"), function(a){ return 'Fakta geografi "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
-  _addPairs("ips", _p("17 Agustus 1945|Proklamasi kemerdekaan;18 Agustus 1945|Pengesehan UUD 1945;28 Oktober 1928|Sumpah Pemuda;1 Juni 1945|Hari lahir Pancasila;10 November 1945|Pertempuran Surabaya Hari Pahlawan;1 Maret 1949|Serangan Umum di Yogyakarta;20 Mei 1908|Hari Kebangkitan Nasional;2 Mei 1924|Hari Pendidikan Nasional (Ki Hajar Dewantara)"), function(a){ return 'Tanggal "'+a+'" diperingati sebagai?'; }, function(a,b){ return a+' : '+b+'.'; });
+  _addPairs("ips", _p("17 Agustus 1945|Proklamasi kemerdekaan;18 Agustus 1945|Pengesehan UUD 1945;28 Oktober 1928|Sumpah Pemuda;1 Juni 1945|Hari lahir Pancasila;10 November 1945|Pertempuran Surabaya Hari Pahlawan;1 Maret 1949|Serangan Umum di Yogyakarta;20 Mei 1908|Hari Kebangkitan Nasional;2 Mei|Hari Pendidikan Nasional (peringatan Ki Hajar Dewantara)"), function(a){ return 'Tanggal "'+a+'" diperingati sebagai?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addEssay("ips", prov, {q:function(a,b){return 'Jelaskan provinsi "'+a+'" — ibu kotanya, pulau yang ditempati, dan salah satu ciri khasnya.';}, sa:function(a,b){return a+' beribu kota '+b+'.';}, gg:function(a,b){return 'Penuh: ibu kota '+b+' benar dan ada ciri khas. Sebagian: ibu kota benar.';}, ex:function(a,b){return a+' beribu kota '+b+'.';}});
 
   // ==================================================================

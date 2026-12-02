@@ -79,8 +79,8 @@ function renderQuestion(){
   }
   const fb=$('feedback');
   if(session.locked){
-    fb.hidden=false; fb.className='feedback '+(session.answers[session.idx]===1?'good':'bad');
     const ok = isEssay? session.answers[session.idx]===1 : session.selAns!==null && session.selAns===q.correctIndex;
+    fb.hidden=false; fb.className='feedback '+(ok?'good':'bad');
     let html=`<b>${ok?'Benar!':'Belum tepat.'}</b> ${q.explanation||'Jawaban terkunci, lanjut ke soal berikutnya.'}`;
     if(isEssay){ if(q.sampleAnswer)html+=`<div style="margin-top:6px"><b>Kunci jawaban:</b> ${q.sampleAnswer}</div>`; if(q.gradingGuide)html+=`<div><b>Cara penilaian:</b> ${q.gradingGuide}</div>`; }
     else html+=`<div style="margin-top:6px"><b>Kunci:</b> ${LET[q.correctIndex]}. ${q.options[q.correctIndex]}</div>`;
