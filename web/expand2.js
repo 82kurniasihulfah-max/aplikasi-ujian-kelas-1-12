@@ -76,7 +76,7 @@
   // ---------- IPA tambahan ----------
   _add("ipa", _p("Tuas|Mesin sederhana untuk mengungkit;Katrol|Mesin sederhana untuk mengangkat;Bidang miring|Mesin sederhana untuk memindahkan benda berat;Roda|Mesin sederhana untuk memperkecil gesekan"), function(a){ return '"'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   _add("ipa", _p("Gaya|Tarikan atau dorongan;Magnet|Menarik benda besi;Gesekan|Gaya yang memperlambat gerak;Berat|Gaya tarik Bumi kepada benda"), function(a){ return '"'+a+'" yang tepat adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
-  _addRev("ipa", _p("Tertutup|Tidak bisa dioksidasi udara;Terbuka|Bisa dioksidasi;Magnetik|Tertarik magnet;Konduktor|Dapat menghantarkan listrik"), function(a){ return '"'+a+'" berarti?'; }, function(a,b){ return a+' : '+b+'.'; });
+  _addRev("ipa", _p("Magnetik|Tertarik magnet;Konduktor|Dapat menghantarkan listrik;Isolator|Tidak dapat menghantarkan listrik;Fleksibel|Mudah ditekuk"), function(a){ return '"'+a+'" berarti?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addEss("ipa", _p("Tuas|Mesin sederhana (tuas);Katrol|Mesin sederhana (katrol);Bidang miring|Mesin sederhana (bidang miring)"), {q:function(a,b){return 'Jelaskan mesin sederhana "'+a+'" ('+b+') dan manfaatnya.';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: menjelaskan '+b+' dan manfaat.';}, ex:function(a,b){return a+' : '+b+'.';}});
 
   // ---------- BI tambahan (bina tarik) ----------

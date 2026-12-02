@@ -196,11 +196,11 @@ const BANK = {
 ["Tokoh emansipasi wanita?",["R.A. Kartini","Cut Meutia","Martha Christina Tiahahu","K.H. Dewantara","Bung Hatta"],0,"Kartini."],
 ["Pertempuran 10 November 1945 di?",["Surabaya","Bandung","Jakarta","Semarang","Medan"],0,"Surabaya."],
 ["Agresi militer Belanda 1 dimulai?",["1947","1945","1946","1944"],0,"1947."],
-["Kongres Nasional Indonesia kedua 1935 diselenggarakan di?",["Jakarta","Bali","Surabaya","Bandung","Medan"],0,"Jakarta (Batavia)."],
+["Kongres Perempuan Indonesia kedua 1935 diselenggarakan di?",["Jakarta","Bali","Surabaya","Bandung","Medan"],0,"Jakarta (Batavia)."],
 ["Serangan Umum 1 Maret 1949 di?",["Yogyakarta","Jakarta","Bandung","Surabaya","Semarang"],0,"Yogyakarta."],
 ["Perang Banjar dipimpin Antasari dalam rangka?",["Melawan Belanda","Jepang","Inggris","SPRI"],0,"Melawan Belanda."],
 ["Gerakan 30 September pengkhianatan dicatat tahun?",["1965","1966","1964","1967"],0,"1965."],
-["Candi Penataran di?",["Trowulan, Majapahit","Borobudur","Prambanan","Bima"],0,"Penataran Majapahit."],
+["Candi Penataran terletak di?",["Blitar (Kab. Blitar, Jawa Timur)","Trowulan, Mojokerto","Borobudur, Magelang","Prambanan, Klaten"],0,"Penataran di Desa Penataran, Kec. Nglegok, Kab. Blitar."],
 ["Lawang Sewu berada di?",["Semarang","Yogyakarta","Bandung","Surabaya","Malang"],0,"Semarang."],
 ],
 "bahasa-inggris": [],
@@ -701,7 +701,7 @@ console.log('Bank soal aktif:', (typeof window!=="undefined" && window.__bankCou
   // ---------- IPA tambahan ----------
   _add("ipa", _p("Tuas|Mesin sederhana untuk mengungkit;Katrol|Mesin sederhana untuk mengangkat;Bidang miring|Mesin sederhana untuk memindahkan benda berat;Roda|Mesin sederhana untuk memperkecil gesekan"), function(a){ return '"'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   _add("ipa", _p("Gaya|Tarikan atau dorongan;Magnet|Menarik benda besi;Gesekan|Gaya yang memperlambat gerak;Berat|Gaya tarik Bumi kepada benda"), function(a){ return '"'+a+'" yang tepat adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
-  _addRev("ipa", _p("Tertutup|Tidak bisa dioksidasi udara;Terbuka|Bisa dioksidasi;Magnetik|Tertarik magnet;Konduktor|Dapat menghantarkan listrik"), function(a){ return '"'+a+'" berarti?'; }, function(a,b){ return a+' : '+b+'.'; });
+  _addRev("ipa", _p("Magnetik|Tertarik magnet;Konduktor|Dapat menghantarkan listrik;Isolator|Tidak dapat menghantarkan listrik;Fleksibel|Mudah ditekuk"), function(a){ return '"'+a+'" berarti?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addEss("ipa", _p("Tuas|Mesin sederhana (tuas);Katrol|Mesin sederhana (katrol);Bidang miring|Mesin sederhana (bidang miring)"), {q:function(a,b){return 'Jelaskan mesin sederhana "'+a+'" ('+b+') dan manfaatnya.';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: menjelaskan '+b+' dan manfaat.';}, ex:function(a,b){return a+' : '+b+'.';}});
 
   // ---------- BI tambahan (bina tarik) ----------
@@ -819,7 +819,7 @@ console.log('Expansion 2 selesai. Counts:', (typeof window!=="undefined" && wind
   var _infoCat=_p("Printer|Hardware;Keyboard|Hardware;Mouse|Hardware;Monitor|Hardware;Sistem operasi|Software;Browser|Software");
   _infoCat.forEach(function(pb){ BANK["informatika"].push(['"'+pb[0]+'" termasuk?',["Hardware","Software","Data","Jaringan"], pb[1]==="Hardware" ? 0 : 1, pb[0]+" termasuk "+pb[1]+"."]); });
   var _infoFn=_p("Browser|Membuka internet;Printer|Mencetak dokumen;Mouse|Menunjuk dan mengklik;Keyboard|Mengetik;Monitor|Menampilkan gambar");
-  _infoFn.forEach(function(pb){ var opts=[pb[1],"Membuka internet","Mencetak dokumen","Mengetik"]; var ok=opts.indexOf(pb[1]); BANK["informatika"].push(['"'+pb[0]+'" berfungsi untuk?',opts,ok,pb[0]+" berfungsi untuk "+pb[1]+"."]); });
+  _infoFn.forEach(function(pb){ var pool=["Membuka internet","Mencetak dokumen","Mengetik","Menunjuk dan mengklik","Menampilkan gambar"]; var opts=[pb[1]]; for(var ii=0;ii<pool.length && opts.length<4;ii++){ if(pool[ii]!==pb[1]) opts.push(pool[ii]); } var ok=opts.indexOf(pb[1]); BANK["informatika"].push(['"'+pb[0]+'" berfungsi untuk?',opts,ok,pb[0]+" berfungsi untuk "+pb[1]+"."]); });
 
   // EN/AR vocab tambahan (unik, verifikasi umum)
   _p("kitchen|dapur;garden|kebun;village|desa;market|pasar;library|perpustakaan;hospital|rumah sakit;police station|kantor polisi;fire station|kantor pemadam;airport|bandara;station|stasiun;bridge|jembatan;road|jalan;street|jalan kecil;mountain|gunung;hill|bukit;valley|lembah;forest|hutan;beach|pantai;island|pulau;desert|padang pasir;cloud|awan;wind|angin;storm|badai;rainbow|pelangi;butterfly|kupu-kupu;rabbit|kelinci;duck|bebek;turkey|kalkun;pig|babi;horse|kuda;donkey|keledai;camel|unta;snake|ular;lizard|kadal;shark|hiu;whale|paus;dolphin|lumba-lumba;octopus|gurita;crab|kepiting;shrimp|udang;pear|pir;melon|melon;kiwi|kiwi;lemon|lemon;lime|jeruk nipis;coconut|kelapa;peanut|kacang tanah;corn|jagung;rice|beras;wheat|gandum;corn|jagung;beans|kacang;potato|kentang;carrot|wortel;onion|bawang merah;garlic|bawang putih;pepper|lada;chili|cabai;salt|garam;sugar|gula;tea|teh;coffee|kopi;juice|jus;soup|sup;noodle|mi;plate|piring;spoon|sendok;fork|garpu;glass|gelas;cup|cangkir;bowl|mangkok;pot|panci;pan|wajan;stove|kompor;fridge|kulkas;soap|sabun;toothpaste|pasta gigi;towel|handuk;comb|sisir;mirror|cermin;pillow|bantal;blanket|selimut;mattress|kasur;dress|gaun;pants|celana;shoes|sepatu;sock|kaos kaki;glove|sarung tangan;scarf|syall;hat|topi;cap|topi kecil;glasses|kacamata;umbrella|payung;backpack|tas punggung;bag|tas kecil;wallet|dompet;watch|jam tangan;ring|cincin;necklace|kalung;earring|anting;toy|mainan;ball|bola;doll|boneka;kite|layang-layang;game|permainan;story|cerita;song|lagu;dance|tari;picture|gambar;paint|cat;camera|kamera;tv|televisi;radio|radio;computer|komputer;phone|telepon;tablet|tablet;internet|internet").forEach(function(pb){ if(pb[0]&&pb[1]) EN_VOCAB.push(pb); });
