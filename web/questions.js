@@ -140,7 +140,7 @@ const BANK = {
 "informatika": [
 ["Otak komputer adalah?",["RAM","CPU (Processor)","Harddisk","Monitor"],1,"CPU prosesor."],
 ["Penyimpanan sementara adalah?",["ROM","RAM","DVD","Flashdisk"],1,"RAM sementara."],
-["Biner 10 dalam desimal adalah?",["2","10","5","8"],1,"1010 = 10."],
+["Biner 1010 dalam desimal adalah?",["2","10","5","8"],1,"1010 = 10."],
 ["Tombol untuk menghapus ke kiri adalah?",["Delete","Backspace","Enter","Esc"],1,"Backspace hapus kiri."],
 ["Software yang tidak bisa diubah disebut?",["Firmware","Middleware","Algorithm","Program"],0,"Firmware."],
 ["Bahasa pemrograman untuk web frontend?",["Python","HTML/CSS/JS","SQL","Java C Compiler"],1,"HTML/CSS/JS web."],
@@ -362,7 +362,7 @@ window.buildExam=buildExam;
 
   _addPairs("bahasa-indonesia", _p("ijin|izin;apotik|apotek;poto|foto;antri|antre;janjih|janji;praktek|praktik;nggak|tidak;gitu|begitu;pake|pakai;dikit|sedikit;tau|tahu;karna|karena;gimana|bagaimana;makasih|terima kasih|kalo|kalau|ngga|tidak"), function(a){ return 'Kata baku dari "'+a+'" adalah?'; }, function(a,b){ return 'Bentuk baku: '+b+'.'; });
 
-  _addPairs("bahasa-indonesia", _p("membaca|me-;menulis|me-;melukis|me-;memasak|me-;memakai|me-;berlari|ber-;berenang|ber-;bermain|ber-;belajar|ber-;bertanya|ber-;dimakan|di-;ditulis|di-;dibaca|di-;dibeli|di-;kesekolah|ke-;kebun|ke-;sekelas|se-;sekantor|se-;terdengar|ter-;terpecah|ter-;terjatuh|ter-;pembaca|pe-;pemakan|pe-;penulis|pe-;penjual|pe-;makanan|-an;minuman|-an;pakaian|-an;tuliskan|-kan;bacakan|-kan;buatkan|-kan"), function(a,b){ return 'Afiks "'+b+'" pada kata "'+a+'" menunjukkan?'; }, function(a,b){ return 'Kata '+a+' mengandung afiks '+b+'.'; });
+  _addPairs("bahasa-indonesia", _p("membaca|me-;menulis|me-;melukis|me-;memasak|me-;memakai|me-;berlari|ber-;berenang|ber-;bermain|ber-;belajar|ber-;bertanya|ber-;dimakan|di-;ditulis|di-;dibaca|di-;dibeli|di-;kedua|ke-;kesatu|ke-;sekelas|se-;sekantor|se-;terdengar|ter-;terpecah|ter-;terjatuh|ter-;pembaca|pe-;pemakan|pe-;penulis|pe-;penjual|pe-;makanan|-an;minuman|-an;pakaian|-an;tuliskan|-kan;bacakan|-kan;buatkan|-kan"), function(a,b){ return 'Afiks "'+b+'" pada kata "'+a+'" menunjukkan?'; }, function(a,b){ return 'Kata '+a+' mengandung afiks '+b+'.'; });
 
   // Essay BI: buat kalimat dari kata + sinonim/antonim tasks
   _addEssay("bahasa-indonesia", synonymBi, {q:function(a,b){return 'Jelaskan sinonim dari kata "'+a+'" dan buat kalimatnya.';}, sa:function(a,b){return b;}, gg:function(a,b){return 'Penuh: sinonim '+b+' dan kalimat tepat. Sebagian: sinonim benar tapi kalimat kurang tepat.';}, ex:function(a,b){return a+' sinonim dengan '+b+'.';}});
@@ -491,7 +491,7 @@ window.buildExam=buildExam;
       // koreksi: hitung FPB yang benar via gcd
       if(kind===11){ var gcd=function(x,y){ while(y){ var t=y; y=x%y; x=t; } return x; }; var x=rnd(6,60), y=rnd(6,60); ans=gcd(x,y); q='FPB dari '+x+' dan '+y+' adalah?'; o=pickOpts(ans,5); ok=o.indexOf(String(ans)); ex='FPB '+x+' dan '+y+' adalah '+ans+'.'; }
       else if(kind===12){ var x=rnd(2,12), y=rnd(2,12); var _lcm=x*y/Math.max(1,1); var gcd=function(x,y){ while(y){ var t=y; y=x%y; x=t; } return x; }; ans=x*y/gcd(x,y); q='KPK dari '+x+' dan '+y+' adalah?'; o=pickOpts(ans,20); ok=o.indexOf(String(ans)); ex='KPK '+x+' dan '+y+' adalah '+ans+'.'; }
-      else if(kind===13){ var p=rnd(3,20); ans=p*2; q='Keliling persegi dengan sisi '+p+' cm adalah?'; o=pickOpts(ans,10); ok=o.indexOf(String(ans)); ex='Keliling = 4×sisi = 4×'+p+'='+ans+' cm.'; }
+      else if(kind===13){ var p=rnd(3,20); ans=p*4; q='Keliling persegi dengan sisi '+p+' cm adalah?'; o=pickOpts(ans,10); ok=o.indexOf(String(ans)); ex='Keliling = 4×sisi = 4×'+p+'='+ans+' cm.'; }
       else if(kind===14){ var al=rnd(4,20), t=rnd(4,15); ans=al*t/2; q='Luas segitiga dengan alas '+al+' cm dan tinggi '+t+' cm adalah?'; o=pickOpts(ans,20); ok=o.indexOf(String(ans)); ex='L = ½×'+al+'×'+t+' = '+ans+' cm².'; }
       else if(kind===15){ var r=rnd(2,14); ans=r*r; q='Luas persegi dengan sisi '+r+' cm adalah?'; o=pickOpts(ans,30); ok=o.indexOf(String(ans)); ex='L = s×s = '+r+'×'+r+'='+ans+' cm².'; }
       else if(kind===16){ var n=rnd(3,12); ans=n*(n+1)/2; q='Jumlah 1 sampai '+n+' adalah?'; o=pickOpts(ans,10); ok=o.indexOf(String(ans)); ex='S = n(n+1)/2 = '+n+'×'+(n+1)+'/2 = '+ans+'.'; }
