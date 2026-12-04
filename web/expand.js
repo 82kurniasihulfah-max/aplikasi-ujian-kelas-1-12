@@ -143,7 +143,7 @@
   // ==================================================================
   // 10) SEJARAH — tokoh, kerajaan, peristiwa
   // ==================================================================
-  _addPairs("sejarah", _p("Tarumanegara|Kerajaan Hindu di Jawa Barat (358 M);Sriwijaya|Kerajaan Budha di Sumatra;Majapahit|Kerajaan Hindu di Jawa;Mataram Kuno|Kerajaan Budha di Jawa;Demak|Kerajaan Islam pertama di Jawa;Sailendra|Dinasti pendiri Borobudur"), function(a){ return 'Fakta sejarah "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
+  _addPairs("sejarah", _p("Tarumanegara|Kerajaan Hindu di Jawa Barat (358 M);Sriwijaya|Kerajaan Budha di Sumatra;Majapahit|Kerajaan Hindu di Jawa Timur;Mataram Kuno|Kerajaan Budha di Jawa;Demak|Kerajaan Islam pertama di Jawa;Sailendra|Dinasti pendiri Borobudur"), function(a){ return 'Fakta sejarah "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addPairs("sejarah", _p("Gajah Mada|Mahapatih Majapahit;Diponegoro|Pahlawan Perang Diponegoro;Cut Nyak Dien|Pahlawan dari Aceh;Pattimura|Pahlawan dari Maluku;R.A. Kartini|Pahlawan emansipasi wanita;Ki Hajar Dewantara|Bapak Pendidikan Nasional;Soekarno|Proklamator Indonesia;Mohammad Hatta|Proklamator Indonesia;Sultan Hasanuddin|Pahlawan dari Sulawesi Selatan"), function(a){ return 'Tokoh "'+a+'" dikenal sebagai?'; }, function(a,b){ return a+' : '+b+'.'; });
   _addPairs("sejarah", _p("1293|Berdirinya Majapahit oleh Raden Wijaya;1602|Berdirinya VOC;1945|Proklamasi Indonesia;1948|Agresi Militer Belanda II (di Yogyakarta);1949|Konferensi Meja Bundar;1950|Pembubaran Republik Indonesia Serikat (RIS)"), function(a){ return 'Peristiwa sejarah pada tahun "'+a+'" adalah?'; }, function(a,b){ return a+' : '+b+'.'; });
 

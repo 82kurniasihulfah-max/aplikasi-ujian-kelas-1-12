@@ -22,12 +22,12 @@ let histFilter='',histSort='terbaru';
 
 function subjLabel(id){return (SUBJECTS.find(s=>s.id===id)||{}).label||id;}
 const ESSAY_STOP=new Set(["adalah","merupakan","tersebut","dari","pada","yang","dengan","untuk","tentang","diri","dll","yakni","yaitu","sehingga","karena","apabila","meski","walaupun","agar","supaya","bila","jika","kepada","oleh","sebagai","para","adapun","ialah","yaitu"]);
-const ESSAY_SYN={ramadhan:"ramadan",ramadan:"ramadan",shalat:"salat",sholat:"salat",solat:"salat",salat:"salat",menahan:"tahan",tahan:"tahan",bertahan:"tahan",berpuasa:"puasa",puasa:"puasa",lapar:"makan",makan:"makan",memakan:"makan",haus:"minum",minum:"minum",meminum:"minum",menunaikan:"tunaikan",tunaikan:"tunaikan",mengerjakan:"kerja",mengerjakan:"kerja",kerja:"kerja",menjaga:"jaga",jaga:"jaga",melaksanakan:"laksana",melaksanakan:"laksana",laksana:"laksana"};
+const ESSAY_SYN={ramadhan:"ramadan",ramadan:"ramadan",shalat:"salat",sholat:"salat",solat:"salat",salat:"salat",menahan:"tahan",tahan:"tahan",bertahan:"tahan",berpuasa:"puasa",puasa:"puasa",lapar:"makan",makan:"makan",memakan:"makan",haus:"minum",minum:"minum",meminum:"minum",menunaikan:"tunaikan",tunaikan:"tunaikan",mengerjakan:"kerja",mengerjakan:"kerja",kerja:"kerja",menjaga:"jaga",jaga:"jaga",melaksanakan:"laksana",melaksanakan:"laksana",laksana:"laksana",menyampaikan:"menyampai",perantara:"menyampai",mengambil:"mencabut",kebaikan:"baik"};
 function essayNorm(w){w=(w||'').toLowerCase();if(ESSAY_SYN[w])w=ESSAY_SYN[w];if(w.length>5&&w.endsWith('nya'))w=w.slice(0,-3);if(w.length>6&&w.endsWith('kan'))w=w.slice(0,-3);if(w.startsWith('ber')&&w.length>6)w=w.slice(3);else if(w.startsWith('ter')&&w.length>6)w=w.slice(3);if(ESSAY_SYN[w])w=ESSAY_SYN[w];return w;}
 function tokenize(s){return (s||'').toLowerCase().replace(/[^a-z0-9\s]/g,' ').split(/\s+/).map(essayNorm).filter(w=>w.length>3&&!ESSAY_STOP.has(w));}
 function essayCorrect(st,sa){st=(st||'').trim();sa=(sa||'').trim();if(!st||!sa||st.length<10)return false;const tok=[...new Set(tokenize(sa))];if(!tok.length)return st.length>=20;const set=new Set(tokenize(st));const hit=tok.filter(t=>set.has(t)).length;const ratio=tok.length?hit/tok.length:0;if(tok.length>=4)return hit>=3&&ratio>=0.25;if(tok.length===3)return hit>=2&&ratio>=0.5;if(tok.length===2)return hit>=2;return hit>=1;}
 function scorePct(a,b){return b?Math.round(a/b*100):0;}
-const APP_VERSION='6.2.0',APP_BUILD=8;
+const APP_VERSION='6.3.0',APP_BUILD=9;
 function getAttempts(){try{return JSON.parse(localStorage.getItem('attempts')||'[]');}catch(e){return[];}}
 function setAttempts(a){try{localStorage.setItem('attempts',JSON.stringify(a.slice(0,100)));}catch(e){}}
 function getSettings(){try{return Object.assign({useTimer:false,timerMinutes:30,passScore:75,showKalah:true,showWrongInHistory:true},JSON.parse(localStorage.getItem('settings')||'{}'));}catch(e){return{useTimer:false,timerMinutes:30,passScore:75,showKalah:true,showWrongInHistory:true};}}

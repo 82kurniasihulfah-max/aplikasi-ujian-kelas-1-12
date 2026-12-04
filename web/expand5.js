@@ -107,7 +107,7 @@
   // ---------- PAI ----------
   pairs("pai", [
     ["Malaikat Jibril","Menyampaikan wahyu"],["Malaikat Mikail","Mengatur rezeki dan alam"],["Malaikat Raqib","Mencatat amal baik"],["Malaikat Atid","Mencatat amal buruk"],
-    ["Malaikat Malik","Menjaga pintu surga"],["Malaikat Zabaniah","Menjaga pintu neraka"],["Nabi Adam","Nabi pertama"],["Nabi Muhammad","Nabi terakhir"],
+    ["Malaikat Malik","Menjaga pintu neraka"],["Malaikat Ridwan","Menjaga pintu surga"],["Nabi Adam","Nabi pertama"],["Nabi Muhammad","Nabi terakhir"],
     ["Nabi Musa","Penerima Taurat"],["Nabi Isa","Penerima Injil"],["Nabi Daud","Penerima Zabur"],["Nabi Muhammad (kitab)","Al-Quran"],
     ["Rukun Islam 1","Syahadat"],["Rukun Islam 2","Salat"],["Rukun Islam 3","Zakat"],["Rukun Islam 4","Puasa Ramadan"],["Rukun Islam 5","Naik haji"],
     ["Rukun Iman 1","Iman kepada Allah"],["Rukun Iman 2","Iman kepada malaikat"],["Rukun Iman 3","Iman kepada kitab"],["Rukun Iman 4","Iman kepada rasul"],["Rukun Iman 5","Iman kepada hari akhir"],["Rukun Iman 6","Iman kepada qada dan qadar"]
@@ -124,7 +124,7 @@
 
   // ---------- PPKn ----------
   pairs("ppkn", [
-    ["Pasal 35","Bendera Negara"],["Pasal 36","Lagu Kebangsaan"],["Pasal 37","Lambang Negara"],["Pasal 36A","Bahasa Negara"],
+    ["Pasal 35","Bendera Negara"],["Pasal 36","Bahasa Negara"],["Pasal 37","Perubahan UUD"],["Pasal 36A","Lambang Negara"],
     ["Pasal 33","Perekonomian"],["Pasal 28","Hak asasi manusia"],["Pasal 30","Pertahanan negara"],["Pasal 31","Pendidikan"],
     ["Garuda Pancasila","Lambang Negara"],["Indonesia Raya","Lagu Kebangsaan"],["Bahasa Indonesia","Bahasa Negara"],
     ["Sila 1","Ketuhanan Yang Maha Esa"],["Sila 2","Kemanusiaan yang adil dan beradab"],["Sila 3","Persatuan Indonesia"],
