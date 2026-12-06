@@ -60,7 +60,7 @@
     ["قمح","gandum"],["زيت","minyak"],["ملح","garam"],["سكر","gula"],["تفاح","apel"],
     ["برتقال","jeruk"],["بطيخ","semangka"],["ليمون","lemon"],["عنب","anggur"],["خيار","timun"],
     ["بصل","bawang"],["ثوم","bawang putih"],["طماطم","tomat"],["خضار","sayur"],["فاكهة","buah"],
-    ["سيارة","mobil"],["دراجة","sepeda"],["طائرة","pesawat"],["سفينة","kapal"],["قطار","kereta"],
+    ["سيارة","mobil"],["دراجة","sepeda"],["طائرة","pesawat terbang"],["سفينة","kapal"],["قطار","kereta api"],
     ["هاتف","telepon"],["ساعة","jam"],["مفتاح","kunci"],["كرسي","kursi"],["طاولة","meja"]
   ];
   pairs("bahasa-arab", AR_NEW, function(a){ return 'Arti kata Arab "'+a+'" adalah?'; }, function(a,b){ return a+" artinya "+b+"."; });
